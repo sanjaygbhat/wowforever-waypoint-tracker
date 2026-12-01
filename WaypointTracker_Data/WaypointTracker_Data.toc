@@ -14,6 +14,7 @@
 Data.lua
 Trainers.lua
 Client.lua
+World.lua
 Curated.lua
 ReferenceData.lua
 Items.lua

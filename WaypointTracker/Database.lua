@@ -463,6 +463,15 @@ local function Build(call, spread)
             if type(text) == "string" then
                 data[field] = nil
                 local st = { npcs = {}, objects = {}, quests = {}, mailboxes = {} }
+                -- The Forever world layer (World.lua: what was recorded in the
+                -- game) goes into the curated store first: its names, givers and
+                -- positions come before the curated database's, and like them
+                -- replace the classic positions on the maps they cover.
+                local world = source == "curated" and data.foreverWorld
+                if type(world) == "string" then
+                    data.foreverWorld = nil
+                    call(ns.Learn.Import, world, st, true, Tick)
+                end
                 if call(ns.Learn.Import, text, st, true, Tick) then
                     DB[source] = st
                 end
@@ -540,7 +549,7 @@ driver:Hide()
 -- and in the other languages (which also read the English names, for
 -- what theirs leave out). It only has to be about right: the share stops
 -- at 99% until the load has finished.
-local EXPECTED_UNITS, EXPECTED_UNITS_OTHER = 180000, 204000
+local EXPECTED_UNITS, EXPECTED_UNITS_OTHER = 300000, 325000
 
 local function Finish(j, ok, why)
     job = nil

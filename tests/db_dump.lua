@@ -65,6 +65,19 @@ local function StoreIDs(file)
 end
 local curated, community = StoreIDs("Curated.lua"), StoreIDs("Forever.lua")
 
+-- The 1.4.2 loader knows no Forever world layer (World.lua, 1.6.0): it gets the same
+-- data as one curated store, the world layer's records first, as today's loader reads them
+if mode == "reference" then
+    local load = C_AddOns.LoadAddOn
+    C_AddOns.LoadAddOn = function(name)
+        local ok, why = load(name)
+        local D = WaypointTrackerData
+        if ok and D and type(D.foreverWorld) == "string" and type(D.curated) == "string" then
+            D.curated, D.foreverWorld = D.foreverWorld .. "\n" .. D.curated, nil
+        end
+        return ok, why
+    end
+end
 local ns = LoadAddon()
 M.FireEvent("ADDON_LOADED", "WaypointTracker")
 M.FireEvent("PLAYER_LOGIN")
