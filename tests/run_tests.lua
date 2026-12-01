@@ -21,6 +21,22 @@ end
 WaypointTrackerDB = { version = 1, settings = { arrowAlpha = 1.0, fadeOnCourse = false, arrowLocked = true, arrowPos = { "CENTER", "CENTER", 0, 230 } } }
 
 searchTime, searchSpeed = nil, nil
+-- The item-learning checks below loot Runes of the Sorcerer-Kings (209850) from a
+-- Scrolls object and share that: the Forever world layer (World.lua) already ships
+-- that drop, so it is taken out of the data here to keep something to learn. Likewise
+-- the Season of Discovery quest 78088, which World.lua knows from Forever: the checks
+-- below are about a curated quest with no title waiting for the game to name it.
+do
+    local load = C_AddOns.LoadAddOn
+    C_AddOns.LoadAddOn = function(name)
+        local ok, why = load(name)
+        local D = WaypointTrackerData
+        if ok and D and type(D.foreverWorld) == "string" then
+            D.foreverWorld = D.foreverWorld:gsub("\nI\t209850\t[^\n]*", ""):gsub("\nQ\t78088\t[^\n]*", "")
+        end
+        return ok, why
+    end
+end
 local ns = M.LoadAddon("WaypointTracker", "WaypointTracker")
 M.FireEvent("ADDON_LOADED", "WaypointTracker")
 M.FireEvent("PLAYER_LOGIN")
@@ -1123,7 +1139,7 @@ local cont, wx, wy = Geo.MapToWorld(37, 0.41, 0.61)
 ns.DB.ParseClient({
     flights = ("9001\t%d\t37\t%.1f\t%.1f\tAH"):format(cont, wx, wy),
     names = { flights = "9001\tTestport, Elwynn" },
-    pois = ("86574\tstart\t%d\t37\t%.1f\t%.1f\n86574\tobj0\t%d\t37\t%.1f\t%.1f"):format(cont, wx, wy, cont, wx - 300, wy),
+    pois = ("86181\tstart\t%d\t37\t%.1f\t%.1f\n86181\tobj0\t%d\t37\t%.1f\t%.1f"):format(cont, wx, wy, cont, wx - 300, wy),
 })
 M.player.inst, M.player.wx, M.player.wy = 0, -1200, -1200 -- Elwynn Forest 40, 60
 fw.nearest.flight:Click()
@@ -1169,7 +1185,9 @@ ns.Set("findTab", "all")
 fw.search:Type("")
 
 -- the names of new quests are asked from the game in the background
-M.serverQuests[86574] = "Riverglades Rumble"
+-- (86181: a Forever quest no shipped layer knows yet; 1.6.0's world layer ships the
+-- one this used before. 78088's World.lua row is taken out at the top of this file.)
+M.serverQuests[86181] = "Riverglades Rumble"
 -- a Season of Discovery quest WoW Forever kept: only there once the game names it
 check(ns.DB.quests[78088] == nil, "a Season of Discovery quest waits for the game to confirm it")
 M.serverQuests[78088] = "A Quest Forever Kept"
@@ -1179,26 +1197,26 @@ local steps = 0
 while Learn.AskTitles() and steps < 5000 do
     steps = steps + 1
 end
-check(Learn.QuestTitles()[86574] == "Riverglades Rumble", "new quest name asked from the game")
+check(Learn.QuestTitles()[86181] == "Riverglades Rumble", "new quest name asked from the game")
 check(M.questRequests > 100 and M.questRequests <= select(2, Learn.TitleProgress()), "each new quest asked for once (" .. M.questRequests .. ")")
 M.Tick(5.1)
 ns.Set("findTab", "quest")
 fw.search:Type("Riverglades Rumble")
 M.Tick(0.3)
 local rumble = fw.rows[1].entry
-check(rumble and rumble.id == 86574 and rumble.learned == "game", "new Forever quest is searchable by name")
+check(rumble and rumble.id == 86181 and rumble.learned == "game", "new Forever quest is searchable by name")
 ns.Find.Activate(rumble)
 check(WP.GetActive().m == 37 and near(WP.GetActive().x, 0.41, 0.001), "quest giver found from the game's quest marker")
 check(#ns.DB.QuestTargets(rumble, "objective") == 1, "objective from the game's quest marker")
 -- what you saw in the game wins over the files
-Learn.Store().quests[86574] = { title = "Riverglades Rumble", giver = "U90003" }
+Learn.Store().quests[86181] = { title = "Riverglades Rumble", giver = "U90003" }
 ns.DB.MergeLearned()
 local giver = ns.DB.QuestTargets(rumble, "start")[1]
 check(giver and giver.id == 90003, "quest giver you met replaces the marker")
 local kept = ns.DB.quests[78088]
 local keptGiver = kept and ns.DB.QuestTargets(kept, "start")[1]
 check(kept and kept.name == "A Quest Forever Kept" and keptGiver and keptGiver.id == 3663, "then it's in Find, with its quest giver from the Season of Discovery data")
-Learn.Store().quests[86574] = nil
+Learn.Store().quests[86181] = nil
 Learn.Store().npcs[448] = { name = "Hogger", hostile = true, spots = { [37] = { 0.5, 0.5 } } }
 ns.DB.MergeLearned()
 local hog = ns.DB.Points(ns.DB.units[448])

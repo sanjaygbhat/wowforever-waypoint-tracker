@@ -1,0 +1,177 @@
+{
+ "I": 1558,
+ "N": 2103,
+ "O": 2058,
+ "Q": 1895,
+ "agreement": {
+  "npc_maps": 438,
+  "off": [
+   [
+    242498,
+    "Reagent Bot",
+    1426,
+    1444
+   ],
+   [
+    246848,
+    "Kirin Tor Guard",
+    1416,
+    434
+   ],
+   [
+    254100,
+    "Zephras Citizen",
+    2521,
+    1399
+   ],
+   [
+    259254,
+    "Lost Horse",
+    2548,
+    218
+   ],
+   [
+    260995,
+    "Ogre Miner",
+    2548,
+    105
+   ],
+   [
+    267007,
+    "Stormwind Harbor Guard",
+    1453,
+    398
+   ],
+   [
+    268047,
+    "Theramore Emissary",
+    1453,
+    268
+   ],
+   [
+    268047,
+    "Theramore Emissary",
+    1455,
+    182
+   ],
+   [
+    268047,
+    "Theramore Emissary",
+    1457,
+    120
+   ],
+   [
+    268048,
+    "Darkspear Emissary",
+    1454,
+    163
+   ],
+   [
+    268048,
+    "Darkspear Emissary",
+    1458,
+    102
+   ],
+   [
+    268745,
+    "Mayhoa Skyhoof",
+    1454,
+    102
+   ],
+   [
+    268992,
+    "Zimmix Sputterspark",
+    1434,
+    147
+   ],
+   [
+    274757,
+    "Temple Highguard",
+    1457,
+    109
+   ],
+   [
+    3291,
+    "Greishan Ironstove",
+    1432,
+    710
+   ],
+   [
+    3562,
+    "Alaindia",
+    1457,
+    210
+   ],
+   [
+    3937,
+    "Kira Songshine",
+    1429,
+    496
+   ],
+   [
+    4571,
+    "Morley Bates",
+    1458,
+    106
+   ]
+  ],
+  "within_100_yards": 420
+ },
+ "by_source": {
+  "forevercore": 1601,
+  "foreverdb": 594,
+  "questiedb-fixes": 319,
+  "questiedb-traces": 2586
+ },
+ "city_twins_dropped": 2,
+ "deferred_to_sightings": 350,
+ "excluded_by_review": [
+  "O668493"
+ ],
+ "giver_names_resolved": 0,
+ "giver_names_unresolved": 0,
+ "left_to_curated": 936,
+ "links_dropped": 1554,
+ "superseded_by_sightings": [
+  [
+   242498,
+   "Reagent Bot",
+   1426
+  ],
+  [
+   254100,
+   "Zephras Citizen",
+   2521
+  ],
+  [
+   259254,
+   "Lost Horse",
+   2548
+  ],
+  [
+   268047,
+   "Theramore Emissary",
+   1457
+  ],
+  [
+   268745,
+   "Mayhoa Skyhoof",
+   1454
+  ],
+  [
+   274757,
+   "Temple Highguard",
+   1457
+  ],
+  [
+   3937,
+   "Kira Songshine",
+   1429
+  ],
+  [
+   4571,
+   "Morley Bates",
+   1458
+  ]
+ ]
+}

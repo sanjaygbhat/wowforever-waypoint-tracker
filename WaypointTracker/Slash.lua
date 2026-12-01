@@ -7,7 +7,7 @@ local function Help()
     ns.Print(L.HELP_HEADER, true)
     -- when another addon owns /way, /wp does the same job
     local wayTaken = ns.IsOtherArrowAddonPresent()
-    for _, key in ipairs({ "HELP_OPEN", "HELP_OPTIONS", "HELP_EDITMODE", "HELP_WAY", "HELP_WAY_SEARCH", "HELP_FIND", "HELP_HERE", "HELP_SHARE", "HELP_CLEAR", "HELP_LIST", "HELP_ARROW", "HELP_CLOSEST", "HELP_TREASURE", "HELP_TREASURE_SHOW", "HELP_TREASURE_STATUS", "HELP_ROUTES", "HELP_ROUTES_MORE", "HELP_TRAVEL", "HELP_HELP" }) do
+    for _, key in ipairs({ "HELP_OPEN", "HELP_OPTIONS", "HELP_EDITMODE", "HELP_WAY", "HELP_WAY_SEARCH", "HELP_FIND", "HELP_HERE", "HELP_SHARE", "HELP_CLEAR", "HELP_STOP", "HELP_LIST", "HELP_ARROW", "HELP_CLOSEST", "HELP_TREASURE", "HELP_TREASURE_SHOW", "HELP_TREASURE_STATUS", "HELP_ROUTES", "HELP_ROUTES_MORE", "HELP_TRAVEL", "HELP_HELP" }) do
         local line = L[key]
         if wayTaken then
             line = line:gsub("/way ", "/wp ")
@@ -165,6 +165,8 @@ local function Handle(msg, isWayCommand)
         List()
     elseif cmd == "clear" or cmd == "reset" or cmd == "remove" then
         Clear(rest)
+    elseif cmd == "stop" then
+        WaypointTracker_StopNavigating()
     elseif cmd == "here" then
         WP.AddHere(rest)
     elseif cmd == "arrow" then

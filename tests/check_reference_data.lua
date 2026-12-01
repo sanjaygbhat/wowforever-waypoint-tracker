@@ -54,7 +54,9 @@ for _, spec in ipairs({ { 4264, "Deepmoss Matriarch", 1442, .647, .605 },
     local e = assert(ns.DB.units[spec[1]], "observed definition missing: " .. spec[1])
     assert(e.name == spec[2], "observed name differs: " .. spec[1])
     local points = ns.DB.Points(e)
-    assert(#points == (spec[6] or 1), "observed position lost: " .. spec[1])
+    -- (the Forever world layer, 1.6.0, may add positions recorded in the game; the
+    -- observed ones below must stay, exactly)
+    assert(#points >= (spec[6] or 1), "observed position lost: " .. spec[1])
     local function hasSpot(x, y)
         for _, p in ipairs(points) do
             if p.m == spec[3] and math.abs(p.x - x) < 1e-8
@@ -65,6 +67,18 @@ for _, spec in ipairs({ { 4264, "Deepmoss Matriarch", 1442, .647, .605 },
     assert(hasSpot(spec[4], spec[5]), "observed position changed: " .. spec[1])
     if spec[7] then assert(hasSpot(spec[7], spec[8]), "prior observation lost: " .. spec[1]) end
     checked = checked + 1
+end
+-- Reference-only targets the Forever world layer placed (1.6.0, QuestieDB recorded
+-- them in the game): out of the supplement, and positioned
+for line in assert(io.open("tools/fixtures/world/retired_reference_ids.tsv")):lines() do
+    local kind, id = line:match("^([NO])\t(%d+)$")
+    if kind then
+        id = tonumber(id)
+        assert(not source:find("\n" .. kind .. "\t" .. id .. "\t", 1, true), "world-placed target still reference-only: " .. kind .. id)
+        local e = assert((kind == "N" and ns.DB.units or ns.DB.objects)[id], "world-placed definition missing: " .. kind .. id)
+        assert(#ns.DB.Points(e) > 0, "world-placed target has no position: " .. kind .. id)
+        checked = checked + 1
+    end
 end
 local tables = { N = ns.DB.units, O = ns.DB.objects, I = ns.DB.items }
 local names = { N = pfDB.units.enUS, O = pfDB.objects.enUS, I = pfDB.items.enUS }

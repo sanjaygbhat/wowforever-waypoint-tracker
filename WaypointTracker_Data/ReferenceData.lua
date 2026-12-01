@@ -1161,7 +1161,6 @@ O	75298	Large Solid Chest
 O	75299	Large Solid Chest	
 O	75300	Large Solid Chest	
 O	91138	Jordan's Hammer	
-O	103574	Filled Containment Coffer	
 O	103664	Rituals of Power	
 O	103774	Standard Issue Tools	
 O	103820	Red Rocket	
@@ -1195,7 +1194,6 @@ O	160836	Relic Coffer
 O	160845	Dark Coffer	
 O	161495	Secret Safe	
 O	161513	Farm Chicken Egg	
-O	164690	Krom'zar's Banner	
 O	164820	Dark Keeper Nameplate	
 O	164869	Spectral Chalice	
 O	165554	Heart of the Mountain	
@@ -1297,9 +1295,6 @@ O	300403	Gordok Tribute
 O	300404	Gordok Tribute	
 O	300405	Gordok Tribute	
 N	150	[UNUSED] Brother Milius					
-N	219	[UNUSED] Logan Mar					
-N	314	Eliza					
-N	412	Stitches					
 N	598	Defias Miner					
 N	603	Grimtooth					
 N	622	Goblin Engineer					
@@ -1314,9 +1309,6 @@ N	645	Cookie
 N	646	Mr. Smite					
 N	647	Captain Greenskin					
 N	657	Defias Pirate					
-N	698	Bloodscalp Tiger					
-N	756	Skullsplitter Panther					
-N	775	Kurzen's Agent					
 N	809	[UNUSED] Smith Theo					
 N	815	Bookie Herod					
 N	904	[UNUSED] Regna Khurn					
@@ -1344,15 +1336,12 @@ N	1720	Bruegal Ironknuckle
 N	1729	Defias Evoker					
 N	1731	Goblin Craftsman					
 N	1732	Defias Squallshaper					
-N	1755	Marzon the Silent Blade					
 N	1763	Gilnid					
 N	1800	Cold Wraith					
 N	1801	Blood Wraith					
 N	1840	Grand Inquisitor Isillien					
 N	1853	Darkmaster Gandling					
 N	1859	[UNUSED] Nyein Longwind					
-N	1981	Dark Iron Ambusher					
-N	2149	Dark Iron Raider					
 N	2158	Gravelflint Scout					
 N	2159	Gravelflint Bonesnapper					
 N	2286	Bow Guy					
@@ -1362,7 +1351,6 @@ N	2748	Archaedas
 N	2757	Blacklash					
 N	2759	Hematus					
 N	2763	Thenan					
-N	2919	Fam'retor Guardian					
 N	3299	[UNUSED] Antione LeMarca					
 N	3533	Moonrage Leatherworker					
 N	3559	Temp Poisoning Vendor Dwarf					
@@ -1482,7 +1470,6 @@ N	4543	Bloodmage Thalnos
 N	4625	Death's Head Ward Keeper					
 N	4627	Arugal's Voidwalker					
 N	4660	Maraudine Bonepaw					
-N	4661	Gelkis Rumbler					
 N	4781	Snufflenose Gopher					
 N	4787	Argent Guard Thaelrid					
 N	4798	Fallenroot Shadowstalker					
@@ -1520,7 +1507,6 @@ N	4860	Stone Steward
 N	4861	Shrike Bat					
 N	4863	Jadespine Basilisk					
 N	4887	Ghamoo-ra					
-N	4969	Old Town Thug					
 N	4978	Aku'mai Servant					
 N	5048	Deviate Adder					
 N	5053	Deviate Crocolisk					
@@ -1605,7 +1591,6 @@ N	6487	Arcanist Doan
 N	6488	Fallen Champion					
 N	6489	Ironspine					
 N	6490	Azshir the Sleepless					
-N	6549	Demon of the Orb					
 N	6550	Mana Surge					
 N	6575	Scarlet Trainee					
 N	6906	Baelog					
@@ -1642,7 +1627,6 @@ N	7286	Zul'Farrak Zombie
 N	7290	Shadowforge Sharpshooter					
 N	7328	Withered Reaver					
 N	7329	Withered Quilguard					
-N	7332	Withered Spearhide					
 N	7333	Withered Battle Boar					
 N	7334	Battle Boar Horror					
 N	7337	Death's Head Necromancer					
@@ -1684,8 +1668,6 @@ N	7797	Ruuzlu
 N	7800	Mekgineer Thermaplugg					
 N	7803	Scorpid Duneburrower					
 N	7805	Wastewander Scofflaw					
-N	7808	Marauding Owlbeast					
-N	7809	Vilebranch Ambusher					
 N	7848	Lurking Feral Scar					
 N	7850	Kernobee					
 N	7899	Treasure Hunting Pirate					
@@ -2055,7 +2037,6 @@ N	11519	Bazzalan
 N	11520	Taragaman the Hungerer					
 N	11551	Necrofiend					
 N	11552	Timbermaw Mystic					
-N	11560	Magrami Spectre					
 N	11582	Scholomance Dark Summoner					
 N	11583	Nefarian					
 N	11598	Risen Guardian					
@@ -2156,12 +2137,7 @@ N	12902	Lorgus Jett
 N	12923	Injured Soldier					
 N	12924	Badly Injured Soldier					
 N	12925	Critically Injured Soldier					
-N	12936	Badly Injured Alliance Soldier					
-N	12937	Critically Injured Alliance Soldier					
-N	12938	Injured Alliance Soldier					
 N	12944	Lokhtos Darkbargainer					
-N	12976	Kolkar Waylayer					
-N	12977	Kolkar Ambusher					
 N	12997	Monty					
 N	13016	Deeprun Rat					
 N	13018	Nipsy					

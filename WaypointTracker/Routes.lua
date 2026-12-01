@@ -1220,7 +1220,7 @@ local function Feedback(r, run)
     ns.Fire("ROUTE_FEEDBACK", r.id, run.secs)
 end
 
-local function Finish(reason)
+local function Finish(reason, quiet)
     local run = Run()
     if not run then
         return
@@ -1228,7 +1228,9 @@ local function Finish(reason)
     ns.charDB.routeRun = nil
     local r = Routes.Get(run.id)
     if r then
-        ns.Print(L[reason == "complete" and "ROUTE_COMPLETE" or "ROUTE_STOPPED"]:format(r.name))
+        if not quiet then
+            ns.Print(L[reason == "complete" and "ROUTE_COMPLETE" or "ROUTE_STOPPED"]:format(r.name))
+        end
         Feedback(r, run)
     end
     Changed()
@@ -1358,7 +1360,8 @@ function Routes.Start(id)
 end
 
 -- Take the route's points away (ends it; it may ask how it was).
-function Routes.Stop(quiet)
+-- quiet: no "no route" line; noChat: no "route stopped" line either
+function Routes.Stop(quiet, noChat)
     local run = Run()
     if not run then
         if not quiet then
@@ -1366,6 +1369,7 @@ function Routes.Stop(quiet)
         end
         return
     end
+    run.noChat = noChat or nil -- read by the end of the route the removals bring
     WP.Batch(function()
         for _, wp in ipairs(RoutePoints(run.id)) do
             WP.Remove(wp, true, true)
@@ -1373,7 +1377,8 @@ function Routes.Stop(quiet)
     end)
     -- nothing was left to remove: end it here
     if Run() then
-        Finish("cleared")
+        Run().noChat = nil
+        Finish("cleared", noChat)
     end
 end
 
@@ -1603,7 +1608,7 @@ ns.On("LOGIN", QueueCatchUp)
 ns.On("WAYPOINTS_CHANGED", function()
     local run = Run()
     if run and #RoutePoints(run.id) == 0 then
-        Finish(run.arriving and "complete" or "cleared")
+        Finish(run.arriving and "complete" or "cleared", run.noChat)
     end
 end)
 

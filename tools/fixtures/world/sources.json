@@ -1,0 +1,422 @@
+{
+ "note": "Pinned inputs of the Forever world layer (tools/build_world.py). Fetch: tools/fetch_world_sources.py. Never add Wowhead-derived files: QuestieDB's src/corrections/Forever/generated/ and ForeverCore files named *wowhead*/*questie* are excluded on purpose (docs/data-audit.md).",
+ "sources": [
+  {
+   "key": "questiedb",
+   "name": "QuestieDB",
+   "repo": "https://github.com/Questie/QuestieDB",
+   "commit": "3d6ad7a607cb17a693858dca58f9e08303402aec",
+   "licence": "GPL-3.0 (LICENSE.md; per-file notices take priority)",
+   "files": [
+    {
+     "path": "LICENSE.md",
+     "url": "https://raw.githubusercontent.com/Questie/QuestieDB/3d6ad7a607cb17a693858dca58f9e08303402aec/LICENSE.md",
+     "sha256": "d9937e385c401d234ef416b91f00290f8ea8e517f39ed4359aed99115770d8c9",
+     "bytes": 2598
+    },
+    {
+     "path": "data/Forever/foreverNpcDB.lua",
+     "url": "https://raw.githubusercontent.com/Questie/QuestieDB/3d6ad7a607cb17a693858dca58f9e08303402aec/data/Forever/foreverNpcDB.lua",
+     "sha256": "a8c4169690726323dac3c6441f74f7a4d9cafcc08ec42231d72ff28c9471f0ee",
+     "bytes": 2033176
+    },
+    {
+     "path": "data/Forever/foreverObjectDB.lua",
+     "url": "https://raw.githubusercontent.com/Questie/QuestieDB/3d6ad7a607cb17a693858dca58f9e08303402aec/data/Forever/foreverObjectDB.lua",
+     "sha256": "af4536c12c5b1da5fd32cb33be5c9c01d2436f97a5b9f60e2cdd238273b2cc09",
+     "bytes": 1011387
+    },
+    {
+     "path": "data/Forever/foreverQuestDB.lua",
+     "url": "https://raw.githubusercontent.com/Questie/QuestieDB/3d6ad7a607cb17a693858dca58f9e08303402aec/data/Forever/foreverQuestDB.lua",
+     "sha256": "621d4a1670232c047e7d171d8f1fdbd31581458935ee59dd70836016838dc942",
+     "bytes": 1057551
+    },
+    {
+     "path": "src/corrections/enum/zones.lua",
+     "url": "https://raw.githubusercontent.com/Questie/QuestieDB/3d6ad7a607cb17a693858dca58f9e08303402aec/src/corrections/enum/zones.lua",
+     "sha256": "8917ce3de1d25172ffa3ee69389f062169c59f5118d5668c2ce08b3fcd889b31",
+     "bytes": 20720
+    },
+    {
+     "path": "src/corrections/enum/npcs.lua",
+     "url": "https://raw.githubusercontent.com/Questie/QuestieDB/3d6ad7a607cb17a693858dca58f9e08303402aec/src/corrections/enum/npcs.lua",
+     "sha256": "443700aa5af52709db8e59f50af016d7116f55dcb08f88f6373ebe1a068522d3",
+     "bytes": 344
+    },
+    {
+     "path": "src/corrections/Forever/traces/foreverNpcTraces.lua",
+     "url": "https://raw.githubusercontent.com/Questie/QuestieDB/3d6ad7a607cb17a693858dca58f9e08303402aec/src/corrections/Forever/traces/foreverNpcTraces.lua",
+     "sha256": "5c7a92bec7d442e60759d3f9d2cd3341c511726df7882a3ff65bf5799987ce86",
+     "bytes": 1124456
+    },
+    {
+     "path": "src/corrections/Forever/traces/foreverObjectTraces.lua",
+     "url": "https://raw.githubusercontent.com/Questie/QuestieDB/3d6ad7a607cb17a693858dca58f9e08303402aec/src/corrections/Forever/traces/foreverObjectTraces.lua",
+     "sha256": "edd293b93db09dd389e43d18dc8738cb278bf51c81a221f4c7b7044f078021b8",
+     "bytes": 286132
+    },
+    {
+     "path": "src/corrections/Forever/traces/foreverQuestTraces.lua",
+     "url": "https://raw.githubusercontent.com/Questie/QuestieDB/3d6ad7a607cb17a693858dca58f9e08303402aec/src/corrections/Forever/traces/foreverQuestTraces.lua",
+     "sha256": "7053e863bec2c736b3a59908e51e0c1b1a29b677bad9e8113ca5231f51a49e3e",
+     "bytes": 732646
+    },
+    {
+     "path": "src/corrections/Forever/foreverNPCFixes.lua",
+     "url": "https://raw.githubusercontent.com/Questie/QuestieDB/3d6ad7a607cb17a693858dca58f9e08303402aec/src/corrections/Forever/foreverNPCFixes.lua",
+     "sha256": "41f5fa242a4040f87cb284628b4a1472ad04cfd126edf38c04b3254ebc6a14ae",
+     "bytes": 91289
+    },
+    {
+     "path": "src/corrections/Forever/foreverObjectFixes.lua",
+     "url": "https://raw.githubusercontent.com/Questie/QuestieDB/3d6ad7a607cb17a693858dca58f9e08303402aec/src/corrections/Forever/foreverObjectFixes.lua",
+     "sha256": "dd81d695e90e11df24fb48db9a2dbd7903e176532f09b6bf60dcd93d16a02756",
+     "bytes": 35628
+    },
+    {
+     "path": "src/corrections/Forever/foreverQuestFixes.lua",
+     "url": "https://raw.githubusercontent.com/Questie/QuestieDB/3d6ad7a607cb17a693858dca58f9e08303402aec/src/corrections/Forever/foreverQuestFixes.lua",
+     "sha256": "7d68d81fbe82a21611f66e580f0843e164b294c7d9098d50c0fb61f6971c3a38",
+     "bytes": 382273
+    },
+    {
+     "path": "data/Forever/foreverItemDB.lua",
+     "url": "https://raw.githubusercontent.com/Questie/QuestieDB/3d6ad7a607cb17a693858dca58f9e08303402aec/data/Forever/foreverItemDB.lua",
+     "sha256": "987d037b6df94d5b0b1dc326a1670581e3abb952736a4ae055fd9f161328b71c",
+     "bytes": 2181706
+    },
+    {
+     "path": "src/corrections/Forever/traces/foreverItemTraces.lua",
+     "url": "https://raw.githubusercontent.com/Questie/QuestieDB/3d6ad7a607cb17a693858dca58f9e08303402aec/src/corrections/Forever/traces/foreverItemTraces.lua",
+     "sha256": "628b750db2b331ce6563db8458185632eb0fdb7cbb76cb222808de21da2edca1",
+     "bytes": 299743
+    },
+    {
+     "path": "src/corrections/Forever/foreverItemFixes.lua",
+     "url": "https://raw.githubusercontent.com/Questie/QuestieDB/3d6ad7a607cb17a693858dca58f9e08303402aec/src/corrections/Forever/foreverItemFixes.lua",
+     "sha256": "db813bd832da3cff1e3ea9f9eacfd46476415eb14a6f142d6c9a9685983ef119",
+     "bytes": 9182
+    }
+   ]
+  },
+  {
+   "key": "forevercore",
+   "name": "ForeverCore (TrinityCore for the WoW Forever client), forever branch",
+   "repo": "https://github.com/advocaite/TrinityCore",
+   "commit": "fed11fd51575fec66f5a15aa431d5c22491b6823",
+   "licence": "GPL-2.0 (COPYING)",
+   "files": [
+    {
+     "path": "COPYING",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/COPYING",
+     "sha256": "3e4282f9203a67553d018d486ca9ef11728933ab50319783bdf9cf77effc0810",
+     "bytes": 18745
+    },
+    {
+     "path": "sql/custom/world/2026_10_01_03_world_forever_sniff.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_10_01_03_world_forever_sniff.sql",
+     "sha256": "57877931d6e535ee18eac504e855c3433130105875f2b620349af449181240ea",
+     "bytes": 1580715
+    },
+    {
+     "path": "sql/custom/world/2026_10_01_04_world_forever_sniff_npc.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_10_01_04_world_forever_sniff_npc.sql",
+     "sha256": "665093fdba0766352a9fb94d91bbe89fe7cecd06789913b36f746a14fe7b2013",
+     "bytes": 391747
+    },
+    {
+     "path": "sql/custom/world/2026_10_02_00_world_forever_sniff_ai.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_10_02_00_world_forever_sniff_ai.sql",
+     "sha256": "ffaffd2af7e46a3b9cd1142ef3b311eb9d8aace30e19684e4dab25399e40cc5a",
+     "bytes": 25876
+    },
+    {
+     "path": "sql/custom/world/2026_10_02_06_world_forever_sniff_pages.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_10_02_06_world_forever_sniff_pages.sql",
+     "sha256": "683b7376bb62a4518b4b121c27ac9ef18fcd9ae4cc2c019cbe7e67f65a2f067f",
+     "bytes": 14544
+    },
+    {
+     "path": "sql/custom/world/2026_10_03_00_world_forever_sniff_maps.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_10_03_00_world_forever_sniff_maps.sql",
+     "sha256": "2e6b7a8ecd396433a18480df01a713b11b56c09a2ee845e4893305d847966037",
+     "bytes": 345154
+    },
+    {
+     "path": "sql/custom/world/2026_10_05_16_world_skyborne_start_sniff.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_10_05_16_world_skyborne_start_sniff.sql",
+     "sha256": "60b72edf6b8810c2493c253ebd03cd461f06152dfa652de0a1551013a7778956",
+     "bytes": 3759
+    },
+    {
+     "path": "sql/custom/world/2026_10_06_00_world_classic_start_sniff.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_10_06_00_world_classic_start_sniff.sql",
+     "sha256": "926e62b83d1100084c9adc81289770ad3ee86d3cc4db7f947801cd26789efb64",
+     "bytes": 10461
+    },
+    {
+     "path": "sql/custom/world/2026_10_06_03_world_forever_quest_levels_sniff.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_10_06_03_world_forever_quest_levels_sniff.sql",
+     "sha256": "cd4398f61af483efb2f60b76fce28dd4f956567d07c7fc55bf4c5ff7a4a0701e",
+     "bytes": 26709
+    },
+    {
+     "path": "sql/custom/world/2026_10_06_10_world_forever_sniff_70235.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_10_06_10_world_forever_sniff_70235.sql",
+     "sha256": "432997ffee71eedc65f35f1a7ab861c87dcfadbda7feb4838df2b16ddce6c936",
+     "bytes": 53966
+    },
+    {
+     "path": "sql/custom/world/2026_10_11_01_world_forever_sniff_ruins_of_lordaeron.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_10_11_01_world_forever_sniff_ruins_of_lordaeron.sql",
+     "sha256": "b421145f6c09228524cff357f59b97860233ceaf78a2fa75ea3838c1c0d5b041",
+     "bytes": 105130
+    },
+    {
+     "path": "sql/custom/world/2026_10_31_00_world_forever_sniff_templates.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_10_31_00_world_forever_sniff_templates.sql",
+     "sha256": "767b918bddd18157b5cbe952acbb2b60ada80c3fa48998050da5ba666003c2fe",
+     "bytes": 24990
+    },
+    {
+     "path": "sql/custom/world/2026_10_31_51_world_forever_sniff_trade_goods_drop_for_all.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_10_31_51_world_forever_sniff_trade_goods_drop_for_all.sql",
+     "sha256": "976c3f7854a75f7f4922dfc7f2d128f7afe25de0f345f4c256ac08d93574a8c4",
+     "bytes": 764
+    },
+    {
+     "path": "sql/custom/world/2026_11_10_60_world_forever_live_sniffs_1107_1110.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_11_10_60_world_forever_live_sniffs_1107_1110.sql",
+     "sha256": "aff6643b48b07cee83f1d94d1be9205c21c93aa775fdd73f103c44d2e8dda3e7",
+     "bytes": 11430
+    },
+    {
+     "path": "sql/custom/world/2026_11_10_61_world_forever_live_sniff_1110b.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_11_10_61_world_forever_live_sniff_1110b.sql",
+     "sha256": "ec3c021e83be3d6db8036ebf6775fd13f485df4cba099cd0867d1daf66fd6c03",
+     "bytes": 4214
+    },
+    {
+     "path": "sql/custom/world/2026_11_11_10_world_forever_live_sniff_zephras_1110c.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_11_11_10_world_forever_live_sniff_zephras_1110c.sql",
+     "sha256": "642082334af2a8d85a8a4b79c04d58e89a3e45749a91c6ac80de7d79d834f513",
+     "bytes": 31396
+    },
+    {
+     "path": "sql/custom/world/2026_11_11_60_world_forever_live_sniff_teldrassil_1111.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_11_11_60_world_forever_live_sniff_teldrassil_1111.sql",
+     "sha256": "3fc355d7fd8139e9d884f38630e9dc98975d04b88d1abbd18e860bb9c2cf471f",
+     "bytes": 21462
+    },
+    {
+     "path": "sql/custom/world/2026_11_11_62_world_forever_live_sniffs_zephras_1111.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_11_11_62_world_forever_live_sniffs_zephras_1111.sql",
+     "sha256": "cf2fc488270c2beb1af61aadadd7e696dddaea6fa2c11febf97e6d9eea46d278",
+     "bytes": 15055
+    },
+    {
+     "path": "sql/custom/world/2026_11_11_74_world_forever_riverglades_shendralas_nosniff_quests.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_11_11_74_world_forever_riverglades_shendralas_nosniff_quests.sql",
+     "sha256": "359c25c73838df40ef3fe1be14c4b7f2f71578db7be10f3715cfdb80bd9fe47d",
+     "bytes": 84324
+    },
+    {
+     "path": "sql/custom/world/2026_11_12_60_world_forever_live_sniff_zephras_1112.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_11_12_60_world_forever_live_sniff_zephras_1112.sql",
+     "sha256": "5d05a7f8e4d018a485003c9b3c672006dace3191b34b258c0ee2647f5ddbf715",
+     "bytes": 5963
+    },
+    {
+     "path": "sql/custom/world/2026_11_13_60_world_forever_live_sniff_zephras_1113.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_11_13_60_world_forever_live_sniff_zephras_1113.sql",
+     "sha256": "0c9a2ea06b09079ba75e9a513b6be345daf7f294f85f8102ffdd0fa437cd9b75",
+     "bytes": 10265
+    },
+    {
+     "path": "sql/custom/world/2026_11_13_61_world_forever_live_sniff_teldrassil_1113.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_11_13_61_world_forever_live_sniff_teldrassil_1113.sql",
+     "sha256": "cf9838ff873f809a81576eea6221ef081eb0645d231ae8c12e467ebf93426237",
+     "bytes": 5134
+    },
+    {
+     "path": "sql/custom/world/2026_11_13_63_world_forever_live_sniff_darkshore_1113b.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_11_13_63_world_forever_live_sniff_darkshore_1113b.sql",
+     "sha256": "45f52fd4ca091d2d20e8c98fdac22cf9be5824b6f3624f56f06f00e55667484f",
+     "bytes": 3240
+    },
+    {
+     "path": "sql/custom/world/2026_11_14_60_world_forever_live_sniff_barrens_counterattack.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_11_14_60_world_forever_live_sniff_barrens_counterattack.sql",
+     "sha256": "29eb74711d6a8931f639207133b1a3da464c9afb0d89b535418b5f3c764fe53a",
+     "bytes": 2079
+    },
+    {
+     "path": "sql/custom/world/2026_11_15_54_world_forever_live_sniff_westfall_zephras_1115.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_11_15_54_world_forever_live_sniff_westfall_zephras_1115.sql",
+     "sha256": "abc1096d8c91da6a26336932ac02746c8da74db558770cd21bac7dc28716da2a",
+     "bytes": 12912
+    },
+    {
+     "path": "sql/custom/world/2026_11_15_55_world_forever_live_sniff_zephras_1115b.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_11_15_55_world_forever_live_sniff_zephras_1115b.sql",
+     "sha256": "0c220644e662fa7c1f6b75da9406878284b63d48ddc30f4b7a035351db8cc56d",
+     "bytes": 1634
+    },
+    {
+     "path": "sql/custom/world/2026_11_15_56_world_forever_live_sniff_ironforge_1115.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_11_15_56_world_forever_live_sniff_ironforge_1115.sql",
+     "sha256": "8922b0f9dbc088f9ceba11d01d7d74dc1dc71b73376d720a972827469ab493aa",
+     "bytes": 10585
+    },
+    {
+     "path": "sql/custom/world/2026_11_15_59_world_forever_live_sniff_darkshore_darnassus_1115.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_11_15_59_world_forever_live_sniff_darkshore_darnassus_1115.sql",
+     "sha256": "1c09fd0fafad8634a01c6dc518d523b5595f42d802d7cbfb75a42e8a10598428",
+     "bytes": 26602
+    },
+    {
+     "path": "sql/custom/world/2026_11_15_74_world_forever_live_sniff_stormwind_westfall_1115.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_11_15_74_world_forever_live_sniff_stormwind_westfall_1115.sql",
+     "sha256": "38e082e9e5b8051aa40de5d0ae6eb3149cfd86e2a2ea3a1cd7335ce039ce1ee0",
+     "bytes": 34132
+    },
+    {
+     "path": "sql/custom/world/2026_11_16_50_world_forever_live_sniff_northshire_stormwind_1116.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_11_16_50_world_forever_live_sniff_northshire_stormwind_1116.sql",
+     "sha256": "7f5593253128b6cce273b26548d3b8f1192de7e8e8bfeed9c9c1d4c8afd3e6ff",
+     "bytes": 7345
+    },
+    {
+     "path": "sql/custom/world/2026_11_16_58_world_forever_live_sniff_ironforge_1116.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_11_16_58_world_forever_live_sniff_ironforge_1116.sql",
+     "sha256": "ece19a4f8a8b373372429b9a82a4ec8bb84f201fc1cd17c49806b448f0e6afe1",
+     "bytes": 3227
+    },
+    {
+     "path": "sql/custom/world/2026_11_16_78_world_forever_live_sniff_zephras_1116.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_11_16_78_world_forever_live_sniff_zephras_1116.sql",
+     "sha256": "cddfb728e17829bd22df68c6238024fd8003abc13cdd610f170a4198f527993b",
+     "bytes": 2339
+    },
+    {
+     "path": "sql/custom/world/2026_11_18_55_world_forever_live_sniffs_1116_1117.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_11_18_55_world_forever_live_sniffs_1116_1117.sql",
+     "sha256": "b012b33d487f43b00ba2829a20a079baadaa9772a35f4c0738e20e7b9e7ff2a0",
+     "bytes": 4981
+    },
+    {
+     "path": "sql/custom/world/2026_11_20_30_world_forever_live_sniffs_1118_1119.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_11_20_30_world_forever_live_sniffs_1118_1119.sql",
+     "sha256": "e6c3b93c6a5f5588ebef3bc3fca1ac29cc16b7c502d64fa00b55afeb94ed48ea",
+     "bytes": 807
+    },
+    {
+     "path": "sql/custom/world/2026_11_21_30_world_forever_live_sniffs_1120.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_11_21_30_world_forever_live_sniffs_1120.sql",
+     "sha256": "9465c4c343b52ba98e4eee6f9001a6194c683241e1e497aee6efa73ba0328daf",
+     "bytes": 9254
+    },
+    {
+     "path": "sql/custom/world/2026_11_21_31_world_forever_live_sniffs_1120b.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_11_21_31_world_forever_live_sniffs_1120b.sql",
+     "sha256": "faa746c41efe12ebcebf0abb636516e2c791b7b8c1ab962194e9de5159de0205",
+     "bytes": 4531
+    },
+    {
+     "path": "sql/custom/world/2026_11_21_32_world_forever_live_sniffs_1121b.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_11_21_32_world_forever_live_sniffs_1121b.sql",
+     "sha256": "20b4c1ad7e6cbfea1cae7d7816f019bac0e8abbe7bbdaeb19bde58c0041ff8ab",
+     "bytes": 9004
+    },
+    {
+     "path": "sql/custom/world/2026_11_21_33_world_forever_live_sniffs_1121c.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_11_21_33_world_forever_live_sniffs_1121c.sql",
+     "sha256": "8ca3776282883095a9d78d0fc3df0121a46bc23d2e06f70957b5345696941ffa",
+     "bytes": 6190
+    },
+    {
+     "path": "sql/custom/world/2026_11_22_13_world_forever_live_sniff_1122.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_11_22_13_world_forever_live_sniff_1122.sql",
+     "sha256": "30cf4a0fbd09f737ea22f1ee37145eca5de62cd60a78a516edc0d7dfac9a33fb",
+     "bytes": 5179
+    },
+    {
+     "path": "sql/custom/world/2026_11_22_15_world_forever_live_sniff_1122b.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_11_22_15_world_forever_live_sniff_1122b.sql",
+     "sha256": "a105c7c1f789b0c08f5298844316d869ab15ad7dc136e3ee030886e37066961a",
+     "bytes": 4325
+    },
+    {
+     "path": "sql/custom/world/2026_11_22_16_world_forever_live_sniff_1122c.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_11_22_16_world_forever_live_sniff_1122c.sql",
+     "sha256": "dcbcdc1310d43e59bfb24b3bce1edad18b9e89e73f90dc560bbfc2b4636e0f18",
+     "bytes": 794
+    },
+    {
+     "path": "sql/custom/world/2026_11_22_17_world_forever_live_sniff_1122d.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_11_22_17_world_forever_live_sniff_1122d.sql",
+     "sha256": "94f793836096dd9abec2c6ce4e52ca2ab4fa0e6579814bfd82c5d4cccbb150d9",
+     "bytes": 3985
+    },
+    {
+     "path": "sql/custom/world/2026_11_22_18_world_forever_live_sniff_1122e.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_11_22_18_world_forever_live_sniff_1122e.sql",
+     "sha256": "42d18c1d1b28465d9fc06e8de4e2af58df5f4f77b7ea757f463d52878395cbbe",
+     "bytes": 2727
+    },
+    {
+     "path": "sql/custom/world/2026_11_23_60_world_forever_live_sniff_1123.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_11_23_60_world_forever_live_sniff_1123.sql",
+     "sha256": "274defee5b0a585174a6cbd5950a107e6426fbcb8be51305e7cac00d20bfeeac",
+     "bytes": 842
+    },
+    {
+     "path": "sql/custom/world/2026_11_25_82_world_forever_shapers_terrace_live_spawns.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_11_25_82_world_forever_shapers_terrace_live_spawns.sql",
+     "sha256": "c587920da3bc1f6cc7e7a0045387bcacbce495347f0296410946cd0bd3ed3d1e",
+     "bytes": 89072
+    },
+    {
+     "path": "sql/custom/world/2026_11_26_41_world_forever_blackmaw_hold_live_spawns.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_11_26_41_world_forever_blackmaw_hold_live_spawns.sql",
+     "sha256": "84e5b46f32aad89eb923c0046a668e42dda5678c31f72f3b6bf06db8d2cdf5c6",
+     "bytes": 62754
+    },
+    {
+     "path": "sql/custom/world/2026_11_26_45_world_forever_blackmaw_hold_live_spawns_leftovers.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_11_26_45_world_forever_blackmaw_hold_live_spawns_leftovers.sql",
+     "sha256": "a3c6214ebca5ee1e179f70d3beed053bd5b2b6515a501c1edcef80b2764e0aec",
+     "bytes": 1370
+    },
+    {
+     "path": "sql/custom/world/2026_11_27_41_world_forever_riverglades_live_spawns.sql",
+     "url": "https://raw.githubusercontent.com/advocaite/TrinityCore/fed11fd51575fec66f5a15aa431d5c22491b6823/sql/custom/world/2026_11_27_41_world_forever_riverglades_live_spawns.sql",
+     "sha256": "3e602ba9dc5200636f5f342a1cc0ade631f494fa05b9aa6a78e323300a8e6a59",
+     "bytes": 46168
+    }
+   ]
+  },
+  {
+   "key": "foreverdb",
+   "name": "ForeverDB.net addon data",
+   "repo": "https://foreverdb.net",
+   "commit": "data 2026-12-01.2ac31884, build 1.60.1.71139",
+   "licence": "GPL-3.0 with an attribution term (section 7(b)): credit 'Data from ForeverDB.net (https://foreverdb.net)'",
+   "files": [
+    {
+     "path": "Data/NPCs.lua",
+     "url": "https://foreverdb.net/downloads/addon-data/NPCs.lua?v=20f5839641",
+     "sha256": "20f583964119d1ca2482cc23506ce123b876ec33b6392c7a6f65ecb454df9f0f",
+     "bytes": 329541
+    },
+    {
+     "path": "Data/Quests.lua",
+     "url": "https://foreverdb.net/downloads/addon-data/Quests.lua?v=897a873c8d",
+     "sha256": "897a873c8da4571d86c99d40e2ba15a6e6bcaa2d201e6589b4e7fc2c8afa2ba3",
+     "bytes": 71349
+    }
+   ]
+  }
+ ]
+}

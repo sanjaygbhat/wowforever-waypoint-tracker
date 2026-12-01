@@ -226,7 +226,14 @@ end
 for _, id in ipairs({ 4160, 11041, 11042 }) do -- Ainethil, Milla Fairancora, Sylvanna Forestmoon
     local e = DB.units[id]
     local maps = e and Maps(e) or {}
-    check(e and maps[1457] == 1 and not maps[1438], 'Darnassus trainer ' .. id .. ' has one point, on the Darnassus map')
+    -- (players' sightings may add points of their own, all where the trainer stands)
+    local near = true
+    local first
+    for _, p in ipairs(e and DB.Points(e) or {}) do
+        first = first or p
+        if p.m ~= 1457 or math.abs(p.x - first.x) > 0.03 or math.abs(p.y - first.y) > 0.03 then near = false end
+    end
+    check(e and (maps[1457] or 0) >= 1 and not maps[1438] and near, 'Darnassus trainer ' .. id .. ' is only on the Darnassus map, in one place')
 end
 
 -- 3. Controls that must survive: no city point of their own nearby.

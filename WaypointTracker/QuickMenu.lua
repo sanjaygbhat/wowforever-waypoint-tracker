@@ -28,6 +28,12 @@ function QuickMenu.Build(root)
         if WaypointTracker_ClearActive then WaypointTracker_ClearActive() end
     end))
     if clear and clear.SetEnabled then clear:SetEnabled(WP.GetActive() ~= nil) end
+    local stop = root:CreateButton(L.BINDING_STOP, ns.Safe(function()
+        if ns.StopNavigating then ns.StopNavigating(true) end
+    end))
+    if stop and stop.SetEnabled then
+        stop:SetEnabled(WP.GetActive() ~= nil or (ns.Routes and ns.Routes.Run and ns.Routes.Run() ~= nil) or false)
+    end
     -- Nearest mailbox, innkeeper, flight master...: a submenu where the menu
     -- supports one, otherwise the entry opens Find, where the buttons are.
     local Find = ns.Find
@@ -95,6 +101,7 @@ function QuickMenu.Tooltip(owner, withDrag)
     GameTooltip:AddLine(L.MINIMAP_TOOLTIP_LEFT, 0.8, 0.8, 0.8)
     GameTooltip:AddLine(L.MINIMAP_TOOLTIP_RIGHT, 0.8, 0.8, 0.8)
     GameTooltip:AddLine(L.MINIMAP_TOOLTIP_SHIFT, 0.8, 0.8, 0.8)
+    GameTooltip:AddLine(L.MINIMAP_TOOLTIP_CTRL, 0.8, 0.8, 0.8)
     if withDrag then
         GameTooltip:AddLine(L.MINIMAP_TOOLTIP_DRAG, 0.8, 0.8, 0.8)
     end

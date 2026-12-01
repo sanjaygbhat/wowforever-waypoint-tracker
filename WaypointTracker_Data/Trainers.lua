@@ -81,7 +81,6 @@ WaypointTrackerData.trainerLocations = [=[
 4607	Father Lankester	1458:0.4962,0.1546	observed
 5484	Brother Benjamin	1453:0.5076,0.4468;1453:0.5126,0.4577;1453:0.5153,0.4631	observed
 5489	Brother Joshua	1453:0.4964,0.4509	observed
-258785	High Priestess Mims	1455:0.248,0.094	att
 916	Solm Hargrin	1426:0.286,0.683	player
 2122	David Trias	1420:0.325,0.656	observed
 2130	Marion Call	1420:0.6172,0.5208	observed

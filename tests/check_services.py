@@ -276,7 +276,10 @@ class Services(unittest.TestCase):
                 # Exact reviewed inventories replace a lower bound inflated by
                 # the factionless Quickcoin viewer fallback (rv4-3). Alliance: 16
                 # spots since 1.5.1 (three Darnassus zone-map twins collapsed).
-                expected=(16,16) if key.endswith('/Alliance') else (20,22)
+                # 1.6.0: a player's sighting of Auctioneer Beardo (Tanaris) lands
+                # in the next 1% cell, a yard from the shipped spot; the merge keeps
+                # close pairs (docs/data-audit.md), so each side counts one spot more.
+                expected=(16,17) if key.endswith('/Alliance') else (20,23)
                 self.assertEqual((s['identities'],s['spawns']),expected,key)
                 continue
             ids,spawns=minimum[key.split('/')[0]]

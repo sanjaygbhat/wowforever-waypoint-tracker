@@ -839,7 +839,7 @@
     "selection": "Real routes travel spells and reviewed teleport items (tools/travel_items.tsv), reduced columns, via tools/pin_travel_client.py; rows identical in build 1.60.1.70888"
   },
   "trainers/trainers.tsv": {
-    "sha256": "8857143a81003a3049210e9204841173524e05c7f27920ffa849a2d2a598dbc6",
+    "sha256": "0cc5f77eecd592a1a15a11f778b69302b8b618fbae20b386c1dee1b26c3ffbd6",
     "source": "Reviewed pinned sources; per-row URLs, licences and evidence; see docs/data-audit.md",
     "refresh": "ATT 1c4d146b518a3c2cda6d2488a27be6e2638d5360; EG Link e0f8585914c134d9cb5d76756bd065b1e3e92ece; see trainer evidence fixture directories; Classic fact census: VMaNGOS 1fb4909858f3ac558e06613e223f6d7116a9a8fa, CMaNGOS c33f90b8eeb3f8bacb53d5cbfee45075c80b416c, Questie 454b9d072965ee8f1a881429260fcf1fac8d60f7; player coordinates/quest relationship 24c719a76202d2b047392972b5d6770e1fc98a11"
   },

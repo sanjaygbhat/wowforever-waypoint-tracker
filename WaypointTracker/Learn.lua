@@ -1295,7 +1295,7 @@ function Learn.Import(text, st, quiet, tick)
             end
         end
         if tick then
-            tick(2 + #line * 0.03)
+            tick(2 + #line * 0.05)
         end
     end
     if not quiet then
