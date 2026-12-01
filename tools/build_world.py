@@ -278,6 +278,25 @@ def city_positions():
     return out
 
 
+def defined_ids():
+    """{"U"/"O"/"I": ids} that a bundled layer other than this one defines."""
+    import re
+    out = {"U": set(), "O": set(), "I": set()}
+    text = (ROOT / "WaypointTracker_Data/Data.lua").read_text()
+    for letter, name in (("U", "units"), ("O", "objects"), ("I", "items")):
+        block = re.search(r"\b" + name + r" = \[==\[\n(.*?)\]==\]", text, re.S).group(1)
+        out[letter].update(int(l.split("\t", 1)[0]) for l in block.splitlines() if l[:1].isdigit())
+    for fname in ("Curated.lua", "Forever.lua", "ReferenceData.lua"):
+        for line in (ROOT / "WaypointTracker_Data" / fname).read_text().splitlines():
+            f = line.split("\t")
+            if len(f) > 1 and f[1].isdigit() and f[0] in ("N", "O", "I"):
+                out["U" if f[0] == "N" else f[0]].add(int(f[1]))
+    # items the client knows (Items.lua) are all defined
+    for m in re.finditer(r"^(\d+)\t", (ROOT / "WaypointTracker_Data/Items.lua").read_text(), re.M):
+        out["I"].add(int(m.group(1)))
+    return out
+
+
 def sightings():
     """Friendly NPCs' spots in the shared discoveries: {id: {uiMap: [(x, y)]}} (0..1000)."""
     import re
@@ -469,6 +488,22 @@ def build():
         q["givers"] = f"U{nid}"
         report["giver_names_resolved"] += 1
 
+    # Links only to what some bundled layer defines (Data.lua, the stores, this layer):
+    # a giver, hand-in, objective or drop source nobody defines leads nowhere
+    defined = defined_ids()
+    defined["U"].update(resolved["N"])
+    defined["O"].update(resolved["O"])
+    report["links_dropped"] = 0
+
+    def known(refs):
+        keep = []
+        for r in (refs or "").split(","):
+            if r and (r[:1] not in defined or r[1:] in defined[r[:1]] or int(r[1:]) in defined[r[:1]]):
+                keep.append(r)
+            elif r:
+                report["links_dropped"] += 1
+        return ",".join(keep)
+
     lines = ["WTL1\tworld\t1"]
     for i in sorted(resolved["N"]):
         e, sp = resolved["N"][i]
@@ -481,18 +516,20 @@ def build():
         report["O"] += 1
     for i in sorted(quests):
         q = quests[i]
-        giver = ",".join(r for r in q["givers"].split(",") if r[:1] in ("U", "O"))
-        ender = ",".join(r for r in q["enders"].split(",") if r[:1] in ("U", "O"))
-        if not (giver or ender or q["needs"]):
+        giver = known(",".join(r for r in q["givers"].split(",") if r[:1] in ("U", "O")))
+        ender = known(",".join(r for r in q["enders"].split(",") if r[:1] in ("U", "O")))
+        needs = known(q["needs"])
+        if not (giver or ender or needs):
             continue
         lines.append("\t".join(["Q", str(i), clean(q["title"]), q["level"] or "", giver, ender, "", clean(q["text"])[:1000], "",
-                                q["needs"]]).rstrip("\t"))
+                                needs]).rstrip("\t"))
         report["Q"] += 1
     for i in sorted(items):
         it = items[i]
-        if not (it["from"] or it["sold"]):
+        drops, sold = known(it["from"]), known(it["sold"])
+        if not (drops or sold):
             continue
-        lines.append("\t".join(["I", str(i), clean(it["name"]), it["from"], it["sold"]]).rstrip("\t"))
+        lines.append("\t".join(["I", str(i), clean(it["name"]), drops, sold]).rstrip("\t"))
         report["I"] += 1
 
     pins = json.loads((FIX / "sources.json").read_text())

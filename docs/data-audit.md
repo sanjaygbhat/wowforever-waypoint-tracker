@@ -990,9 +990,14 @@ places are left to it (936): verified routes rest on some of its points (quest 5
 Elemental Slave), and a zone edge can put one spot on two maps (Croaky). Identities a
 reviewed audit left out (`tools/nonroutable_v2/package/remaining_exceptions.tsv`: O668493)
 stay out; QuestieDB's traces now name it, a lead for that ledger. Reference-only targets
-(`tools/reference_ids.tsv`) take positions only from QuestieDB; the 74 it places were
-retired from that list (`tools/fixtures/world/retired_reference_ids.tsv`, checked by
-`tests/check_reference_data.lua`) and `ReferenceData.lua` regenerated. A city NPC listed
+(`tools/reference_ids.tsv`) take positions only from QuestieDB. The 99 that now have a
+position (73 placed by this layer, 26 by the merged sightings) were retired from that
+list (`tools/fixtures/world/retired_reference_ids.tsv`, checked by
+`tests/check_reference_data.lua`) and `ReferenceData.lua` regenerated. Links to NPCs,
+objects or items no bundled layer defines are dropped (1,554, mostly drop sources), and
+`tools/validate_quest_data.py` now validates `World.lua` like the other stores (its NPC
+rows may say AH, friendly to both); its 283 suspects are positions over 500 yards from a
+classic spawn, i.e. Forever moves, flagged for review as before. A city NPC listed
 on the zone map around its city a few yards from its city-map spot (any layer) keeps only
 the city copy, as the loader does for classic twins (2). Spots are reduced to Learn.AddSpot's 1% cells and, beyond 30
 per map, to 30 that cover the area (farthest-point sampling); an entry keeps at most 20

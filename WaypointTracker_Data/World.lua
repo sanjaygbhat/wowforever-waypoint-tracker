@@ -2121,6 +2121,7 @@ O	2700		1442:996,727
 O	3658		2521:466,818,436,751,694,681,695,673,516,664,655,659,519,653,410,639,495,546,487,543,659,498,607,487,594,482,498,361,502,356
 O	19586		1456:229,211
 O	63674		2521:499,240
+O	103574		1458:537,752,533,744,540,741,536,731,539,724,535,716,534,709
 O	103813		1422:18,341
 O	105168		1422:13,346
 O	164690	Krom'zar's Banner	1413:445,282
@@ -4180,7 +4181,7 @@ Q	176	WANTED: "Hogger"	11	O68,O156561	U240		Slay the gnoll Hogger and bring his 
 Q	180	WANTED: Lieutenant Fangore	26	O47	U344		Kill Lieutenant Fangore and return to Magistrate Solomon in Lakeshire with his paw.		I3632
 Q	205	Troll Witchery	40	U739	U739		Bring 4 Skullsplitter Fetishes to Brother Nimetz at the Rebel Camp.		I2466
 Q	263	In Defense of the King's Lands	15	U1090	U1090		Mountaineer Wallbang in the southern guard tower wants you to kill 10 Stonesplinter Shaman and 10 Stonesplinter Bonesnappers.		U1164,U1197
-Q	273	Resupplying the Excavation	15	U1105	U2057		Speak with Huldar.		U1379,U2057,U15885
+Q	273	Resupplying the Excavation	15	U1105	U2057		Speak with Huldar.		U1379,U2057
 Q	275	Blisters on The Land	26	U1244	U1244		Kill 8 Fen Creepers, then return to Rethiel the Greenwarden in the Wetlands.		U1040
 Q	286	Return the Statuette	25	O259	U1242		Bring Karl Boran the Menethil Statuette.
 Q	287	Frostmane Hold	9	U1252	U1252		Explore Frostmane Hold, and kill 5 Frostmane Headhunters for Senir Whitebeard in Kharanos.		U1123
@@ -4209,9 +4210,9 @@ Q	474	Defeat Nek'rosh	32	O1609,O630696	U2104		Kill Chieftain Nek'rosh  Bring Nek
 Q	479	Ambermill Investigations	16	U2121	U2121		Obtain 8 Dalaran Pendants for Shadow Priest Allister at the Sepulcher.		I3354
 Q	480	The Weaver	22	U2121	U2121		Kill the Dalaran archmage, then retrieve his staff for Shadow Priest Allister at the Sepulcher.		I3515
 Q	484	Young Crocolisk Skins	22	U2094	U2094		Obtain 4 Young Crocolisk Skins for James Halloran in Menethil Harbor.		I3397
-Q	490	Bounty: Gnarlpine Furbolg	8	U2155	U2155		Shayla Nightbreeze on the road outside of Darnassus wants you to bring her 15 Gnarlpine Fangs.		I5220
-Q	510	Foreboding Plans	34	O1740,O186420,O556628	U2276		Bring the Foreboding Plans to Magistrate Maleb in Southshore.
-Q	511	Encrypted Letter	34	O1740,O186420,O556628	U2277		Bring the Encrypted Letter to Loremaster Dibbs in Southshore.
+Q	490	Bounty: Gnarlpine Furbolg	8	U2155	U2155		Shayla Nightbreeze on the road outside of Darnassus wants you to bring her 15 Gnarlpine Fangs.
+Q	510	Foreboding Plans	34	O1740,O556628	U2276		Bring the Foreboding Plans to Magistrate Maleb in Southshore.
+Q	511	Encrypted Letter	34	O1740,O556628	U2277		Bring the Encrypted Letter to Loremaster Dibbs in Southshore.
 Q	526	Lightforge Ingots	29	U1217	U1217		Gather 5 lightforge ingots, then return to Glorin Steelbrow in the Wetlands.		I2702
 Q	536	Down the Coast	30	U2228	U2228		Kill 10 Torn Fin Tidehunters and 10 Torn Fin Oracles for Lieutenant Farren Orinelle in Southshore.		U2376,U2377
 Q	544	Prison Break In	34	U2410	U2410		Find the traitors and recover their artifacts, then return to Magus Voidglare in Tarren Mill.		I3688,I3689,I3690,I3691
@@ -4224,7 +4225,6 @@ Q	569	The Defense of Grom'gol	37	U2464	U2464		Commander Aggro'gosh of the Grom'g
 Q	583	Welcome to the Jungle	30	U716	U715		Speak with Hemet Nesingwary
 Q	590	A Rogue's Deal	5	U6784	U6784		Defeat Calvin Montague in Deathknell.		U6784
 Q	614	The Captain's Chest	51				Bring Smotts' Chest to Hecklebury Smotts in Booty Bay.		I3932
-Q	618	Facing Negolash	50				Bring 10 Barbecued Buzzard Wings and 5 bottles of Junglevine Wine to Captain Smotts' Lifeboat.  Kill Negolash, and bring Smotts' Cutlass to Captain Smotts in Stranglethorn.		I3935
 Q	656	Summoning the Princess	50	U2785	O138492		Go to the Shards of Myzrael, summon her and defeat her.  Gather her Eldritch Shackles and bind them to the Shards of Myzrael.		I4473
 Q	684	WANTED: Marez Cowl	39	O2713	U2700		Bring Marez's head to Captain Nials at Refuge Pointe.		I4515
 Q	685	WANTED: Otto and Falconcrest	40	O2713	U2700		Bring Otto's Head and Falconcrest's Head to Captain Nials at Refuge Pointe.		I4516,I4517
@@ -4243,7 +4243,7 @@ Q	976	Supplies to Auberdine	24	U4484	U3663		Speak with Delgren the Purifier at M
 Q	982	Deep Ocean, Vast Sea	17	U6301	U6301		Recover the Silver Dawning's Lockbox and the Mist Veil's Lockbox for Gorbold Steelhand in Auberdine. Both items should be found aboard the wreckage of the ships to the north of the village.		I12191,I12192
 Q	1045	Raene's Cleansing	30	U3897	U3897		Kill Ran Bloodtooth and 4 Bloodtooth Guards and return to Krolg near Lake Mystral.		U3932,I5388
 Q	1046	Raene's Cleansing	30	U3897	U3691		Bring Ran Bloodtooth's Skull and Dartol's Rod of Transformation to Raene Wolfrunner in Astranaar.		I5462
-Q	1049	Compendium of the Fallen	38	U3978	U3978		Retrieve the Compendium of the Fallen from the Monastery in Tirisfal Glades and return to Sage Truthseeker in Thunder Bluff.		I5535
+Q	1049	Compendium of the Fallen	38	U3978	U3978		Retrieve the Compendium of the Fallen from the Monastery in Tirisfal Glades and return to Sage Truthseeker in Thunder Bluff.
 Q	1079	Covert Ops - Alpha	22	U4077	U4077		Retrieve the Venture Co.'s Engineering Plans from the lumber mill in Windshear Crag.		I5718
 Q	1080	Covert Ops - Beta	22	U4077	U4077		Retrieve the Venture Co. Letters from Windshear Mine at the east end of Windshear Crag.		I5717
 Q	1085	On Guard in Stonetalon	21	U4080	U4077		Speak to Gaxim.
@@ -4294,7 +4294,7 @@ Q	3982	What Is Going On?	54	U9020	U9020		Defend Gor'shak.
 Q	4001	What Is Going On?	54	U9020	U4949		Speak with Kharan Mighthammer and gather information about Princess Moira Bronzebeard's kidnapping. Take that information to Thrall in Orgrimmar.  You recall Gor'shak mentioning that Kharan is being held in a cell nearby.
 Q	4485	The Tome of Nobility	40	U5491	U6171		Speak to Duthorian Rall in Stormwind.
 Q	4486	The Tome of Nobility	40	U5149	U6171		Speak to Duthorian Rall in Stormwind.
-Q	4763	The Blackwood Corrupted	18	U3649	U3649		Fill the Empty Cleansing Bowl at the Auberdine Moonwell.  Gather a sample of fruit, nut, and grain from the northern Blackwood furbolg camps.  Mix the bowl and place it near the bonfire closest to the Cliffspring River at the northern camp, thus summoning the satyr corruptor.  Take the Talisman of Corruption and bring it to Thundris Windweaver in Auberdine.		I12355
+Q	4763	The Blackwood Corrupted	18	U3649	U3649		Fill the Empty Cleansing Bowl at the Auberdine Moonwell.  Gather a sample of fruit, nut, and grain from the northern Blackwood furbolg camps.  Mix the bowl and place it near the bonfire closest to the Cliffspring River at the northern camp, thus summoning the satyr corruptor.  Take the Talisman of Corruption and bring it to Thundris Windweaver in Auberdine.
 Q	4921	Lost in Battle	20	U3432	U3432		Find Mankrik's wife and then return to him in the Crossroads.		U10668
 Q	5147	WANTED: Arnak Grimtotem	29	O176115	U10537		Slay Arnak Grimtotem and bring proof of your deed to Cliffwatcher Longhorn in Freewind Post.		I12884
 Q	5244	The Ruins of Kel'Theril	56	U11079	U10301		Speak with Jaron Stoneshaper in Starfall Village.
@@ -4333,15 +4333,15 @@ Q	7383	Crown of the Earth	11	U3515	U3515		Fill the Amethyst Phial and bring it b
 Q	7581	The Prison's Bindings	60	U14463	U14463		Travel to Dire Maul in Feralas and recover 15 Satyr Blood from the Wildspawn Satyr that inhabit the Warpwood Quarter. Return to Daio in the Tainted Scar when this is done.		I18603
 Q	7582	The Prison's Casing	60	U14463	U14463		Travel to Darkwhisper Gorge in Winterspring and recover 5 Tears of the Hederine from the Hederine demons that occupy the gorge. Return to Daio in the Tainted Scar when you have completed this task.		I18604
 Q	7790	River Ends		U270191	O668183
-Q	8105	The Battle for Arathi Basin!	55	U14983	U14983		Assault the mine, the lumber mill, the blacksmith and the farm, then return to Field Marshal Oslight in Refuge Pointe.		U15002,U15003,U15004,U15005
-Q	8120	The Battle for Arathi Basin!	55	U15021	U15021		Assault the Arathi Basin mine, lumber mill, blacksmith and stable, and then return to Deathmaster Dwire in Hammerfall.		U15001,U15002,U15004,U15005
+Q	8105	The Battle for Arathi Basin!	55	U14983	U14983		Assault the mine, the lumber mill, the blacksmith and the farm, then return to Field Marshal Oslight in Refuge Pointe.
+Q	8120	The Battle for Arathi Basin!	55	U15021	U15021		Assault the Arathi Basin mine, lumber mill, blacksmith and stable, and then return to Deathmaster Dwire in Hammerfall.
 Q	8152	Rapid Escape		O668183
-Q	8166	The Battle for Arathi Basin!	45	U14983	U14983		Assault the mine, the lumber mill, the blacksmith and the farm, then return to Field Marshal Oslight in Refuge Pointe.		U15002,U15003,U15004,U15005
-Q	8167	The Battle for Arathi Basin!	35	U14983	U14983		Assault the mine, the lumber mill, the blacksmith and the farm, then return to Field Marshal Oslight in Refuge Pointe.		U15002,U15003,U15004,U15005
-Q	8168	The Battle for Arathi Basin!	25	U14983	U14983		Assault the mine, the lumber mill, the blacksmith and the farm, then return to Field Marshal Oslight in Refuge Pointe.		U15002,U15003,U15004,U15005
-Q	8169	The Battle for Arathi Basin!	45	U15021	U15021		Assault the Arathi Basin mine, lumber mill, blacksmith and stable, and then return to Deathmaster Dwire in Hammerfall.		U15001,U15002,U15004,U15005
-Q	8170	The Battle for Arathi Basin!	35	U15021	U15021		Assault the Arathi Basin mine, lumber mill, blacksmith and stable, and then return to Deathmaster Dwire in Hammerfall.		U15001,U15002,U15004,U15005
-Q	8171	The Battle for Arathi Basin!	25	U15021	U15021		Assault the Arathi Basin mine, lumber mill, blacksmith and stable, and then return to Deathmaster Dwire in Hammerfall.		U15001,U15002,U15004,U15005
+Q	8166	The Battle for Arathi Basin!	45	U14983	U14983		Assault the mine, the lumber mill, the blacksmith and the farm, then return to Field Marshal Oslight in Refuge Pointe.
+Q	8167	The Battle for Arathi Basin!	35	U14983	U14983		Assault the mine, the lumber mill, the blacksmith and the farm, then return to Field Marshal Oslight in Refuge Pointe.
+Q	8168	The Battle for Arathi Basin!	25	U14983	U14983		Assault the mine, the lumber mill, the blacksmith and the farm, then return to Field Marshal Oslight in Refuge Pointe.
+Q	8169	The Battle for Arathi Basin!	45	U15021	U15021		Assault the Arathi Basin mine, lumber mill, blacksmith and stable, and then return to Deathmaster Dwire in Hammerfall.
+Q	8170	The Battle for Arathi Basin!	35	U15021	U15021		Assault the Arathi Basin mine, lumber mill, blacksmith and stable, and then return to Deathmaster Dwire in Hammerfall.
+Q	8171	The Battle for Arathi Basin!	25	U15021	U15021		Assault the Arathi Basin mine, lumber mill, blacksmith and stable, and then return to Deathmaster Dwire in Hammerfall.
 Q	8234	Sealed Azure Bag	52	U6768	U8379		Retrieve the Sealed Azure Bag from the Timbermaw Shaman in Azshara. Then take the bag to Archmage Xylem, also found in Azshara.		I19775
 Q	8249	Junkboxes Needed	60	U6707	U6707				I16885
 Q	8356	Flexing for Nougat	60	U6740	U6740		Do a flex emote at Innkeeper Allison, and in exchange you'll receive Stormwind Nougat!
@@ -4349,7 +4349,7 @@ Q	8409	Ruined Kegs	60	O180570	U15197		Return to Darkcaller Yanka at the Wickerma
 Q	8414	Dispelling Evil	52	U10838	U1854		Collect 20 Minion's Scourgestones and bring them to High Priest Thel'danis in the Western Plaguelands.		I12840
 Q	8551	The Captain's Chest	47	U2500	U2500		Bring Smotts' Chest to Hecklebury Smotts in Booty Bay.		I3932
 Q	8553	The Captain's Cutlass	50	U2500	U2594		Speak with Sprogger.
-Q	8554	Facing Negolash	50	U2594	U2500		Bring 10 Barbecued Buzzard Wings and 5 bottles of Junglevine Wine to Captain Smotts' Lifeboat.  Kill Negolash, and bring Smotts' Cutlass to Captain Smotts in Stranglethorn.		I3935
+Q	8554	Facing Negolash	50	U2594	U2500		Bring 10 Barbecued Buzzard Wings and 5 bottles of Junglevine Wine to Captain Smotts' Lifeboat.  Kill Negolash, and bring Smotts' Cutlass to Captain Smotts in Stranglethorn.
 Q	8922	A Supernatural Device	60	U16013,U230319	U16014		Bring the Sealed Blood Container to Mux Manascrambler inside Gadgetzan in Tanaris.
 Q	8923	A Supernatural Device	60	U16012,U230317	U16014		Take the Sealed Venom Container to Mux Manascrambler in Gadgetzan.
 Q	8929	In Search of Anthion	60	U16013,U230319	U16016		Use the Extra-Dimensional Ghost Revealer at the entrance to Stratholme and speak with the ghost of Anthion Harmon.
@@ -4360,7 +4360,6 @@ Q	8978	Return to Mokvar	60	U16014	U16012,U230317		Return to Mokvar in Orgrimmar 
 Q	8997	Back to the Beginning	60	U16033	U16013,U230319		Speak with Deliana at The High Seat in Ironforge.
 Q	8998	Back to the Beginning	60	U16033	U16012,U230317		Speak with Mokvar at Grommash Hold in Orgrimmar's Valley of Wisdom.
 Q	60860	Your Reward has Arrived!	60	U5111,U6735,U6740,U6741,U6746,U6929	U5111,U6735,U6740,U6741,U6746,U6929
-Q	60870	A Special Gift	60	U17249	U17249
 Q	65593	Hearts of the Lovers	20	U5693	U5675		Bring the hearts of Avelina Lilly and Isaac Pearson to Carendin Halgar in the Temple of the Damned.		I190179,I190180
 Q	65597	The Binding	20	U5675	U5675		Using the Lovers' Hearts, summon and subdue an incubus, then return the Lovers' Hearts to Carendin Halgar in the Magic Quarter of the Undercity.		U185335
 Q	65601	Love Hurts	20	U5909	U3363		Speak with Magar in Orgrimmar.
@@ -4393,7 +4392,7 @@ Q	78307	The Horn of Xelthos	23	O410369	O410369
 Q	78676	The Eye of Bhossca	35	O410369	O410369		Find The Eye of Bhossca inside of the Scarlet Monastery. Then, return it to C's dead drop near Pyrewood Village. You must complete the job alone.		I210953
 Q	78699	The Eye of Bhossca		O410369	O410369
 Q	78823	Terror of the Desert Skies	40		U715		Bring the Primitive Drawing to Hemet Nesingwary in Stranglethorn Vale.		I211269
-Q	78830	Terror of the Desert Skies	40	U715	U715		Get a Crimson Trophy Quill from Gharrik in the Badlands. Then, return to Hemet Nesingwary in Stranglethorn Vale.		I211293
+Q	78830	Terror of the Desert Skies	40	U715	U715		Get a Crimson Trophy Quill from Gharrik in the Badlands. Then, return to Hemet Nesingwary in Stranglethorn Vale.
 Q	79007	... and that note you found	22	O415106	O415107		Charred remains of the note serve as your only guide.
 Q	79008	... and that note you found	22	O415107	O415106,O417072		Charred remains of the note serve as your only guide.
 Q	79091	Archmage Antonidas: The Unabridged Autobiography	20	U211022,U211033,O386691	U211022,U211033				I203754
@@ -4406,12 +4405,12 @@ Q	79097	Baxtan: On Destructive Magics	20	U211022,U211033,O407566	U211022,U211033
 Q	79192	Stepping Stones	24	O417072,O424010	O424005		You tear the note from the plank and read the scrawled writing.
 Q	79229	Highway Robbery	40	O417353	U11438		Find someone in Desolace who knows about the pillaged campsite.
 Q	79235	On the Lam	40	U11438	U215643		Find one of the Desolace marauders.
-Q	79236	Cherry for Your Thoughts?	40	U215643	U215643		Bring a Cherry Grog to Tokal, in Booty Bay, to hear the rest of her story.		I4600
+Q	79236	Cherry for Your Thoughts?	40	U215643	U215643		Bring a Cherry Grog to Tokal, in Booty Bay, to hear the rest of her story.
 Q	79242	No Honor Among Thieves	40	U215643	O418855		Find Illari Duskfeather on the coast of Arathi Highlands, and get access to her cache of stolen loot.		U215655
 Q	79358	Storm, Earth, and Fire	43	U259023	U259023		Collect 5 Twisted Fire Totems, 5 Twisted Earth Totems, 5 Twisted Air Totems, and 5 Twisted Water Totems for Veyric Thunderhame in Arathi Highlands.		I274044,I274045,I274046,I274047
 Q	79360	Elemental Aid	33	U5905	U4722		Defeat Charlga Razorflank in Razorfen Kraul and collect information on the quilboar's plans.		I274463
 Q	79361	Storm, Earth, and Fire	43	U5905	U5905		Collect 5 Twisted Fire Totems, 5 Twisted Earth Totems, 5 Twisted Air Totems, and 5 Twisted Water Totems for Prate Cloudseer in Thousand Needles.		I274044,I274045,I274046,I274047
-Q	79362	Grant's Shield	25		U268		Find Grant's Mace on one of the skeletons in Raven Hill Cemetery then return to Sirra Von'Indie in Darkshire for more information.		I281146
+Q	79362	Grant's Shield	25		U268		Find Grant's Mace on one of the skeletons in Raven Hill Cemetery then return to Sirra Von'Indie in Darkshire for more information.
 Q	79363	Silvia's Sword	27		U268		Defeat 7 Defias Night Blades and 7 Defias Enchanters in Addle's Stead then return to Sirra Von'Indi in Darkshire for more information.		U909,U910
 Q	79364	Eyes on the Sky	33	U4722	U5905		Speak with Prate Cloudseer in Thousand Needles.
 Q	79365	With Wind Beneath Your Wings	40	U6176	U4722		Return to Rau Cliffrunner in Thousand Needles at Freewind Post.
@@ -4474,32 +4473,32 @@ Q	84138	Frosty Favors	60	U228956	U228216		Explain the book situation to Doctor J
 Q	84146	Red Bag Blues	60	U228216	O457056		Locate the Red Bag that Nami in Everlook lost in a zeppelin mishap over Burning Steppes.
 Q	84147	An Earnest Proposition	60	U230319	U230319		Acquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Wildheart Bracers to Deliana in Ironforge.		I16714,I21928
 Q	84148	An Earnest Proposition	60	U230319	U230319		Acquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Beaststalker's Bindings to Deliana in Ironforge.		I16681,I21928
-Q	84149	An Earnest Proposition	60	U230319	U230319		Acquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Magister's Bindings to Deliana in Ironforge.		I16683,I21928
+Q	84149	An Earnest Proposition	60	U230319	U230319		Acquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Magister's Bindings to Deliana in Ironforge.		I21928
 Q	84150	An Earnest Proposition	60	U230319	U230319		Acquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Lightforge Bracers to Deliana in Ironforge.		I16722,I21928
 Q	84151	An Earnest Proposition	60	U230319	U230319		Acquire 15 Winterspring Blood Samples and 20 gold and bring them along with 1 set of Devout Bracers to Deliana in Ironforge.		I16697,I21928
 Q	84152	An Earnest Proposition	60	U230319	U230319		Acquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Shadowcraft Bracers to Deliana in Ironforge.		I16710,I21928
 Q	84153	An Earnest Proposition	60	U230319	U230319		Acquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Dreadmist Bracers to Deliana in Ironforge.		I16703,I21928
-Q	84154	An Earnest Proposition	60	U230319	U230319		Acquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Bracers of Valor to Deliana in Ironforge.		I16735,I21928
+Q	84154	An Earnest Proposition	60	U230319	U230319		Acquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Bracers of Valor to Deliana in Ironforge.		I21928
 Q	84155	An Earnest Proposition	60	U230317	U230317		Acquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Wildheart Bracers to Mokvar in Orgrimmar.		I16714,I22381
 Q	84156	An Earnest Proposition	60	U230317	U230317		Acquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Beaststalker's Bindings to Mokvar in Orgrimmar.		I16681,I22381
-Q	84157	An Earnest Proposition	60	U230317	U230317		Acquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Magister's Bindings to Mokvar in Orgrimmar.		I16683,I22381
+Q	84157	An Earnest Proposition	60	U230317	U230317		Acquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Magister's Bindings to Mokvar in Orgrimmar.		I22381
 Q	84158	An Earnest Proposition	60	U230317	U230317		Acquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Devout Bracers to Mokvar in Orgrimmar.		I16697,I22381
 Q	84159	An Earnest Proposition	60	U230317	U230317		Acquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Shadowcraft Bracers to Mokvar in Orgrimmar.		I16710,I22381
 Q	84160	An Earnest Proposition	60	U230317	U230317		Acquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Bindings of the Elements to Mokvar in Orgrimmar.		I16671,I22381
 Q	84161	An Earnest Proposition	60	U230317	U230317		Acquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Dreadmist Bracers to Mokvar in Orgrimmar.		I16703,I22381
-Q	84162	An Earnest Proposition	60	U230317	U230317		Acquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Bracers of Valor to Mokvar in Orgrimmar.		I16735,I22381
+Q	84162	An Earnest Proposition	60	U230317	U230317		Acquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Bracers of Valor to Mokvar in Orgrimmar.		I22381
 Q	84163	Just Compensation	60	U230319	U230319		Bring a Wildheart Belt and a set of Wildheart Gloves Deliana in Ironforge.		I16716,I16717
-Q	84164	Just Compensation	60	U230319	U230319		Bring a Beaststalker's Belt and a set of Beaststalker's Gloves to Deliana in Ironforge.		I16676,I16680
+Q	84164	Just Compensation	60	U230319	U230319		Bring a Beaststalker's Belt and a set of Beaststalker's Gloves to Deliana in Ironforge.		I16676
 Q	84165	Just Compensation	60	U230319	U230319		Bring a Magister's Belt and a set of Magister's Gloves to Deliana in Ironforge.		I16684,I16685
 Q	84166	Just Compensation	60	U230319	U230319		Bring a Lightforge Belt and a set of Lightforge Gauntlets to Deliana in Ironforge.		I16723,I16724
-Q	84167	Just Compensation	60	U230319	U230319		Bring a Devout Belt and a set of Devout Gloves to Deliana in Ironforge.		I16692,I16696
+Q	84167	Just Compensation	60	U230319	U230319		Bring a Devout Belt and a set of Devout Gloves to Deliana in Ironforge.		I16692
 Q	84168	Just Compensation	60	U230319	U230319		Bring a Shadowcraft Belt and a set of Shadowcraft Gloves to Deliana in Ironforge.		I16712,I16713
 Q	84169	Just Compensation	60	U230319	U230319		Bring a Dreadmist Belt and a set of Dreadmist Wraps to Deliana in Ironforge.		I16702,I16705
 Q	84170	Just Compensation	60	U230319	U230319		Bring a Belt of Valor and a set of Gauntlets of Valor to Deliana in Ironforge.		I16736,I16737
 Q	84171	Just Compensation	60	U230317	U230317		Bring a Wildheart Belt and a set of Wildheart Gloves to Mokvar in Orgrimmar.		I16716,I16717
-Q	84172	Just Compensation	60	U230317	U230317		Bring a Beaststalker's Belt and a set of Beaststalker's Gloves to Mokvar in Orgrimmar.		I16676,I16680
+Q	84172	Just Compensation	60	U230317	U230317		Bring a Beaststalker's Belt and a set of Beaststalker's Gloves to Mokvar in Orgrimmar.		I16676
 Q	84173	Just Compensation	60	U230317	U230317		Bring a Magister's Belt and a set of Magister's Gloves to Mokvar in Orgrimmar.		I16684,I16685
-Q	84174	Just Compensation	60	U230317	U230317		Bring a Devout Belt and a set of Devout Gloves to Mokvar in Orgrimmar.		I16692,I16696
+Q	84174	Just Compensation	60	U230317	U230317		Bring a Devout Belt and a set of Devout Gloves to Mokvar in Orgrimmar.		I16692
 Q	84175	Just Compensation	60	U230317	U230317		Bring a Shadowcraft Belt and a set of Shadowcraft Gloves to Mokvar in Orgrimmar.		I16712,I16713
 Q	84176	Just Compensation	60	U230317	U230317		Bring a Cord of the Elements and a set of Gauntlets of the Elements to Mokvar in Orgrimmar.		I16672,I16673
 Q	84177	Just Compensation	60	U230317	U230317		Bring a Dreadmist Belt and a set of Dreadmist Wraps to Mokvar in Orgrimmar.		I16702,I16705
@@ -4558,7 +4557,7 @@ Q	86747	Legashi Horns			U235903
 Q	86752	Report to Rageroar	53	U235903	U236573		Speak with Gatekeeper Rageroar at Ursolan.
 Q	86757	Slowing the Orc Advance	30	U3955	U3955		Bring 6 Jagged Orc Swords and 4 Curved Orc Daggers to Shandrina.		I279505,I279507
 Q	86758	Twisting the Knife	16	U1154	U1154		Find and defeat the crocolisk Daggerfang and bring back Marek's knife.		I279591
-Q	86776	Ingredients for the Forge	30	U167	U167		Bring 10 Bronze Bars to Morhan Coppertongue.		I2841
+Q	86776	Ingredients for the Forge	30	U167	U167		Bring 10 Bronze Bars to Morhan Coppertongue.
 Q	86777	Master Feardred	53	U236770	U236770		Kill Master Feardred, and bring his amulet to Korsa.		I235334
 Q	86784	Sticks and Bones	7	U1742	U265812		Collect 6 Dry Branches and bring them to Eleanor Shackleton.		I279991
 Q	86791	Missing Blackmaw Scouts	53	U236573	U236770		Find the Blackmaw scouting party near the Legashi camps east of Ursolan.
@@ -4599,7 +4598,7 @@ Q	89015	Deadliest Catch	56	U240482	U240482		Bring a Mammoth Shark Steak to Berdu
 Q	89037	Murloc Thieves	52	U239831	U239831		Take the Memory Crystal from Razorgill near the Tower of Eldara, and bring it to Saria Fairmoon in Azshara.		I238385
 Q	89038	A Monumental Task	55	U239831	U239831		Search for the Mark of the Queen among the ruins of the Ravencrest Monument, and bring it to Saria Fairmoon in Azshara.		I238517
 Q	89053	Your Final Reward	55	U239831	O527828		See what Saria has to show you.
-Q	89228	Winter Frontier Fishery	48	U240482	U240482		Fish up 10 Winter Squid for Berdun Cliffbrew at Talrendis Point, in Azshara.		I13755
+Q	89228	Winter Frontier Fishery	48	U240482	U240482		Fish up 10 Winter Squid for Berdun Cliffbrew at Talrendis Point, in Azshara.
 Q	89470	Ill Tidings	55	O527828	U239822		Bring Saria's Knapsack back to Commander Truesong at Talrendis Point.
 Q	90487	Ancient Allies	56	U256222	U248366		Travel west from the hermit's cave to find an outpost of ancients and dryads on the lower slopes of Mount Hyjal.
 Q	90647	The Staff of the Mountain	57	U256222	U40833		Bring the Staff of the Mountain to Tiala Whitemane at the Summit of Eternity.
@@ -4629,7 +4628,7 @@ Q	91568	Long Walks on the Beach	51	U247473	U247473		Dig up 10 Highborne Treasure
 Q	91569	Blue Gold	53	U247473	U247473		Bring a Mana-Siphoning Wand to Izvi Gildfizz at Valormok.		I246680
 Q	91607	Pay Dirt!	53		U247473		Find someone to appraise the Humongous Crystal.		I246888
 Q	91608	Gettin' Buzzed	48	U3621	U3621		Gather 5 Wild Honey from Wasp Nests using Kurll's Pellet Gun.		I238503
-Q	91610	Winter Frontier Fishery	48	U3621	U3621		Fish up 10 Winter Squid for Kurll at Valormok.		I13755
+Q	91610	Winter Frontier Fishery	48	U3621	U3621		Fish up 10 Winter Squid for Kurll at Valormok.
 Q	91611	Deadliest Catch	56	U3621	U3621		Bring a Mammoth Shark Steak to Kurll at Valormok.		I238507
 Q	91685	Ley of the Land	54	U247473	U247473		Use the Mana-Siphoning Wand on the Leyline Rift in Lake Mennar and bring the Tear of Mennar to Izvi Gildfizz.		I246938
 Q	91688	To the Summit of Eternity	59	U244517	U254915		Travel to the Summit of Eternity and speak with the druids about the survivor village.
@@ -4708,7 +4707,7 @@ Q	92124	Book Inventory	2	U951	U247229		Speak to Daniel, Brother Paxton's assista
 Q	92147	Highfeather Helper	58	U260825	U260825		Slay 18 Wormwing harpies on Mount Hyjal and bring their feathers to Phoebe Highfeather.		I268997
 Q	92169	Paying Back the Pact	59	U40833	U40833		Use the Staff of the Mountain on 10  members of the Blackthorne Pact on the Summit of Eternity to remove their wards and then kill them.
 Q	92171	Taking to New Heights	58	U256222	U254131		Travel to the Shrine of Aviana on Mount Hyjal and seek out Skylord Omnuron for aid.
-Q	92189	Back to the Grind	57	U265866	U265866		Bring 2 Dense Sharpening Stones and 2 Dense Grinding Stones to Trigg Ironhand in Elderwild on Mount Hyjal.		I12404,I12644
+Q	92189	Back to the Grind	57	U265866	U265866		Bring 2 Dense Sharpening Stones and 2 Dense Grinding Stones to Trigg Ironhand in Elderwild on Mount Hyjal.		I12644
 Q	92317	Stolen Life	58	U267113	U256222		Acquire a Drop of Stolen Life from the Scourge in the ruins on Mount Hyjal, then return to Ketharas.		I272973
 Q	92328	Siegecraft	56	U249235	U249235		Turn the two gears and connect the two battery terminals on both sides of Kaylaena's Glaive Thrower.
 Q	92329	Drum Up Trouble	60	U249235	U249235		Walk to the ridge south of Kaylaena's workshop and find a way to make a loud distracting commotion to draw the chimaera Ghansurok in range to be attacked.
@@ -4761,7 +4760,7 @@ Q	92519	Ward Restocking	36	U12920	U12920		Pick up a case of Packaged Tonics at J
 Q	92528	Among the Faithful	8	U257065	U251523		Look around Falaath Village to learn about the cult's intentions in the Shen'dar Highlands.		U254128
 Q	92529	Falaath Village	8	U251904	U257065		Report to Missionary Jasaan near the entrance to Falaath Village.  If you lose your Mark of Akir, speak with Sania Silverstream in Shen'dar Village to regain the effect.
 Q	92532	The Warrior's Path	2	U251361	U251964		Read the Crumpled Note you've been given, then seek out Blademaster Ren inside the Thendal Village watchtower.
-Q	92533	Twisted Tools	60	U243855	U243855		Recover a Wicked Ritualist's Kris and a Recoiling Gnarlybark Staff from Blackthorne cultists.		I273828,I273832
+Q	92533	Twisted Tools	60	U243855	U243855		Recover a Wicked Ritualist's Kris and a Recoiling Gnarlybark Staff from Blackthorne cultists.
 Q	92544	Al'Aketh Thugs	5	U252095	U252095		Slay 6 Al'Aketh Brutes, 4 Al'Aketh Neophytes, and Malduko Cloudcrush in Thendal Grove.		U251145,U251448,U256935
 Q	92550	Havoc in the Highlands	8	U251523	U251523		Travel to the ruins of Falaath Village and slay 6 Al'Aketh Stormcallers, 4 Living Lightning and take the head of Commander Cyclas.		U251662,U252068,I252661
 Q	92551	Stolen Supplies	8	U252172	U252172		Collect 10 packs of Stolen Shen'dar Supplies from Falaath Village in the Shen'dar Highlands.		I252760
@@ -4811,12 +4810,12 @@ Q	92749	A Dynamite Plan	16	U11026	U11026		Obtain 10 Rough Dynamite from crafting
 Q	92750	Detonation at a Distance	16	U11026	U1325		Talk to someone in Stormwind Intelligence about acquiring a remote detonator.
 Q	92751	Detonation at a Distance	16	U1325	U11026		Bring the Remote Detonator Kit to Sprite Jumpsprocket in the Dwarven District of Stormwind.
 Q	92752	Explosive Consultation	16	U11026	U253092		Return to Alba Fairmoon in Westfall.
-Q	92753	Destruction in Deadmines	18	U253092	U253279		Find the forge hidden in the Deadmines, and plant the Extra-Destructive Explosives nearby. Then, meet up with Alba Fairmoon at the Deadmines exit.		U253370
-Q	92754	A New Need for Shadow Protection	35	U253097	U253097		Maintain your reputation with the Magram, and bring 3 Greater Shadow Protection Potions to Mirda in the Magram Village in Desolace.		I13459
+Q	92753	Destruction in Deadmines	18	U253092	U253279		Find the forge hidden in the Deadmines, and plant the Extra-Destructive Explosives nearby. Then, meet up with Alba Fairmoon at the Deadmines exit.
+Q	92754	A New Need for Shadow Protection	35	U253097	U253097		Maintain your reputation with the Magram, and bring 3 Greater Shadow Protection Potions to Mirda in the Magram Village in Desolace.
 Q	92755	Mysterious Mysticism	35	U253096	U253096		Maintain your reputation with the Gelkis, and bring 3 Greater Mystic Essences to Halea in the Gelkis Village in Desolace.		I11135
 Q	92811	Economic Warfare		U253139	U253139
 Q	92812	Economic Warfare		U253140	U253140
-Q	92814	I Need a Tailor	35	U253140	U253140		Maintain your reputation with the Gelkis, and bring a White Bandit Mask to Molkar in the Gelkis Village in Desolace.		I10008
+Q	92814	I Need a Tailor	35	U253140	U253140		Maintain your reputation with the Gelkis, and bring a White Bandit Mask to Molkar in the Gelkis Village in Desolace.
 Q	92817	Leather Technique	35	U253166	U253166		Maintain your reputation with the Gelkis, and bring a Barbaric Harness to Talra in the Gelkis Village in Desolace.		I5739
 Q	92818	Big, No, MASSIVE Iron Axes	35	U253163	U253163		Maintain your reputation with the Magram, and bring 2 Massive Iron Axes to Grolkar in the Magram Village in Desolace.		I3855
 Q	92819	Destruction in Deadmines	18	U253279	U253279		Use the detonator.		O581792
@@ -4844,7 +4843,7 @@ Q	92893	No Mercy for the Weak	42	U253136	U253136		Maintain your reputation with 
 Q	92894	Bone Raising	40	U253136	U253136		Maintain your reputation with the Magram Clan, and use the Enhanced Necromancy Staff to fully raise undead that are struggling to emerge throughout the Valley of Bones. Return to Orgrul once the Magram army has grown.
 Q	92909	Harvesting the Harvesters	15	U253395	U253395		Ozwin Ironsprocket at Saldean's Farm wants you to bring him 14 Golem Isosprings and 5 Harvester Gyrostabilizers.		I255007,I255010
 Q	92910	Harvesting the Harvesters	15		U253395		Bring the Precessive Autocognition Assembly to Ozwin Ironsprocket at Saldean's Farm.
-Q	92911	Harvesting the Harvesters	15	U253395	U253395		Ozwin Ironsprocket at Saldean's Farm wants you to bring him 8 Golem Isosprings, 4 Copper Modulators, and a Crude Scope.		I4363,I4405,I255007
+Q	92911	Harvesting the Harvesters	15	U253395	U253395		Ozwin Ironsprocket at Saldean's Farm wants you to bring him 8 Golem Isosprings, 4 Copper Modulators, and a Crude Scope.		I4363,I255007
 Q	92914	Strange Pylons	43	O577959,O577960	U253471		Explore Shen'dralas in an effort to find other pylons like the one you found.
 Q	92947	Making Our Move	12	U253844	U253576		Slay 7 Al'Aketh Guardians, 7 Al'Aketh Spiritcallers, and 7 Al'Aketh Blademasters, then report to Hyusaa Quickbreeze at the Shrine of Akir.		U252762,U252763,U252765,U253576
 Q	92959	The Dying Ancients	56	U248366	U248366		Hunt down and destroy the corrupted ancient Sunderbark, then plant a seed in his remains.
@@ -4875,7 +4874,7 @@ Q	93160	The Forest's Bounty	13	U251684	U251684		Gather 8 Shadowgale Acorns in Sh
 Q	93161	The Ancient Hilt	-1	O676059	U259012		Find someone who would be interested in the Ancient Hilt you found in the ruins of Ban'aethal.
 Q	93165	Mercy Falls on Deaf Ears	13	U254151	U254151		Collect 5 Al'Aketh Cultist's Ears from the Al'Aketh cultists in Shadowgale Forest, the Shrine of Akir, or Gustberry Lowlands.		I258771
 Q	93172	Free the Hollows	13	U251684	U251684		Destroy 10 Wind Hollows in Shadowgale Forest.		U251676
-Q	93176	My Little Friends	35	U217412	U217412		Use the items contained in the Entomology Starter Kit to find and catch an Arbor Tarantula, Hay Weevil Specimen, and a Flesh Picker.		I213566,I213567,I213568
+Q	93176	My Little Friends	35	U217412	U217412		Use the items contained in the Entomology Starter Kit to find and catch an Arbor Tarantula, Hay Weevil Specimen, and a Flesh Picker.
 Q	93188	Return to Orgrul	43	U253851	U253136		Maintain your reputation with the Magram, and report back to Orgrul near the northern entrance to Valley of Bones.
 Q	93196	Khan Jehn	42	U253136	U254357		Maintain your reputation with the Magram and perform a necromancy ritual to resurrect Khan Jehn. The ritual site can be found in a tent at the central lake of Magram Village.		U254357
 Q	93197	Mending Communications	58	U243815	U11118		Take mail parcels from Sebelia at the summit camp on Mount Hyjal to Innkeeper Vizzie in Everlook.
@@ -4972,157 +4971,157 @@ Q	93963	Exploring the Alliance	13	U1748	U1748		Speak with Randal Emerson in Stor
 Q	93971	Farholde Scouting Report	45		U256418		Bring the report to Krom'rosh at Rog'mar.
 Q	93976	The Goblin Trader	36	U256657	U255897		Deliver the blade to Kreza Darkthorn's acquaintance at the docks east of Rog'mar.
 Q	94003	The Skybreaker Bulwark	10	U252377	U252377		Reclaim the Skybreaker Bulwark from Zaal Stormshield at the Shrine of Akir.		I263993
-Q	94004	Craftsman's Writ: Elixir of Ogre's Strength	60		U257281		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I3391,I264011
+Q	94004	Craftsman's Writ: Elixir of Ogre's Strength	60		U257281		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264011
 Q	94006	The Great Ursera Spirit	10	U252359	U255853		Speak with Urs'endris near the falls northeast of Valanaar.
 Q	94007	Taming the Beast	10	U254084	U252389		Report to Quel'ana Quickgale in Valanaar.
 Q	94013	Taming the Beast	10	U252389	U252389		Use the Taming Rod to tame a Vuldren Alpha in the Gustberry Lowlands. Practice your skills, then return the Taming Rod to Quel'ana Quickgale in Valanaar.		U250874
 Q	94050	Training the Beast	10	U252389	U254411		Speak to Quel'dora Quickgale in Valanaar.
 Q	94212	Craftsman's Writ: Elixir of Wisdom	60		U257296		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I3383,I264012
 Q	94213	Craftsman's Writ: Lesser Mana Potion	60		U257315		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I3385,I264013
-Q	94214	Craftsman's Writ: Shadow Protection Potion	60		U3134		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I6048,I264014
-Q	94215	Craftsman's Writ: Free Action Potion	60		U261928		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I5634,I264015
-Q	94216	Craftsman's Writ: Elixir of Lesser Agility	60		U4201		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I3390,I264016
+Q	94214	Craftsman's Writ: Shadow Protection Potion	60		U3134		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264014
+Q	94215	Craftsman's Writ: Free Action Potion	60		U261928		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264015
+Q	94216	Craftsman's Writ: Elixir of Lesser Agility	60		U4201		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264016
 Q	94217	Craftsman's Writ: Lesser Troll's Blood Elixir	60		U14508		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I3388,I264017
-Q	94218	Craftsman's Writ: Elixir of Defense	60		U4720		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I8951,I264018
+Q	94218	Craftsman's Writ: Elixir of Defense	60		U4720		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264018
 Q	94219	Craftsman's Writ: Draught of Water Breathing	60		U8305		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I5996,I264019
-Q	94220	Craftsman's Writ: Pearl-Handled Dagger	60		U257282		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I5540,I264020
+Q	94220	Craftsman's Writ: Pearl-Handled Dagger	60		U257282		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264020
 Q	94221	Craftsman's Writ: Golden Rod	60		U257296		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I11128,I264021
-Q	94222	Craftsman's Writ: Iridescent Hammer	60		U257316		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I5541,I264022
-Q	94223	Craftsman's Writ: Silver Skeleton Key	60		O642320		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I15869,I264023
-Q	94224	Craftsman's Writ: Heavy Bronze Mace	60		U261932		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I3491,I264024
-Q	94225	Craftsman's Writ: Rough Bronze Leggings	60		U4201		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I2865,I264025
-Q	94226	Craftsman's Writ: Green Iron Gauntlets	60		U2501		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I3485,I264026
-Q	94227	Craftsman's Writ: Big Bronze Knife	60		U6626		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I3848,I264027
-Q	94228	Craftsman's Writ: Green Iron Boots	60		U8305		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I3484,I264028
-Q	94229	Craftsman's Writ: Ornate Spyglass	60		U257282		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I5507,I264029
+Q	94222	Craftsman's Writ: Iridescent Hammer	60		U257316		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264022
+Q	94223	Craftsman's Writ: Silver Skeleton Key	60		O642320		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264023
+Q	94224	Craftsman's Writ: Heavy Bronze Mace	60		U261932		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264024
+Q	94225	Craftsman's Writ: Rough Bronze Leggings	60		U4201		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264025
+Q	94226	Craftsman's Writ: Green Iron Gauntlets	60		U2501		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264026
+Q	94227	Craftsman's Writ: Big Bronze Knife	60		U6626		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264027
+Q	94228	Craftsman's Writ: Green Iron Boots	60		U8305		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264028
+Q	94229	Craftsman's Writ: Ornate Spyglass	60		U257282		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264029
 Q	94230	Craftsman's Writ: Explosive Sheep	60		U257304		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I4384,I264030
-Q	94231	Craftsman's Writ: Moonsight Rifle	60		U257317		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I4383,I264031
-Q	94232	Craftsman's Writ: Minor Recombobulator	60		U3134		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I4381,I264032
-Q	94233	Craftsman's Writ: Practice Lock	60		U261932		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I6712,I264033
-Q	94234	Craftsman's Writ: Shadow Goggles	60		U4201		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I4373,I264034
-Q	94235	Craftsman's Writ: Gnomish Universal Remote	60		U7853		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I7506,I264035
-Q	94236	Craftsman's Writ: Big Bronze Bomb	60		U4706		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I4380,I264036
-Q	94237	Craftsman's Writ: Crafted Solid Shot	60		U8305		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I8069,I264037
+Q	94231	Craftsman's Writ: Moonsight Rifle	60		U257317		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264031
+Q	94232	Craftsman's Writ: Minor Recombobulator	60		U3134		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264032
+Q	94233	Craftsman's Writ: Practice Lock	60		U261932		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264033
+Q	94234	Craftsman's Writ: Shadow Goggles	60		U4201		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264034
+Q	94235	Craftsman's Writ: Gnomish Universal Remote	60		U7853		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264035
+Q	94236	Craftsman's Writ: Big Bronze Bomb	60		U4706		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264036
+Q	94237	Craftsman's Writ: Crafted Solid Shot	60		U8305		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264037
 Q	94238	Craftsman's Writ: Heavy Leather Ball	60		U257281		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I18662,I264038
-Q	94239	Craftsman's Writ: Fine Leather Pants	60		U257304		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I5958,I264039
-Q	94240	Craftsman's Writ: Herbalist's Gloves	60		U257322		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I7349,I264040
-Q	94241	Craftsman's Writ: Dark Leather Tunic	60		U3134		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I2317,I264041
-Q	94242	Craftsman's Writ: Pilferer's Gloves	60		U3536		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I7358,I264042
-Q	94243	Craftsman's Writ: Heavy Quiver	60		U4201		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I7371,I264043
-Q	94244	Craftsman's Writ: Dark Leather Shoulders	60		U2663		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I4252,I264044
-Q	94245	Craftsman's Writ: Barbaric Gloves	60		U4496		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I4254,I264045
-Q	94246	Craftsman's Writ: Red Whelp Gloves	60		U8305		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I7284,I264046
-Q	94247	Craftsman's Writ: Lesser Wizard's Robe	60		U257282		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I5766,I264047
-Q	94248	Craftsman's Writ: Blue Overalls	60		U257304		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I6263,I264048
-Q	94249	Craftsman's Writ: Azure Silk Hood	60		U257316		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I7048,I264049
-Q	94250	Craftsman's Writ: Small Silk Pack	60		U3134		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I4245,I264050
-Q	94251	Craftsman's Writ: Phoenix Pants	60		U6176		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I4317,I264051
-Q	94252	Craftsman's Writ: Red Woolen Boots	60		U4201		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I4313,I264052
-Q	94253	Craftsman's Writ: Colorful Kilt	60		U261961		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I10048,I264053
-Q	94254	Craftsman's Writ: Greater Adept's Robe	60		U6548		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I6264,I264054
-Q	94255	Craftsman's Writ: Spider Silk Slippers	60		U8305		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I4321,I264055
-Q	94256	Craftsman's Writ: Frost Protection Potion	60		U2921		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I6050,I264056
+Q	94239	Craftsman's Writ: Fine Leather Pants	60		U257304		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264039
+Q	94240	Craftsman's Writ: Herbalist's Gloves	60		U257322		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264040
+Q	94241	Craftsman's Writ: Dark Leather Tunic	60		U3134		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264041
+Q	94242	Craftsman's Writ: Pilferer's Gloves	60		U3536		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264042
+Q	94243	Craftsman's Writ: Heavy Quiver	60		U4201		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264043
+Q	94244	Craftsman's Writ: Dark Leather Shoulders	60		U2663		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264044
+Q	94245	Craftsman's Writ: Barbaric Gloves	60		U4496		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264045
+Q	94246	Craftsman's Writ: Red Whelp Gloves	60		U8305		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264046
+Q	94247	Craftsman's Writ: Lesser Wizard's Robe	60		U257282		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264047
+Q	94248	Craftsman's Writ: Blue Overalls	60		U257304		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264048
+Q	94249	Craftsman's Writ: Azure Silk Hood	60		U257316		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264049
+Q	94250	Craftsman's Writ: Small Silk Pack	60		U3134		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264050
+Q	94251	Craftsman's Writ: Phoenix Pants	60		U6176		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264051
+Q	94252	Craftsman's Writ: Red Woolen Boots	60		U4201		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264052
+Q	94253	Craftsman's Writ: Colorful Kilt	60		U261961		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264053
+Q	94254	Craftsman's Writ: Greater Adept's Robe	60		U6548		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264054
+Q	94255	Craftsman's Writ: Spider Silk Slippers	60		U8305		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264055
+Q	94256	Craftsman's Writ: Frost Protection Potion	60		U2921		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264056
 Q	94257	Craftsman's Writ: Lesser Invisibility Potion	60		U13717		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I3823,I264057
-Q	94258	Craftsman's Writ: Lesser Stoneshield Potion	60		U4503		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I4623,I264058
-Q	94259	Craftsman's Writ: Nature Protection Potion	60		U10922		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I6052,I264059
-Q	94260	Craftsman's Writ: Catseye Draught	60		U262143		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I10592,I264060
-Q	94261	Craftsman's Writ: Great Rage Potion	60		U11802		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I5633,I264061
+Q	94258	Craftsman's Writ: Lesser Stoneshield Potion	60		U4503		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264058
+Q	94259	Craftsman's Writ: Nature Protection Potion	60		U10922		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264059
+Q	94260	Craftsman's Writ: Catseye Draught	60		U262143		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264060
+Q	94261	Craftsman's Writ: Great Rage Potion	60		U11802		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264061
 Q	94262	Craftsman's Writ: Mana Potion	60		U262284		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I3827,I264062
-Q	94263	Craftsman's Writ: Fire Protection Potion	60		U262294		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I6049,I264063
-Q	94264	Craftsman's Writ: Shadow Oil	60		U262306		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I3824,I264064
+Q	94263	Craftsman's Writ: Fire Protection Potion	60		U262294		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264063
+Q	94264	Craftsman's Writ: Shadow Oil	60		U262306		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264064
 Q	94265	Craftsman's Writ: Goblin Rocket Fuel	60		U5594		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I9061,I264065
-Q	94266	Craftsman's Writ: Elixir of Agility	60		U262388		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I8949,I264066
-Q	94267	Craftsman's Writ: Wildvine Potion	60		U9272		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I9144,I264067
+Q	94266	Craftsman's Writ: Elixir of Agility	60		U262388		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264066
+Q	94267	Craftsman's Writ: Wildvine Potion	60		U9272		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264067
 Q	94268	Craftsman's Writ: Steel Plate Helm	60		U257429		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I7922,I264068
-Q	94269	Craftsman's Writ: Inlaid Mithril Cylinder	60		U11438		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I9060,I264069
-Q	94270	Craftsman's Writ: Steel Weapon Chain	60		U270919		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I6041,I264070
+Q	94269	Craftsman's Writ: Inlaid Mithril Cylinder	60		U11438		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264069
+Q	94270	Craftsman's Writ: Steel Weapon Chain	60		U270919		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264070
 Q	94271	Craftsman's Writ: Ornate Mithril Shoulders	60		U10921		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I7928,I264071
-Q	94272	Craftsman's Writ: Blue Glittering Axe	60		U262143		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I7942,I264072
+Q	94272	Craftsman's Writ: Blue Glittering Axe	60		U262143		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264072
 Q	94273	Craftsman's Writ: Moonsteel Broadsword	60		U12024		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I3853,I264073
-Q	94274	Craftsman's Writ: Golden Scale Coif	60		U262284		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I3837,I264074
-Q	94275	Craftsman's Writ: Solid Sharpening Stone	60		U14624		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I7964,I264075
-Q	94276	Craftsman's Writ: Wicked Mithril Blade	60		U262306		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I7943,I264076
-Q	94277	Craftsman's Writ: Truesilver Rod	60		U7408		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I11144,I264077
-Q	94278	Craftsman's Writ: Golden Scale Gauntlets	60		U7801		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I9366,I264078
+Q	94274	Craftsman's Writ: Golden Scale Coif	60		U262284		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264074
+Q	94275	Craftsman's Writ: Solid Sharpening Stone	60		U14624		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264075
+Q	94276	Craftsman's Writ: Wicked Mithril Blade	60		U262306		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264076
+Q	94277	Craftsman's Writ: Truesilver Rod	60		U7408		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264077
+Q	94278	Craftsman's Writ: Golden Scale Gauntlets	60		U7801		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264078
 Q	94279	Craftsman's Writ: Heavy Mithril Axe	60		U9619		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I7941,I264079
-Q	94280	Craftsman's Writ: Mechanical Dragonling	60		U257437		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I4396,I264080
+Q	94280	Craftsman's Writ: Mechanical Dragonling	60		U257437		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264080
 Q	94281	Craftsman's Writ: Advanced Target Dummy	60		U11438		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I4392,I264081
-Q	94282	Craftsman's Writ: Craftsman's Monocle	60		U262072		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I4393,I264082
-Q	94283	Craftsman's Writ: Goblin Land Mine	60		U11019		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I4395,I264083
-Q	94284	Craftsman's Writ: Catseye Ultra Goggles	60		U262143		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I10501,I264084
+Q	94282	Craftsman's Writ: Craftsman's Monocle	60		U262072		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264082
+Q	94283	Craftsman's Writ: Goblin Land Mine	60		U11019		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264083
+Q	94284	Craftsman's Writ: Catseye Ultra Goggles	60		U262143		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264084
 Q	94285	Craftsman's Writ: Unstable Trigger	60		U12029		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I10560,I264085
-Q	94286	Craftsman's Writ: Flash Bomb	60		U262284		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I4852,I264086
-Q	94287	Craftsman's Writ: Fire Goggles	60		U262294		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I10500,I264087
-Q	94288	Craftsman's Writ: Mithril Frag Bomb	60		U262379		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I10514,I264088
-Q	94289	Craftsman's Writ: Gyromatic Micro-Adjuster	60		U14743		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I10498,I264089
+Q	94286	Craftsman's Writ: Flash Bomb	60		U262284		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264086
+Q	94287	Craftsman's Writ: Fire Goggles	60		U262294		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264087
+Q	94288	Craftsman's Writ: Mithril Frag Bomb	60		U262379		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264088
+Q	94289	Craftsman's Writ: Gyromatic Micro-Adjuster	60		U14743		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264089
 Q	94290	Craftsman's Writ: Mechanical Repair Kit	60		U5634		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I11590,I264090
-Q	94291	Craftsman's Writ: Dark Iron Bomb	60		U3000		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I16005,I264091
-Q	94292	Craftsman's Writ: Comfortable Leather Hat	60		U2888		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I8174,I264092
-Q	94293	Craftsman's Writ: Guardian Cloak	60		U11863		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I5965,I264093
-Q	94294	Craftsman's Writ: Dusky Bracers	60		U262072		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I7378,I264094
+Q	94291	Craftsman's Writ: Dark Iron Bomb	60		U3000		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264091
+Q	94292	Craftsman's Writ: Comfortable Leather Hat	60		U2888		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264092
+Q	94293	Craftsman's Writ: Guardian Cloak	60		U11863		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264093
+Q	94294	Craftsman's Writ: Dusky Bracers	60		U262072		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264094
 Q	94295	Craftsman's Writ: Wild Leather Helmet	60		U10924		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I8214,I264095
-Q	94296	Craftsman's Writ: Wild Leather Shoulders	60		U262143		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I8210,I264096
-Q	94297	Craftsman's Writ: Quickdraw Quiver	60		U12029		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I8217,I264097
-Q	94298	Craftsman's Writ: Swift Boots	60		U262284		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I7391,I264098
-Q	94299	Craftsman's Writ: Nightscape Shoulders	60		U14628		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I8192,I264099
-Q	94300	Craftsman's Writ: Big Voodoo Mask	60		U262306		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I8201,I264100
-Q	94301	Craftsman's Writ: Big Voodoo Robe	60		U8579		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I8200,I264101
+Q	94296	Craftsman's Writ: Wild Leather Shoulders	60		U262143		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264096
+Q	94297	Craftsman's Writ: Quickdraw Quiver	60		U12029		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264097
+Q	94298	Craftsman's Writ: Swift Boots	60		U262284		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264098
+Q	94299	Craftsman's Writ: Nightscape Shoulders	60		U14628		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264099
+Q	94300	Craftsman's Writ: Big Voodoo Mask	60		U262306		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264100
+Q	94301	Craftsman's Writ: Big Voodoo Robe	60		U8579		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264101
 Q	94302	Craftsman's Writ: Turtle Scale Breastplate	60		U262388		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I8189,I264102
-Q	94303	Craftsman's Writ: Thick Leather Ammo Pouch	60		U12959		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I8218,I264103
-Q	94304	Craftsman's Writ: Mageweave Bag	60		U2817		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I10050,I264104
-Q	94305	Craftsman's Writ: Shadoweave Gloves	60		U13656		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I10023,I264105
-Q	94306	Craftsman's Writ: Crimson Silk Robe	60		U6546		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I7063,I264106
-Q	94307	Craftsman's Writ: Shadoweave Robe	60		U9116		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I10004,I264107
-Q	94308	Craftsman's Writ: Enchanted Mageweave Pouch	60		U14470		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I22246,I264108
-Q	94309	Craftsman's Writ: Star Belt	60		U11795		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I4329,I264109
-Q	94310	Craftsman's Writ: Black Mageweave Vest	60		U262284		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I9998,I264110
-Q	94311	Craftsman's Writ: Red Mageweave Pants	60		U14634		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I10009,I264111
-Q	94312	Craftsman's Writ: Orange Martial Shirt	60		U262379		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I10052,I264112
-Q	94313	Craftsman's Writ: White Bandit Mask	60		U6568		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I10008,I264113
-Q	94314	Craftsman's Writ: Cindercloth Robe	60		U5598		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I10042,I264114
-Q	94315	Craftsman's Writ: Earthen Silk Belt	60		U9273		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I7061,I264115
-Q	94316	Craftsman's Writ: Potion of Demonslaying	60	U8379	U8379		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I9224,I264116
-Q	94317	Craftsman's Writ: Dreamless Sleep Potion	60		U7363		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I12190,I264117
-Q	94318	Craftsman's Writ: Greater Fire Protection Potion	60		U14437		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I13457,I264118
-Q	94319	Craftsman's Writ: Draught of Detect Demon	60		U257743		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I9233,I264119
-Q	94320	Craftsman's Writ: Gift of Arthas	60		U11706		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I9088,I264120
-Q	94321	Craftsman's Writ: Flask of Chromatic Resistance	60				Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I13513,I264121
-Q	94322	Craftsman's Writ: Limited Invulnerability Potion	60		U11805		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I3387,I264122
-Q	94323	Craftsman's Writ: Major Rejuvenation Potion	60		U262024		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I18253,I264123
+Q	94303	Craftsman's Writ: Thick Leather Ammo Pouch	60		U12959		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264103
+Q	94304	Craftsman's Writ: Mageweave Bag	60		U2817		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264104
+Q	94305	Craftsman's Writ: Shadoweave Gloves	60		U13656		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264105
+Q	94306	Craftsman's Writ: Crimson Silk Robe	60		U6546		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264106
+Q	94307	Craftsman's Writ: Shadoweave Robe	60		U9116		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264107
+Q	94308	Craftsman's Writ: Enchanted Mageweave Pouch	60		U14470		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264108
+Q	94309	Craftsman's Writ: Star Belt	60		U11795		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264109
+Q	94310	Craftsman's Writ: Black Mageweave Vest	60		U262284		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264110
+Q	94311	Craftsman's Writ: Red Mageweave Pants	60		U14634		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264111
+Q	94312	Craftsman's Writ: Orange Martial Shirt	60		U262379		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264112
+Q	94313	Craftsman's Writ: White Bandit Mask	60		U6568		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264113
+Q	94314	Craftsman's Writ: Cindercloth Robe	60		U5598		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264114
+Q	94315	Craftsman's Writ: Earthen Silk Belt	60		U9273		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264115
+Q	94316	Craftsman's Writ: Potion of Demonslaying	60	U8379	U8379		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264116
+Q	94317	Craftsman's Writ: Dreamless Sleep Potion	60		U7363		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264117
+Q	94318	Craftsman's Writ: Greater Fire Protection Potion	60		U14437		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264118
+Q	94319	Craftsman's Writ: Draught of Detect Demon	60		U257743		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264119
+Q	94320	Craftsman's Writ: Gift of Arthas	60		U11706		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264120
+Q	94321	Craftsman's Writ: Flask of Chromatic Resistance	60				Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264121
+Q	94322	Craftsman's Writ: Limited Invulnerability Potion	60		U11805		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264122
+Q	94323	Craftsman's Writ: Major Rejuvenation Potion	60		U262024		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264123
 Q	94324	Craftsman's Writ: Distilled Firewater	60		U262041		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I246948,I264124
 Q	94325	Craftsman's Writ: Radiant Circlet	60		U11705		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I12417,I264125
-Q	94326	Craftsman's Writ: Radiant Belt	60		U7363		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I12416,I264126
-Q	94327	Craftsman's Writ: Orcish War Leggings	60		U257673		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I7929,I264127
-Q	94328	Craftsman's Writ: Mithril Spurs	60		U257750		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I7969,I264128
+Q	94326	Craftsman's Writ: Radiant Belt	60		U7363		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264126
+Q	94327	Craftsman's Writ: Orcish War Leggings	60		U257673		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264127
+Q	94328	Craftsman's Writ: Mithril Spurs	60		U257750		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264128
 Q	94329	Craftsman's Writ: Imperial Plate Chest	60		U261992		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I12422,I264129
-Q	94330	Craftsman's Writ: Darkrune Gauntlets	60				Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I20549,I264130
+Q	94330	Craftsman's Writ: Darkrune Gauntlets	60				Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264130
 Q	94331	Craftsman's Writ: Huge Thorium Battleaxe	60		U261998		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I12775,I264131
-Q	94333	Craftsman's Writ: Ebon Shiv	60		U11185		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I7947,I264133
-Q	94334	Craftsman's Writ: Masterwork Target Dummy	60		U11705		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I16023,I264134
-Q	94335	Craftsman's Writ: Green Lens	60		U7363		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I10504,I264135
-Q	94336	Craftsman's Writ: Lifelike Mechanical Toad	60		U257673		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I15996,I264136
-Q	94337	Craftsman's Writ: Gnomish Alarm-O-Bot	60		U257743		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I18645,I264137
-Q	94338	Craftsman's Writ: Goblin Jumper Cables XL	60		U11038		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I18587,I264138
-Q	94339	Craftsman's Writ: Field Repair Bot 74A	60		U249235		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I18232,I264139
-Q	94340	Craftsman's Writ: Truesilver Transformer	60		U15175		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I18631,I264140
-Q	94341	Craftsman's Writ: Sniper Scope	60		U262033		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I10548,I264141
-Q	94343	Craftsman's Writ: Wicked Leather Pants	60				Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I15087,I264143
-Q	94344	Craftsman's Writ: Gordok Ogre Suit	60				Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I18258,I264144
-Q	94345	Craftsman's Writ: Volcanic Breastplate	60				Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I15053,I264145
-Q	94346	Craftsman's Writ: Runic Leather Headband	60		U257743		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I15094,I264146
-Q	94347	Craftsman's Writ: Wicked Leather Bracers	60		U11536		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I15084,I264147
-Q	94348	Craftsman's Writ: Chimeric Vest	60		U14348		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I15075,I264148
-Q	94349	Craftsman's Writ: Heavy Scorpid Helm	60				Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I15080,I264149
-Q	94350	Craftsman's Writ: Runic Leather Bracers	60		U262016		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I15092,I264150
-Q	94351	Craftsman's Writ: Frostsaber Boots	60		U11183		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I15071,I264151
-Q	94352	Craftsman's Writ: Wizardweave Turban	60		U11707		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I14130,I264152
+Q	94333	Craftsman's Writ: Ebon Shiv	60		U11185		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264133
+Q	94334	Craftsman's Writ: Masterwork Target Dummy	60		U11705		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264134
+Q	94335	Craftsman's Writ: Green Lens	60		U7363		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264135
+Q	94336	Craftsman's Writ: Lifelike Mechanical Toad	60		U257673		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264136
+Q	94337	Craftsman's Writ: Gnomish Alarm-O-Bot	60		U257743		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264137
+Q	94338	Craftsman's Writ: Goblin Jumper Cables XL	60		U11038		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264138
+Q	94339	Craftsman's Writ: Field Repair Bot 74A	60		U249235		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264139
+Q	94340	Craftsman's Writ: Truesilver Transformer	60		U15175		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264140
+Q	94341	Craftsman's Writ: Sniper Scope	60		U262033		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264141
+Q	94343	Craftsman's Writ: Wicked Leather Pants	60				Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264143
+Q	94344	Craftsman's Writ: Gordok Ogre Suit	60				Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264144
+Q	94345	Craftsman's Writ: Volcanic Breastplate	60				Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264145
+Q	94346	Craftsman's Writ: Runic Leather Headband	60		U257743		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264146
+Q	94347	Craftsman's Writ: Wicked Leather Bracers	60		U11536		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264147
+Q	94348	Craftsman's Writ: Chimeric Vest	60		U14348		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264148
+Q	94349	Craftsman's Writ: Heavy Scorpid Helm	60				Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264149
+Q	94350	Craftsman's Writ: Runic Leather Bracers	60		U262016		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264150
+Q	94351	Craftsman's Writ: Frostsaber Boots	60		U11183		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264151
+Q	94352	Craftsman's Writ: Wizardweave Turban	60		U11707		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264152
 Q	94353	Craftsman's Writ: Runecloth Bag	60		U7363		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I14046,I264153
 Q	94354	Craftsman's Writ: Runecloth Boots	60		U14437		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I13864,I264154
-Q	94355	Craftsman's Writ: Tuxedo Jacket	60		U257743		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I10036,I264155
-Q	94356	Craftsman's Writ: Felcloth Boots	60		U11140		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I14108,I264156
-Q	94358	Craftsman's Writ: Shadoweave Mask	60		U15194		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I10025,I264158
-Q	94359	Craftsman's Writ: Ghostweave Vest	60		O642497		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I14141,I264159
-Q	94360	Craftsman's Writ: Soul Pouch	60		U262044		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I21340,I264160
+Q	94355	Craftsman's Writ: Tuxedo Jacket	60		U257743		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264155
+Q	94356	Craftsman's Writ: Felcloth Boots	60		U11140		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264156
+Q	94358	Craftsman's Writ: Shadoweave Mask	60		U15194		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264158
+Q	94359	Craftsman's Writ: Ghostweave Vest	60		O642497		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264159
+Q	94360	Craftsman's Writ: Soul Pouch	60		U262044		Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.		I264160
 Q	94369	The Fate of Zephras	12	U252475	U252476		Speak with Talaanis Shadowsong in Valanaar.		U252476
 Q	94373	Call of Earth	4	U257446	U257446		Bring 2 Frostmane Bear Pendants to Teo Hammerstorm in Anvilmar.		I264356
 Q	94374	Call of Earth	4	U257446	U5891		Find the Spirit Stone and drink the Earth Sapta.
@@ -5286,7 +5285,7 @@ Q	95026	Blight No More	58	U244511	U244511		Eliminate 3 Forgotten Soldiers and 12
 Q	95027	Feathers in Flight	57	U249968	U249968		Head south into the valley and collect owl feathers from their nests.		I253341
 Q	95033	On the Other Side	41	U263190	U8115		Tan'jani wants you to speak with Witch Doctor Uzer'i at Camp Mojache in Feralas.
 Q	95034	The Debt	24	U259620	U259620		Speak with Lumina Windsinger in the Sepulcher.		U259620
-Q	95036	A Moon-Kissed Blade	25	U259620	U248840		Speak with Trevan Rol in the Sepulcher and bring him the materials he requires.		I6994,I267361,I267454,I272448
+Q	95036	A Moon-Kissed Blade	25	U259620	U248840		Speak with Trevan Rol in the Sepulcher and bring him the materials he requires.		I267361,I267454,I272448
 Q	95041	Data Hoarders	10	U11028	U11028		Collect 7 Gnomeregan Archival Data cards from around Gnomeregan, then deliver them to Jemma Quikswitch in Ironforge.		I267413
 Q	95042	Seeking the Kor Gem	25	U259649	U259649		Bring a Kor Gem to Ulric Frostveil in Ashenvale.		I6995
 Q	95059	Frazzlespark's Crate	36	U255897	U257558		Deliver Frazzlespark's Crate to Knight Commander Demar Brant in Farholde Keep.
@@ -5319,7 +5318,7 @@ Q	95162	Paletusk Harvesting	41	U256728	U256728		Gather 10 Chunks of Boar Meat fo
 Q	95163	Drive Them Back	40	U256728	U256728		Return 10 Young Paletusks to Na'zok's farm near Bolder'ok.		U258331
 Q	95165	See Ya, Scallywags!	44	U259961	U259961		Plant a remote explosive charge on each of the Eastsea's three boats.		O629425,O629426,O629427
 Q	95183	Step One: Rock	41	U259988,U263440	U263440		Gather 10 Good Rocks for Hamur in Bolder'ok.		I271892
-Q	95184	The Sharpest of Blades	38	U260080	U260080		Bring 8 Solid Sharpening Stones to Ember Bladewhisper at the Farholde training grounds.		I7964
+Q	95184	The Sharpest of Blades	38	U260080	U260080		Bring 8 Solid Sharpening Stones to Ember Bladewhisper at the Farholde training grounds.
 Q	95189	Crest of Lordaeron	22		U15991		Return the Crest of Lordaeron to Lady Dena Kennedy in Stormwind City.
 Q	95194	Our Man in Theramore	53	U332	U260146		Seek out the SI:7 agent stationed on Theramore Isle.
 Q	95195	Bloodied Insignia	22		U466		Collect 10 Bloodied Insignias and take them to General Marcus Jonathan in Stormwind City.		I268540
@@ -5338,8 +5337,8 @@ Q	95250	Abominable Creatures	21				Collect the Head of the Baron in the Ruins of
 Q	95254	WANTED: Trapclaw	42	O628948	U259962		Bring Trapclaw's Pincer to Fimbo Greasemitz.		I268586
 Q	95260	Terrors From the Deep	42	O629761	U260231		Find someone at Powderfuse Port who can identify the monster from the painted hide.
 Q	95261	It Takes Guts	42	U260231	U260231		Collect 15 Beast Entrails and 8 Rotflesh Mushrooms for Argo Brinewhistle.		I268632,I268664
-Q	95262	The Secret Prison	53	U260271	O630604		Enter Alcaz Prison and learn what became of the King of Stormwind.		U255702,U264770
-Q	95263	Somber News	53	O630604	U260271		Return to Sully McCleary in Dustwallow Marsh.
+Q	95262	The Secret Prison	53	U260271			Enter Alcaz Prison and learn what became of the King of Stormwind.
+Q	95263	Somber News	53		U260271		Return to Sully McCleary in Dustwallow Marsh.
 Q	95264	Shaw Needs To Know	53	U260271	U332		Bring the news to Matthias Shaw in Stormwind.
 Q	95267	The Monster Surfaces	42	U260231	U260231		Use the Big Ball o' Bait to lure out the sea monster. Then, bring its head to Argo Brinewhistle.		I268633
 Q	95273	Water of Hyjal	59	U256626	U256626		Empty the Barkskin Purification Tonic provided by Fennar Mossmane in the water at the bottom of Deadwood Den.
@@ -5352,7 +5351,7 @@ Q	95293	Smuggler's Special	42	U255897	U260390		Deliver The Friz Special to Capta
 Q	95294	Smuggler's Bargain	42	U260391	U255897		Return to Friz Frazzlespark in Powderfuse Port.
 Q	95295	I Know a Guy	40	U255897	U3945		Speak to Friz's contact in Booty Bay.
 Q	95296	Shipping and Handling	40	U255897	U260405		Speak with Wharfmaster Steamfizzle at Steamwheedle Port in Tanaris.
-Q	95309	No Orc Left Behind	53	U260383	U260386		Enter the Alcaz Prison and find Commander Folkar.		U257016
+Q	95309	No Orc Left Behind	53	U260383			Enter the Alcaz Prison and find Commander Folkar.
 Q	95312	Coming to Collect	40	U260857	U220984		Speak with Fizbuz Mithril in Gadgetzan.
 Q	95314	That Shadowvale Green Elixir	10	U2132	U2132		Collect 8 Bottles of Whispering Elixir from Shadowvale, then return to Carolai Anise in Brill.		I268801
 Q	95315	The Riverglades Report	38	U2700	U257558		Deliver Captain Nials' Correspondence to Demar Brant at Farholde Keep along the southeastern coast in the Riverglades.
@@ -5388,9 +5387,8 @@ Q	95428	Clugfist's Decree	41	U255829	U256418		Report to Krom'rosh in Rog'mar.
 Q	95431	Rumblings of Discontent	41	U258570	U260993		Look for the Bolder'ok ogre in the nearby cave.
 Q	95432	Rise Up!	43	U260993	U260993		Recruit 5 Ogre Miners.		U260995
 Q	95433	Death to the Executioner	46	U260993	U255829		Collect the Executioner's Mace from Executioner Morg in the Twilight Shroud for Clugfist in Bolder'ok.		I269351
-Q	95454	The Honor of the Kor'kron	53	U260386	O630604		Look for King Varian Wrynn in Alcaz Prison.		U255702,O630604
 Q	95472	Consolation Prize	40	U260857	U255897		Bring Tazzik's Sweaty Shirt to Friz Frazzlespark in Powderfuse Port.
-Q	95483	Thrall Needs to Know	53	U260386	U4949		Bring word of Varian Wrynn's fate to Thrall in Orgrimmar.
+Q	95483	Thrall Needs to Know	53		U4949		Bring word of Varian Wrynn's fate to Thrall in Orgrimmar.
 Q	95494	Bruised Pride and Lion Hides	18	U3682	U3682		Collect 6 Savannah Lion Hides from the Savannah Matriarchs and Savannah Patriarchs in the Barrens.		I269715
 Q	95495	The Hermit Tanner	18	U3682	U261366		Bring the Bundle of Hides to the hermit on the ridge overlooking the Dry Hills in the Barrens.
 Q	95507	Vrang's Game	18	U3682	U3682		Collect 8 Trapped Game from traps found in Sprung Traps in the Barrens.		I269719
@@ -5482,7 +5480,7 @@ Q	96015	A Miner Problem	43	U258023	U258023		Defeat 5 Ogre Miners and 5 Twilight 
 Q	96016	The Tempest's Weapons	40	U259023	U6176		Deliver the Eye of the Tempest to Bath'rah the Windwatcher in Alterac Mountains.
 Q	96018	Powering the Pylons	43	U253471	U253471		Acquire the Mana Sieve from within the temple in Shen'dralas and use it to collect Ancient Mana Crystals. Once you have acquired enough mana, empower the pylons and return to Mordent Evenshade.
 Q	96025	As the Crow Flies	59	U263406	U254915		Meet Elaena's friend at the summit in Hyjal.
-Q	96026	Step Two: More Rock	41	U263440	U263440		Deliver 10 Heavy Weightstones to Hamur in Bolder'ok.		I3241
+Q	96026	Step Two: More Rock	41	U263440	U263440		Deliver 10 Heavy Weightstones to Hamur in Bolder'ok.
 Q	96031	Camping 101: Leatherworking	6	U265813	U1466		Speak with Gretta Finespindle in Ironforge to learn to craft a camping item for your profession once you have shown proficiency in your skill.		U1466
 Q	96044	Camping 101: Blacksmithing	6	U265813	U1241		Speak with Tognus Flintfire in Kharanos to learn to craft a camping item for your profession once you have shown proficiency in your skill.		U1241
 Q	96045	Camping 101: Alchemy	6	U1246	U1246		Speak with Vosur Brakthel in Ironforge to learn to craft a camping item for your profession once you have shown proficiency in your skill.		U1246
@@ -5527,7 +5525,7 @@ Q	96139	The Valor Family	23	U268	U268		Search Raven Hill for anything of interes
 Q	96145	Past Wing and Claw	58	U268168	U260825		Seek Phoebe Highfeather at the Shrine of Aviana.
 Q	96204	The Windshaper's Wrath	22	U248755	U259620		Accompany Lumina Windsinger and help her escape Fenris Keep.		U248755
 Q	96209	The Ancient, Orokai	58	U11802	U216289		Seek out Orokai in Moonglade.
-Q	96222	Khan Hratha	42	U253066	U253066		Bring the Maraudine Key Fragment to Umarak in the Desolace.		I6077
+Q	96222	Khan Hratha	42	U253066	U253066		Bring the Maraudine Key Fragment to Umarak in the Desolace.
 Q	96241	Talkin' bout Toxins, Mon	29	U264074	U264074		Use the Toxin Extractor to gather 5 Gloomrise Toxin Samples from the Gnawed Corpses at Gloomrise.		I273001
 Q	96243	Call of Earth	4	U258098,U258113	U257446		Find Teo Hammerstorm in Dun Morogh.
 Q	96246	Blackmaw Pouches			U235903
@@ -5547,10 +5545,9 @@ Q	96321	The Dying God	58	U278305	U257753		Find someone on Mount Hyjal who may be
 Q	96322	A Revenge Now Bitter	58	U263757	U257753		Speak to Felflick.
 Q	96332	A Little Payback	53	U260383	U260383		Enter the Alcaz Prison and slay 15 Strashasz Soldiers, 8 Strashaz Enchantresses, and bring the head of Tidemistress Ca'zass to Sergeant Ulka.
 Q	96334	Blood Red Bandanas	53	U260383	U3144		Enter Alcaz Prison and collect 8 Blood Red Bandanas from the human guards there.		I274028
-Q	96335	The Man in the Iron Chains	53	U264770	U264770		Recover the Alcaz Shackle Key from The Questioner in Alcaz Prison.		I274029
-Q	96337	More Valuable Than Gold	53	U264770	O611086		Use the note provided by Mason Connery to find his hidden treasure.		O653847
+Q	96335	The Man in the Iron Chains	53				Recover the Alcaz Shackle Key from The Questioner in Alcaz Prison.		I274029
+Q	96337	More Valuable Than Gold	53		O611086		Use the note provided by Mason Connery to find his hidden treasure.		O653847
 Q	96339	Legacy Reward: Replica Ironforge Air Rifle		U6791	U6791
-Q	96369	Bad News for Folkar	53	O630604	U260386		Report back to Commander Folkar.
 Q	96376	State Secrets		U3230	U3230
 Q	96377	State Secrets			U6946
 Q	96379	State Secrets	53	U214954	U214954
@@ -5601,7 +5598,7 @@ Q	96666	Burrow Bonding	57	U256650	U256650		Raise your reputation with the Barksk
 Q	96674	Ewe Wandered Off	56	U248419	U248419		Capture and return 6 Escaped Sheep.		U265962
 Q	96676	Unsealing Blackthorne Pact	59	U332	U249234		Bring the Alliance Equipment to Johun "Punchy" Dillas in Hyjal.
 Q	96770	The Witch Doctor's Head	46	U20735	U20735		Slay Witch Doctor Zum'rah and bring Zum'rah's Head to Archmage Lan'dalock in Dalaran.		I277112
-Q	96771	Vengeance of the Highborne	45	U268425	U268425		Travel to Krol'dok Stronghold and slay Zalfan Moonshadow.		U268423
+Q	96771	Vengeance of the Highborne	45	U268425	U268425		Travel to Krol'dok Stronghold and slay Zalfan Moonshadow.
 Q	96772	The Dragon's Journal	53	U20735	U20735		Recover Zarla's Journal from the depths of Alcaz Prison.
 Q	96773	The Coldbringer's Eye	41	U20735	U20735		Recover The Coldbringer's Eye from Razorfen Downs.		I276916
 Q	96774	Ancient Gurubashi Idol	40	U264074	U264074		Recover an Ancient Gurubashi Idol from the Drowned City.		I276894
@@ -5627,8 +5624,8 @@ Q	96825	This Fruit Could Bite Back	6	U3191	U3191		Cook Torka in Razor Hill wants
 Q	96830	Farsight Guided	57	U266802	U244512		Look for signs of Horde in the northwest of Mount Hyjal.
 Q	96833	Venom Maws	56	U266803	U256222		Pass on the warning of the aggressive chimaera known as Ghansurok to others on the mountain.
 Q	96873	A Pain in the Neck	8	U266881	U266881		Pa'zula in Sen'jin Village wants you to collect 3 Luminous Residue. Luminous Residue can be obtained by disenchanting Hexed Pendants dropped by trolls in the Echo Isles.		I247884
-Q	96874	This Is Spinal Axe	10	U10266	U10266		Ug'thok in Orgrimmar wants you to collect 5 Weathered Spines from beasts in Thunder Ridge, along with 5 Rough Grinding Stones.		I3470,I275719
-Q	96875	Beasts of Thunder Ridge	10	U5811	U5811		Kamari in Orgrimmar wants you to collect 5 Rough Lizard Hide from beasts in Thunder Ridge, along with 2 Cured Light Hides.		I4231,I275720
+Q	96874	This Is Spinal Axe	10	U10266	U10266		Ug'thok in Orgrimmar wants you to collect 5 Weathered Spines from beasts in Thunder Ridge, along with 5 Rough Grinding Stones.		I275719
+Q	96875	Beasts of Thunder Ridge	10	U5811	U5811		Kamari in Orgrimmar wants you to collect 5 Rough Lizard Hide from beasts in Thunder Ridge, along with 2 Cured Light Hides.		I275720
 Q	96876	Ukor's Lost Pack	8		U6786		Return the pack to Ukor in southern Durotar.
 Q	96877	Halikor's Hoof	12		U5811		Deliver Halikor's Hoof to Orgrimmar.
 Q	96895	The Argent Emissary	12	U1738	U267009		Find the Argent Dawn member near the entrance to the Undercity.
@@ -5653,7 +5650,7 @@ Q	96982	Your First Riding Kodo	40	U3685	U3685		Inspect the riding kodos to choos
 Q	96983	Yashiro's Windwalk	60	U267121	U267121		Fight your way through Dae'gun with Yashiro.
 Q	96984	Heart of Disruption	33	U269127	U2410		Collect the Arcane Mote in the City of Dalaran for Magus Wordeen Voidglare in Tarren Mill.		I251961
 Q	96986	The Grave Knight	33	U2278	U2278		Defeat Atrexis the Grave Knight in the City of Dalaran for Melisara in Tarren Mill.
-Q	96987	Opportunistic Education	33	U268743	U268743		Collect the Founding of Dalaran from the City of Dalaran for Rexxie Copperclutch near the sewer entrance.		I275996
+Q	96987	Opportunistic Education	33				Collect the Founding of Dalaran from the City of Dalaran for Rexxie Copperclutch near the sewer entrance.		I275996
 Q	96988	Source of Power	33	U11044	U11044		Collect 6 Cracked Sentry Cores in the City of Dalaran for Doctor Martin Felben in Undercity.		I275997
 Q	96989	Your First Riding Raptor	40	U7952	U7952		Inspect the riding raptors to choose your first mount.		U267291,U267297,U267298
 Q	96991	Trail Assist	59	U267109	U264795		Deliver Galvinquam's Belongings to Marn Euhron in the Summit.
@@ -5701,7 +5698,7 @@ Q	97180	Ott's Finest Work	60	U3539	U246378		Take the Arcanite Barding to Danitha
 Q	97182	An Offering of Vengeance	60	U246378			Acquire special horse feed used for feeding a spirit horse. Nathanos Blightcaller in Eastern Plaguelands may be able to provide such a feed.  Travel to the Dire Maul in Feralas and slay Tendris Warpwood. Doing so will free the Ancient Equine Spirit. Feed it the special horse feed to soothe it.  Lastly, give it the Arcanite Barding and hope that it is willing to provide the needed blessing.		I18775
 Q	97183	Blessed Arcanite Barding	60		U246378		Return with the Blessed Arcanite Barding to Danitha Morr at Bandarion Keep in Tirisfal Glades.
 Q	97184	The Divination Scryer	60	U246378	U246378		Bring an Azerothian Diamond and a Pristine Black Diamond to Danitha Morr at Bandarion Keep in Tirisfal Glades.		I12800,I18335
-Q	97185	Justice and Retribution	60	U246378			Use the Divination Scryer in the heart of the Great Ossuary's basement in the Scholomance.  Doing so will bring forth the spirits you must judge. Defeating these spirits will summon forth Death Knight Darkreaver.  Defeat him and reclaim the lost soul of the fallen charger.  Give the Spirit of Retribution and the Blessed Enchanted Barding to Darkreaver's Fallen Charger.		I18792,I276783
+Q	97185	Justice and Retribution	60	U246378			Use the Divination Scryer in the heart of the Great Ossuary's basement in the Scholomance.  Doing so will bring forth the spirits you must judge. Defeating these spirits will summon forth Death Knight Darkreaver.  Defeat him and reclaim the lost soul of the fallen charger.  Give the Spirit of Retribution and the Blessed Enchanted Barding to Darkreaver's Fallen Charger.		I276783
 Q	97186	Manna-Enriched Horse Feed	60	U11878	U11878		Retrieve 20 Enriched Manna Biscuits for Nathanos Blightcaller in Eastern Plaguelands. The Argent Dawn is known as the sole purveyor of the biscuits. You'll also need to provide Blightcaller with 50 gold for his time.		I13724
 Q	97188	Learning to Ride	40	U7954	U7955		Learn the Apprentice Riding skill from Binjy Featherwhistle.		U7954
 Q	97194	Learning to Ride	40	U4752	U3362		Learn the Apprentice Riding skill from Kildar.		U4752
@@ -5853,7 +5850,7 @@ Q	97973	Camping 101: Tailoring	6	U263664	U251991		Speak with Taleen Shimmerthrea
 Q	97977	Nature's Call	3	U1992	U1992		Collect 4 Gnarlpine Totems and bring them to Tarindrella.		I279082
 Q	97979	The Goddess Provides	1	U3595	U3595		Cast Elune's Light and Shadowmeld.
 Q	97985	Thundering Hearts	33	U270038	U270038		Slay Stormheart in Thousand Needles and acquire its heart.		I279186
-Q	97986	Argent Arbiter	57	U16284	U2614		Speak with the medic at the other Argent Dawn field camp northwest of Blackwood Lake in Eastern Plaguelands.
+Q	97986	Argent Arbiter	57	U16284			Speak with the medic at the other Argent Dawn field camp northwest of Blackwood Lake in Eastern Plaguelands.
 Q	97987	Stormwind's High Order	57	U11706	U270112		Speak with Saera Wirraway in Stormwind in The Park.
 Q	97988	Orgrimmar's Windshapers	57	U11706	U255679		Speak with Corswyn Aseril in Orgrimmar's Valley of Wisdom.
 Q	98013	Swelling Forces	20	U270269	U270269		Eliminate 12 Stormscale Myrmidons, 8 Stormscale Sorceresses, and 6 Stormscale Warriors for Arbal at the Grove of the Ancients.		U2181,U2182,U2183
@@ -5875,7 +5872,7 @@ Q	98093	Field to Clear	23	U14242	U14242		Sulhasa in southern Barrens wants you t
 Q	98094	Scout Support	25	U2215	U270438		High Executor Darthalia wants you to deliver updated orders to Deathstalker Masoj, south of Tarren Mill, outside of Dun Garok.
 Q	98095	Valuable Vantages	25	U270438	U270438		Deathstalker Masoj needs you to place the three Apothecary Vials on peaks around Hillsbrad Foothills and return to him.		U270573,U270574,U270575
 Q	98096	Sisters In Duty	47	U8396	U239822		Seek out Commander Truesong at Talrendis Point in Azshara for information about Keldara Sunblade's whereabouts.
-Q	98109	Bleeding Edge	57	U2614	U11706		Speak with Adon the high elf northwest of the ruins of Northdale, on the road to Quel'Thalas.
+Q	98109	Bleeding Edge	57		U11706		Speak with Adon the high elf northwest of the ruins of Northdale, on the road to Quel'Thalas.
 Q	98155	Pristine Pesterhide Pelts	29	U11826	U11826		Bring 5 Pristine Pesterhide Pelts to Kristy Grant.		I279472
 Q	98156	Packaged Pristine Pelts	29	U11826	U11827		Bring the Package of Pristine Pelts to Kimberly Grant.
 Q	98166	Your First Horse	40	U4885	U4885		Inspect the riding horses to choose your first mount.		U270542,U270543,U270544
@@ -5986,12 +5983,12 @@ Q	98899	Darkspear Islands Clash	59	U15351	U15351		Bring 3 Darkspear Islands Mark
 Q	98900	Darkspear Islands Clash	59	U15351	U15351				I274895
 Q	98901	Darkspear Islands Clash	60	U15351	U15351		Bring 3 Darkspear Islands Marks of Honor to an Alliance Brigadier General outside the battlegrounds.		I274895
 Q	98902	Darkspear Islands Clash	60	U15351	U15351				I274895
-Q	98903	The Battle for Darkspear Islands!	39	U275273	U275273		Win a Darkspear Islands battleground and return back to Brelinda McFarry at Northwatch Hold.		U275188
-Q	98904	The Battle for Darkspear Islands!	49	U275273	U275273		Win a Darkspear Islands battleground and return back to Brelinda McFarry at Northwatch Hold.		U275188
-Q	98905	The Battle for Darkspear Islands!	60	U275273	U275273		Win a Darkspear Islands battleground and return back to Brelinda McFarry at Northwatch Hold.		U275188
-Q	98906	The Battle for Darkspear Islands!	39	U275276	U275276		Win a Darkspear Islands battleground and return back to Nizook Boof at The Merchant Coast.		U275188
-Q	98907	The Battle for Darkspear Islands!	49	U275276	U275276		Win a Darkspear Islands battleground and return back to Nizook Boof at The Merchant Coast.		U275188
-Q	98908	The Battle for Darkspear Islands!	60	U275276	U275276		Win a Darkspear Islands battleground and return back to Nizook Boof at The Merchant Coast.		U275188
+Q	98903	The Battle for Darkspear Islands!	39	U275273	U275273		Win a Darkspear Islands battleground and return back to Brelinda McFarry at Northwatch Hold.
+Q	98904	The Battle for Darkspear Islands!	49	U275273	U275273		Win a Darkspear Islands battleground and return back to Brelinda McFarry at Northwatch Hold.
+Q	98905	The Battle for Darkspear Islands!	60	U275273	U275273		Win a Darkspear Islands battleground and return back to Brelinda McFarry at Northwatch Hold.
+Q	98906	The Battle for Darkspear Islands!	39	U275276	U275276		Win a Darkspear Islands battleground and return back to Nizook Boof at The Merchant Coast.
+Q	98907	The Battle for Darkspear Islands!	49	U275276	U275276		Win a Darkspear Islands battleground and return back to Nizook Boof at The Merchant Coast.
+Q	98908	The Battle for Darkspear Islands!	60	U275276	U275276		Win a Darkspear Islands battleground and return back to Nizook Boof at The Merchant Coast.
 Q	98911	Darkspear's Standard Care Package	49	U263570	U263570
 Q	99046	The Lost Runner	9	U2081	U275683		Search for Sentinel Eralya Leafshadow on the road leading to the Oracle Glade.
 Q	99047	Not Dead Yet	9	U275683	U6094		Seek aid from Byancie in Dolanaar for Sentinel Eralya Leafshadow.
@@ -6074,13 +6071,13 @@ I	780	Torn Murloc Fin	U46,U732
 I	915	Red Silk Bandana	U594,U598,U619,U634,U636,U657,U824,U1725,U1726,U1727,U1729,U1732,U4416,U4417,U4418
 I	2320	Coarse Thread		U66,U777,U843,U960,U989,U1148,U1250,U1286,U1347,U1454,U1456,U1465,U1474,U1672,U1692,U2118,U2225,U2381,U2393,U2394,U2668,U2669,U2670,U2672,U2697,U2698,U2699,U2810,U2816,U2819,U2821,U2846,U3005,U3081,U3091,U3096,U3168,U3187,U3364,U3366,U3367,U3482,U3485,U3499,U3556,U3614,U3779,U3954,U3955,U3958,U4168,U4189,U4194,U4225,U4229,U4561,U4577,U4589,U4775,U4877,U4897,U5100,U5128,U5135,U5154,U5163,U5565,U5783,U5817,U5944,U6301,U6567,U6568,U6574,U6576,U6731,U7852,U7854,U7940,U7947,U8145,U8160,U8363,U8681,U8934,U9636,U11189,U11557,U11874,U12022,U12028,U12043,U12245,U12941,U12942,U12943,U12956,U12957,U12958,U15165,U15179
 I	3371	Empty Vial		U66,U777,U843,U844,U958,U960,U983,U989,U1148,U1250,U1257,U1286,U1313,U1325,U1326,U1453,U1456,U1457,U1465,U1692,U2118,U2225,U2380,U2381,U2393,U2480,U2481,U2622,U2810,U2812,U2821,U2848,U3010,U3014,U3081,U3090,U3135,U3168,U3187,U3334,U3348,U3367,U3405,U3482,U3490,U3499,U3542,U3548,U3551,U3556,U3561,U3614,U3779,U3954,U3955,U3956,U3969,U4194,U4216,U4226,U4229,U4561,U4585,U4610,U4615,U4775,U4877,U4897,U4899,U5100,U5135,U5138,U5139,U5163,U5169,U5178,U5503,U5594,U5817,U6301,U6779,U7947,U8145,U8157,U8158,U8177,U8178,U8305,U8363,U8934,U9636,U10364,U11188,U11189,U12022,U12028,U12043,U12245,U12941,U12957,U12958,U14847,U15175,U15179
-I	3830	Recipe: Elixir of Lesser Fortitude	U92,U205,U212,U300,U314,U315,U429,U522,U533,U570,U587,U588,U597,U604,U671,U681,U682,U683,U684,U685,U686,U687,U689,U691,U694,U697,U701,U702,U736,U740,U741,U755,U757,U759,U767,U780,U787,U856,U871,U877,U879,U920,U937,U938,U939,U940,U941,U1018,U1019,U1023,U1034,U1035,U1044,U1051,U1052,U1053,U1054,U1057,U1069,U1082,U1084,U1085,U1096,U1110,U1114,U1144,U1151,U1270,U1418,U1487,U1561,U1717,U2240,U2241,U2242,U2248,U2249,U2250,U2251,U2252,U2253,U2254,U2255,U2256,U2269,U2272,U2287,U2319,U2337,U2344,U2345,U2346,U2348,U2358,U2359,U2369,U2371,U2375,U2376,U2377,U2406,U2407,U2408,U2503,U2552,U2554,U2555,U2556,U2557,U2559,U2560,U2561,U2562,U2563,U2565,U2566,U2569,U2570,U2571,U2572,U2574,U2578,U2580,U2582,U2584,U2585,U2586,U2587,U2588,U2589,U2590,U2591,U2592,U2618,U2619,U2628,U2649,U2701,U2721,U2727,U2729,U2731,U2732,U2735,U2739,U2740,U2742,U2743,U2760,U2761,U2829,U2850,U2852,U2893,U2906,U3715,U3755,U3765,U3767,U3770,U3801,U3804,U3825,U3919,U3932,U4027,U4028,U4031,U4095,U4097,U4100,U4101,U4109,U4118,U4119,U4130,U4131,U4133,U4139,U4140,U4142,U4143,U4147,U4150,U4151,U4154,U4158,U4280,U4281,U4282,U4283,U4285,U4286,U4287,U4288,U4289,U4290,U4291,U4292,U4293,U4294,U4295,U4296,U4298,U4299,U4300,U4301,U4302,U4303,U4304,U4306,U4308,U4352,U4358,U4359,U4378,U4442,U4457,U4458,U4459,U4520,U4523,U4531,U4532,U4538,U4539,U4540,U4623,U4632,U4633,U4634,U4635,U4637,U4638,U4639,U4640,U4642,U4644,U4648,U4649,U4663,U4664,U4665,U4666,U4667,U4668,U4670,U4671,U4672,U4673,U4675,U4677,U4680,U4685,U4692,U4696,U4699,U4701,U4714,U4715,U4718,U4719,U4726,U4728,U4729,U4810,U4813,U4814,U4823,U4844,U4846,U4851,U4852,U4856,U4861,U4872,U4978,U5184,U5422,U5600,U5616,U6115,U6206,U6207,U6208,U6211,U6212,U6220,U6222,U6223,U6225,U6226,U6227,U6230,U6231,U6232,U6233,U6234,U6426,U6427,U6575,U6733,U7022,U7078,U7175,U7328,U7329,U7332,U7335,U7344,U7346,U7347,U7348,U7349,U7353,U7603,U7872,U7873,U7874,U9377,U10756,U10757,U10759,U10760,U10761,U11561,U11562,U11563,U11578,U11785,O2852,O2855,O2857,O4095,O4096,O4149,O75296,O75297,O75299,O75300,O105570,O105578,O105579,O105581,O153462
+I	3830	Recipe: Elixir of Lesser Fortitude	U92,U205,U212,U300,U314,U315,U429,U522,U533,U570,U587,U588,U597,U604,U671,U681,U682,U683,U684,U685,U686,U687,U689,U691,U694,U697,U701,U702,U736,U740,U741,U755,U757,U759,U767,U780,U787,U856,U871,U877,U879,U920,U937,U938,U939,U940,U941,U1018,U1019,U1023,U1034,U1035,U1044,U1051,U1052,U1053,U1054,U1057,U1069,U1082,U1084,U1085,U1096,U1110,U1114,U1144,U1151,U1270,U1418,U1487,U1561,U1717,U2240,U2241,U2242,U2248,U2249,U2250,U2251,U2252,U2253,U2254,U2255,U2256,U2269,U2272,U2287,U2319,U2337,U2344,U2345,U2346,U2348,U2358,U2359,U2369,U2371,U2375,U2376,U2377,U2406,U2407,U2408,U2503,U2552,U2554,U2555,U2556,U2557,U2559,U2560,U2561,U2562,U2563,U2565,U2566,U2569,U2570,U2571,U2572,U2574,U2578,U2580,U2582,U2584,U2585,U2586,U2587,U2588,U2589,U2590,U2591,U2592,U2618,U2619,U2628,U2649,U2701,U2721,U2727,U2729,U2731,U2732,U2735,U2739,U2740,U2742,U2743,U2760,U2761,U2829,U2850,U2852,U2893,U2906,U3715,U3755,U3765,U3767,U3770,U3801,U3804,U3825,U3919,U3932,U4027,U4028,U4031,U4095,U4097,U4100,U4101,U4109,U4118,U4119,U4130,U4131,U4133,U4139,U4140,U4142,U4143,U4147,U4150,U4151,U4154,U4158,U4280,U4281,U4282,U4283,U4285,U4286,U4287,U4288,U4289,U4290,U4291,U4292,U4293,U4294,U4295,U4298,U4300,U4301,U4302,U4303,U4304,U4352,U4358,U4359,U4378,U4442,U4457,U4458,U4459,U4520,U4523,U4538,U4539,U4540,U4632,U4633,U4634,U4635,U4637,U4638,U4639,U4640,U4642,U4644,U4648,U4649,U4663,U4664,U4665,U4666,U4667,U4668,U4670,U4671,U4672,U4673,U4675,U4677,U4680,U4685,U4692,U4696,U4699,U4701,U4714,U4715,U4718,U4719,U4726,U4728,U4729,U4810,U4813,U4814,U4823,U4844,U4846,U4851,U4852,U4856,U4861,U4872,U4978,U5184,U5422,U5600,U5616,U6115,U6206,U6207,U6208,U6211,U6212,U6220,U6222,U6223,U6225,U6226,U6227,U6230,U6231,U6232,U6233,U6234,U6426,U6575,U6733,U7022,U7078,U7175,U7328,U7329,U7332,U7335,U7344,U7346,U7347,U7348,U7349,U7353,U7603,U7872,U7873,U7874,U9377,U10756,U10757,U10759,U10760,U10761,U11561,U11562,U11563,U11578,U11785,O2852,O2855,O2857,O4095,O4096,O4149,O75296,O75297,O75299,O75300,O105570,O105578,O105579,O105581,O153462
 I	4871	Searing Collar	U3195,U3196,U3197,U3198,U3199
 I	5078	Theramore Medal	U3385,U3386,U3393,U3454,U3455
 I	5085	Bristleback Quilboar Tusk	U3258,U3260,U3261,U3263
 I	5220	Gnarlpine Fang	U2006,U2007,U2008,U2009,U2010,U2011,U2012,U2013,U2014,U2152,U7235,U14428,U14429
 I	5803	Speck of Dream Dust	U740,U741,U742,U744,U745,U746,U14445
-I	5805	Heart of Zeal	U3974,U3975,U3976,U3977,U3983,U4280,U4281,U4282,U4283,U4284,U4285,U4286,U4287,U4288,U4289,U4290,U4291,U4292,U4293,U4294,U4295,U4296,U4297,U4298,U4299,U4300,U4301,U4302,U4303,U4306,U4540,U6487
+I	5805	Heart of Zeal	U3974,U3975,U3976,U3977,U3983,U4280,U4281,U4282,U4283,U4284,U4285,U4286,U4287,U4288,U4289,U4290,U4291,U4292,U4293,U4294,U4295,U4298,U4300,U4301,U4302,U4303,U4540,U6487
 I	6529	Shiny Bauble		U66,U777,U843,U1250,U1465,U1678,U1684,U1692,U2118,U2225,U2383,U2626,U3029,U3081,U3168,U3178,U3187,U3333,U3482,U3497,U3499,U3550,U3556,U3572,U3614,U4194,U4222,U4574,U5135,U5162,U5494,U5817,U5940,U5942,U6301,U7945,U8508,U8934,U10118,U10216,U12028,U12031,U12043,U12962,U14740
 I	6530	Nightcrawlers		U777,U843,U960,U989,U1148,U1286,U1456,U1465,U1678,U1684,U2225,U2381,U2383,U2393,U2626,U2810,U2821,U3029,U3178,U3333,U3367,U3482,U3497,U3499,U3550,U3556,U3572,U3779,U3954,U3955,U4194,U4222,U4229,U4561,U4574,U4775,U4877,U4897,U5100,U5135,U5162,U5163,U5494,U5817,U5940,U5942,U6301,U7945,U7947,U8145,U8363,U8508,U8934,U9636,U10118,U11189,U12022,U12028,U12031,U12043,U12245,U12941,U12957,U12958,U12962,U14740,U15179
 I	6889	Small Egg	U154,U199,U428,U1109,U1194,U1995,U1996,U1997,U2969,U2970,U2971,U10157,U10158,U10159,U10160,U12138,U14268,U251261,U251284,U251291
@@ -6114,13 +6111,8 @@ I	210177	Ataeric: On Arcane Curiosities	O410299
 I	210183	Horn of Xelthos	O410528
 I	210187	Venture Co. Work Order	U3988,U3989,U3991,U3992,U3993,U5931
 I	210188	Shredded Work Order	U3988,U3989,U3992,U3993,U4070,U4202,U5931,U5932
-I	210212	Brother's Half-Key	U211764
-I	210213	Sister's Half-Key	U211765
-I	210953	Eye of Bhossca	O412261
 I	210955	Scarlet Initiate's Uniform	O412147
 I	210963	Scryer's Key	U4293
-I	210967	Confidential Message	O412759
-I	210968	Reliquary Key	O412198
 I	211247	Pattern: Phoenix Bindings	U4663
 I	211269	Primitive Drawing	U2701,U2715,U2716,U2717,U2718,U2719,U2720,U2892,U2893,U2894,U2906,U2907,U6733
 I	211293	Crimson Trophy Quill	U213795
@@ -6145,15 +6137,13 @@ I	213567	Flesh Picker Specimen	U217590
 I	213568	Hay Weevil Specimen	U217589
 I	215369	Pattern: Invoker's Cord	U531
 I	215370	Pattern: Invoker's Mantle	U429
-I	215373	Silver Hand Training Hammer	U4280,U4281,U4282,U4283,U4284,U4285,U4286,U4287,U4288,U4289,U4290,U4291,U4292,U4293,U4294,U4295,U4296,U4297,U4298,U4299,U4300,U4301,U4302,U4303,U4306,U4540
-I	215374	Ancestral Sword	U4280,U4281,U4282,U4283,U4284,U4285,U4286,U4287,U4288,U4289,U4290,U4291,U4292,U4293,U4294,U4295,U4296,U4297,U4298,U4299,U4300,U4301,U4302,U4303,U4306,U4540
-I	215375	Tactician's Staff	U4280,U4281,U4282,U4283,U4284,U4285,U4286,U4287,U4288,U4289,U4290,U4291,U4292,U4293,U4294,U4295,U4296,U4297,U4298,U4299,U4300,U4301,U4302,U4303,U4306,U4540
-I	215376	Crusader's Mace	U4280,U4281,U4282,U4283,U4284,U4285,U4286,U4287,U4288,U4289,U4290,U4291,U4292,U4293,U4294,U4295,U4296,U4297,U4298,U4299,U4300,U4301,U4302,U4303,U4306,U4540
+I	215373	Silver Hand Training Hammer	U4280,U4281,U4282,U4283,U4284,U4285,U4286,U4287,U4288,U4289,U4290,U4291,U4292,U4293,U4294,U4295,U4298,U4300,U4301,U4302,U4303,U4540
+I	215374	Ancestral Sword	U4280,U4281,U4282,U4283,U4284,U4285,U4286,U4287,U4288,U4289,U4290,U4291,U4292,U4293,U4294,U4295,U4298,U4300,U4301,U4302,U4303,U4540
+I	215375	Tactician's Staff	U4280,U4281,U4282,U4283,U4284,U4285,U4286,U4287,U4288,U4289,U4290,U4291,U4292,U4293,U4294,U4295,U4298,U4300,U4301,U4302,U4303,U4540
+I	215376	Crusader's Mace	U4280,U4281,U4282,U4283,U4284,U4285,U4286,U4287,U4288,U4289,U4290,U4291,U4292,U4293,U4294,U4295,U4298,U4300,U4301,U4302,U4303,U4540
 I	215425	Swamp Echo	O424265
-I	215426	Graveyard Echo	O424266
 I	215427	Arathi Echo	O424267
 I	215428	Theramore Echo	O424264
-I	215468	Orders from the Grand Crusader	U218908
 I	215683	Geomancy: The Stone-Cold Truth	O423895
 I	215815	Defensive Magics 101	O423896
 I	215816	A Web of Lies: Debunking Myths and Legends	O423897
@@ -6166,11 +6156,6 @@ I	216617	Kurzen Fighter's Uniform	O424002
 I	216956	Torn Letter	U4668,U4705
 I	217161	Torn Mystical Scroll	U1564
 I	217609	Talisman of Kazdor	O433596
-I	217716	Vile Concoction	O433067
-I	217717	Hollow Emblem	O433066
-I	217720	Offering of Flesh	O433591
-I	217721	Offering of Bone	O433594
-I	217727	Ward of the Dead	O433593
 I	219930	Bloody Missive	U221575
 I	220166	Fiery Infernal Core	U7135,U7136
 I	220167	Shimmering Grave Dust	O441222
@@ -6184,7 +6169,6 @@ I	220349	Stonewrought Design	O441251
 I	220350	Venomous Journeys	O441252
 I	220352	A Mind of Metal	O441253
 I	220353	Conjurer's Codex	O441254
-I	221314	Wanted Notice	U222525
 I	221324	Brittle Key	O674126
 I	221326	Sacred Stag Heart	U222580
 I	221359	Pristine Owlbeast Quill	U2927,U2928,U2929
@@ -6265,7 +6249,7 @@ I	249399	Frilled Lichen	O1619,O1620,O1621,O1622,O1623,O1624,O1628,O2045,O3726,O3
 I	249424	Rosecap	O2041,O2042,O2043,O2044,O2046,O2866,O142140,O142141,O176642,O657390,O657391,O657392,O657393,O657395,O657396,O657397,O657398,O657468
 I	249425	Bauxite	O1734,O2040,O19903,O73941,O123310,O150079,O150080,O176645,O181109
 I	249426	Pitchblende	O324,O2047,O123309,O123848,O150081,O150082,O165658,O175404,O176643,O177388,O181108,O566779
-I	249429	Pristine Scale	U193,U1047,U1756,U2505,U5276,U5277,U5280,U5283,U5424,U5431,U5709,U5719,U5720,U5721,U5722,U5988,U6131,U6352,U6498,U6499,U6500,U7040,U7041,U7042,U7043,U7044,U7046,U7047,U7048,U7049,U7436,U7437,U7447,U7448,U7449,U7803,U7977,U8196,U8319,U8497,U8764,U8926,U9096,U9461,U9568,U9691,U9695,U9698,U9701,U10083,U10258,U10366,U10372,U10442,U10447,U10659,U10660,U10678,U10683,U10807,U10814,U11698,U11730,U11732,U11733,U11735,U11736,U11737,U13136,U13599,U221651,U247972
+I	249429	Pristine Scale	U193,U1047,U1756,U2505,U5276,U5424,U5431,U5709,U5719,U5988,U6131,U6352,U6498,U6499,U6500,U7040,U7041,U7042,U7043,U7044,U7046,U7047,U7048,U7049,U7436,U7437,U7447,U7448,U7449,U7803,U7977,U8196,U8764,U8926,U9096,U9461,U9568,U9691,U9695,U9698,U9701,U10083,U10258,U10366,U10372,U10442,U10447,U10659,U10660,U10678,U10683,U10807,U10814,U11698,U11730,U11732,U11733,U11735,U11736,U11737,U13136,U13599,U221651,U247972
 I	249474	Formula: Enchant Bracer - Minor Intellect	U1768,U2174
 I	249475	Formula: Enchant Bracer - Minor Healing Power	U3725
 I	249487	Formula: Twisted Nether Wand	U2567
@@ -6281,14 +6265,8 @@ I	249520	Formula: Molten Heart of the Mountain	U9816
 I	249521	Formula: Dormant Heart of the Mountain	U10596
 I	249522	Formula: Greater Eternal Wand	U9778
 I	249523	Formula: Enchant 2H Weapon - Strength	U10498
-I	249524	Formula: Enchant Bracer - Superior Agility	U10399
-I	249692	Head of Varrox Bleakhoof	U247234
-I	249693	Totem of Ursol	O570888
-I	249694	Totem of Ursoc	O570890
-I	249695	Fel-Tainted Flesh	U247235,U247237,U247248,U247249,U250023,U250027,U250187,U255247,U255347,U255394,U258152,U258264,U258329,U258508,U258516,U258668,U268462,U268834,U268864,U272307,U277474,U280422,U280423,U280424,U280425,U280426,U280427
-I	249696	Tusks of the Unbroken	U247198
-I	249697	Claws of the Great Bear	U247195
-I	249698	Feathered Charm Necklace	U247206,U247234,U247235,U247248,U247249,U255247,U255347,U258668,U268864,U272307,U280426,U280427
+I	249695	Fel-Tainted Flesh	U247237,U250023,U250027,U255247,U255347,U255394,U272307,U280422,U280424,U280425,U280427
+I	249698	Feathered Charm Necklace	U255247,U255347,U272307,U280427
 I	249865	Peace Tea	U2962
 I	249879	Recipe: Peace Tea	U1397
 I	249880	Recipe: Royal Tea	U4003
@@ -6303,7 +6281,6 @@ I	250178	Recipe: Bear Bruscitti	U7446
 I	250180	Recipe: Swiftstrike Steak	U7434
 I	250181	Recipe: Raging Raptor Ribs	U6508
 I	250182	Recipe: Bear Brisket	U3809
-I	250183	Recipe: Prehistoric Pulled Raptor	U253214,U253215,U261786,U261898,U261934,U262115,U262685,U262689,U262696
 I	250184	Recipe: Raptor Rouladen	U4357
 I	250185	Recipe: Twice-Spiced Raptor Slice	U855
 I	250186	Recipe: Giant Scrambled Eggs	U1106
@@ -6319,7 +6296,6 @@ I	250380	Recipe: Elixir of Minor Spirit	U2007,U3128
 I	250382	Recipe: Elixir of Spirit	U4022
 I	250385	Recipe: Elixir of Strength	U3931
 I	250389	Recipe: Elixir of Intellect	U4095
-I	250773	Nordrassil Root Cap	O571511
 I	250775	Frayed Wire	O571603
 I	250976	Recipe: Minor Spellblasting Potion	U476,U3115
 I	250977	Recipe: Lesser Spellblasting Potion	U2169,U3280
@@ -6335,16 +6311,16 @@ I	251336	Plans: Sterling Silver Leggings	U48
 I	251337	Plans: Sterling Silver Gauntlet	U3711
 I	251338	Plans: Sterling Silver Shoulders	U433
 I	251339	Plans: Sterling Silver Breastplate	U10758
-I	251340	Plans: Veteran's Chain Shirt	U643,U644,U645,U646,U647,U1763,U3586,U3653,U3669,U3671,U3864,U3865,U3914,U5912,U11517,U11518,U11519,U11520,U255699
+I	251340	Plans: Veteran's Chain Shirt	U643,U644,U645,U646,U647,U1763,U3586,U3653,U3669,U3671,U3864,U3865,U3914,U5912,U11517,U11518,U11519,U11520
 I	251341	Plans: Guard's Chain Shirt	U643,U644,U645,U646,U647,U1763,U3586,U3653,U3669,U3671,U3864,U3865,U3914,U5912,U11517,U11518,U11519,U11520
-I	251342	Plans: Protector's Chain Shirt	U643,U644,U645,U646,U647,U1763,U3586,U3653,U3669,U3671,U3864,U3865,U3914,U5912,U11517,U11518,U11519,U11520,U255699
-I	251343	Plans: Acolyte's Chain Shirt	U643,U644,U645,U646,U647,U1763,U3586,U3653,U3669,U3671,U3864,U3865,U3914,U5912,U11517,U11518,U11519,U11520,U255699
-I	251344	Plans: Crusader's Chain Shirt	U643,U644,U645,U646,U647,U1763,U3586,U3653,U3669,U3671,U3864,U3865,U3914,U5912,U11517,U11518,U11519,U11520,U255699
-I	251345	Plans: Veteran's Chain Leggings	U639,U1696,U3654,U3670,U3673,U3674,U3865,U3872,U3886,U3887,U3927,U4274,U4275,U4278,U4279,U4831,U4887,U5775
-I	251346	Plans: Guard's Chain Leggings	U639,U1696,U3654,U3670,U3673,U3674,U3865,U3872,U3886,U3887,U3927,U4274,U4275,U4278,U4279,U4831,U4887,U5775
-I	251347	Plans: Protector's Chain Leggings	U639,U645,U1696,U3654,U3670,U3673,U3674,U3865,U3872,U3886,U3887,U3927,U4274,U4275,U4278,U4279,U4831,U4887,U5775
-I	251348	Plans: Acolyte's Chain Leggings	U639,U1696,U3654,U3670,U3673,U3674,U3864,U3865,U3872,U3886,U3887,U3927,U4274,U4275,U4278,U4279,U4831,U4887,U5775
-I	251349	Plans: Crusader's Chain Leggings	U639,U1696,U3654,U3670,U3673,U3674,U3865,U3872,U3886,U3887,U3927,U4274,U4275,U4278,U4279,U4831,U4887,U5775
+I	251342	Plans: Protector's Chain Shirt	U643,U644,U645,U646,U647,U1763,U3586,U3653,U3669,U3671,U3864,U3865,U3914,U5912,U11517,U11518,U11519,U11520
+I	251343	Plans: Acolyte's Chain Shirt	U643,U644,U645,U646,U647,U1763,U3586,U3653,U3669,U3671,U3864,U3865,U3914,U5912,U11517,U11518,U11519,U11520
+I	251344	Plans: Crusader's Chain Shirt	U643,U644,U645,U646,U647,U1763,U3586,U3653,U3669,U3671,U3864,U3865,U3914,U5912,U11517,U11518,U11519,U11520
+I	251345	Plans: Veteran's Chain Leggings	U639,U1696,U3654,U3670,U3673,U3674,U3865,U3872,U3886,U3927,U4274,U4275,U4279,U4831,U4887,U5775
+I	251346	Plans: Guard's Chain Leggings	U639,U1696,U3654,U3670,U3673,U3674,U3865,U3872,U3886,U3927,U4274,U4275,U4279,U4831,U4887,U5775
+I	251347	Plans: Protector's Chain Leggings	U639,U645,U1696,U3654,U3670,U3673,U3674,U3865,U3872,U3886,U3927,U4274,U4275,U4279,U4831,U4887,U5775
+I	251348	Plans: Acolyte's Chain Leggings	U639,U1696,U3654,U3670,U3673,U3674,U3864,U3865,U3872,U3886,U3927,U4274,U4275,U4279,U4831,U4887,U5775
+I	251349	Plans: Crusader's Chain Leggings	U639,U1696,U3654,U3670,U3673,U3674,U3865,U3872,U3886,U3927,U4274,U4275,U4279,U4831,U4887,U5775
 I	251350	Plans: Veteran's Chain Helm	U1663,U1666,U1716,U1717,U1720,U3974,U3983,U4420,U4421,U4422,U4424,U4425,U4428,U4543,U4829,U4830,U4832,U4842,U6168,U6228,U6229,U6235,U6243,U6488,U6489,U6490,U7079,U7361,U7800,U12876,U12902
 I	251351	Plans: Guard's Chain Helm	U1663,U1666,U1716,U1717,U1720,U3974,U3983,U4420,U4421,U4422,U4424,U4425,U4428,U4543,U4829,U4830,U4832,U4842,U6168,U6228,U6229,U6235,U6243,U6488,U6489,U6490,U7079,U7361,U7800,U12876,U12902
 I	251352	Plans: Protector's Chain Helm	U1663,U1666,U1716,U1717,U1720,U3974,U3983,U4420,U4421,U4422,U4424,U4425,U4428,U4543,U4829,U4830,U4832,U4842,U6168,U6228,U6229,U6235,U6243,U6488,U6489,U6490,U7079,U7361,U7800,U12876,U12902
@@ -6359,9 +6335,8 @@ I	251376	Plans: Guard's Silvered Chain Leggings	U4424,U12902
 I	251378	Plans: Acolyte's Silvered Chain Leggings	U4829,U4830
 I	251379	Plans: Crusader's Silvered Chain Leggings	U4832
 I	251380	Plans: Veteran's Silvered Chain Helm	U1696,U3673,U4831
-I	251381	Plans: Guard's Silvered Chain Helm	U3887,U4274,U4831
+I	251381	Plans: Guard's Silvered Chain Helm	U4274,U4831
 I	251382	Plans: Protector's Silvered Chain Helm	U3927,U4274
-I	251383	Plans: Acolyte's Silvered Chain Helm	U4278
 I	251384	Plans: Crusader's Silvered Chain Helm	U5775
 I	251385	Plans: Hard Gold Cuirass	U4101
 I	251386	Plans: Hard Gold Boots	U2586,U267065
@@ -6375,16 +6350,16 @@ I	251394	Plans: Shining Mithril Boots	U2894
 I	251395	Plans: Shining Mithril Helm	U1907
 I	251396	Plans: Shining Mithril Pants	U2653
 I	251397	Plans: Shining Mithril Gauntlet	U7855
-I	251398	Plans: Officer's Boots	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7206,U7228,U7272,U7291,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
-I	251399	Plans: Sentinel's Boots	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7206,U7228,U7272,U7291,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
-I	251400	Plans: Warder's Boots	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7206,U7228,U7272,U7291,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
-I	251401	Plans: Prefect's Boots	U3975,U3976,U3977,U4421,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7206,U7228,U7272,U7291,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
-I	251402	Plans: Justicar's Boots	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7206,U7228,U7272,U7291,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
-I	251403	Plans: Officer's Gloves	U2748,U5709,U5710,U5715,U5719,U5721,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8440,U8580,U9018,U9024,U9025,U9056,U9319,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
-I	251404	Plans: Sentinel's Gloves	U2748,U5709,U5710,U5715,U5719,U5721,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8440,U8580,U9018,U9024,U9025,U9056,U9319,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
-I	251405	Plans: Warder's Gloves	U2748,U5709,U5710,U5715,U5719,U5721,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8440,U8580,U9018,U9024,U9025,U9056,U9319,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
-I	251406	Plans: Prefect's Gloves	U2748,U5709,U5710,U5715,U5719,U5721,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8440,U8580,U9018,U9024,U9025,U9056,U9319,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
-I	251407	Plans: Justicar's Gloves	U2748,U5709,U5710,U5715,U5719,U5721,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8440,U8580,U9018,U9024,U9025,U9056,U9319,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
+I	251398	Plans: Officer's Boots	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7228,U7272,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
+I	251399	Plans: Sentinel's Boots	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7228,U7272,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
+I	251400	Plans: Warder's Boots	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7228,U7272,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
+I	251401	Plans: Prefect's Boots	U3975,U3976,U3977,U4421,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7228,U7272,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
+I	251402	Plans: Justicar's Boots	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7228,U7272,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
+I	251403	Plans: Officer's Gloves	U2748,U5709,U5710,U5715,U5719,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8580,U9018,U9024,U9025,U9056,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
+I	251404	Plans: Sentinel's Gloves	U2748,U5709,U5710,U5715,U5719,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8580,U9018,U9024,U9025,U9056,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
+I	251405	Plans: Warder's Gloves	U2748,U5709,U5710,U5715,U5719,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8580,U9018,U9024,U9025,U9056,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
+I	251406	Plans: Prefect's Gloves	U2748,U5709,U5710,U5715,U5719,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8580,U9018,U9024,U9025,U9056,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
+I	251407	Plans: Justicar's Gloves	U2748,U5709,U5710,U5715,U5719,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8580,U9018,U9024,U9025,U9056,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
 I	251438	Plans: Blessed Plate Pauldrons	U6116,U6117
 I	251439	Plans: Blessed Plate Boots	U5846,U8504,U8566
 I	251440	Plans: Blessed Plate Gauntlet	U7153,U7154,U7155
@@ -6396,7 +6371,6 @@ I	251445	Plans: Blessed Plate Helm	U1834
 I	251446	Plans: Blessed Plate Chest	U249220,U249221,U249222,U260826
 I	251451	Plans: Stalwart Helm	U9583
 I	251452	Plans: Martyr's Legplates	U11441
-I	251453	Plans: Breastplate of Salvation	U247248
 I	251454	Plans: Brass Knuckles	U11915
 I	251455	Plans: Bronze Dory	U3727
 I	251456	Plans: Iron Fists	U3771
@@ -6407,7 +6381,6 @@ I	251462	Plans: Mithril Claymore	U5249
 I	251463	Plans: Mithril Stiletto	U759
 I	251464	Plans: Charged Mithril Battleaxe	U5232
 I	251467	Plans: Thorium Poleaxe	U8893
-I	251524	Whimsyfin	O35591
 I	251526	Recipe: Savory Whimsyfin Delight	U334,U335,U345,U422,U423,U424,U426,U428,U430,U431,U432,U433,U434,U435,U436,U437,U440,U441,U442,U446,U485,U486,U505,U547,U548,U568,U578,U579,U580,U615,U703,U712,U819,U1083,U4064,U4065,U4462,U4463,U4464,U14269,U214519,U271898
 I	251641	Hyjal Venison Cut	U248041,U256809
 I	251781	Head Scratcher's Scratchers	U251199
@@ -6419,8 +6392,6 @@ I	251928	Torn Insect Wing	U251169,U251402,U251404
 I	251930	Minor Essence of the Four Winds	U251143
 I	251931	Depleted Windstone	U251143
 I	251932	Sharpened Cirrusfly Stinger	U251402
-I	251961	Arcane Mote	U246020
-I	251983	Fel Infused Blossom	O553757
 I	252022	Galestrider Jerky	U251145,U251160,U251448,U251451,U251918,U251966,U252068,U252664,U252665,U252666,U252762,U252763,U252764,U252765,U252767,U252802,U252820,U253195,U253511,U253622,U254596,U254626,U255534,U256935,U256966,U256996,U257196,U257521,U257532,U259385,U259398,U270201,U276415,U276416,O626718,O626752
 I	252023	Zaalanarr Sharp	O626718
 I	252028	Fresh Gustberry Bread	U251145,U251160,U251448,U251451,U251918,U251966,U252068,U252664,U252665,U252666,U252762,U252763,U252764,U252765,U252767,U252802,U252820,U253195,U253511,U253622,U254596,U254626,U255534,U256935,U256966,U256996,U257196,U257521,U257532,U259385,U259398,U270201,U276415,U276416,O626718,O626752
@@ -6436,30 +6407,30 @@ I	252665	Head of Urs'anah	U251115
 I	252670	Prideclaw Pelt	U251245
 I	252671	Hoarder's Foot	U251245,U256092
 I	252760	Stolen Shen'dar Supplies	U252068,U254596,U259385,U259398,O576179
-I	252771	Pattern: Brawler's Leather Armor	U643,U644,U645,U646,U647,U1763,U3586,U3653,U3669,U3671,U3864,U3865,U3914,U5912,U11517,U11518,U11519,U11520,U255699
-I	252772	Pattern: Trapper's Leather Armor	U643,U644,U645,U646,U647,U1763,U3586,U3653,U3669,U3671,U3864,U3865,U3914,U5912,U11517,U11518,U11519,U11520,U255699
-I	252773	Pattern: Defender's Leather Armor	U643,U644,U645,U646,U647,U1763,U3586,U3653,U3669,U3671,U3864,U3865,U3914,U5912,U11517,U11518,U11519,U11520,U255699
+I	252771	Pattern: Brawler's Leather Armor	U643,U644,U645,U646,U647,U1763,U3586,U3653,U3669,U3671,U3864,U3865,U3914,U5912,U11517,U11518,U11519,U11520
+I	252772	Pattern: Trapper's Leather Armor	U643,U644,U645,U646,U647,U1763,U3586,U3653,U3669,U3671,U3864,U3865,U3914,U5912,U11517,U11518,U11519,U11520
+I	252773	Pattern: Defender's Leather Armor	U643,U644,U645,U646,U647,U1763,U3586,U3653,U3669,U3671,U3864,U3865,U3914,U5912,U11517,U11518,U11519,U11520
 I	252774	Pattern: Totemic Leather Armor	U643,U644,U645,U646,U647,U1763,U3586,U3653,U3669,U3671,U3864,U3865,U3914,U5912,U11517,U11518,U11519,U11520
-I	252775	Pattern: Stormrider's Leather Armor	U643,U644,U645,U646,U647,U1763,U3586,U3653,U3669,U3671,U3864,U3865,U3914,U5912,U11517,U11518,U11519,U11520,U255699
-I	252776	Pattern: Wisdom's Leather Armor	U643,U644,U645,U646,U647,U1763,U3586,U3653,U3669,U3671,U3864,U3865,U3914,U5912,U11517,U11518,U11519,U11520,U255699
+I	252775	Pattern: Stormrider's Leather Armor	U643,U644,U645,U646,U647,U1763,U3586,U3653,U3669,U3671,U3864,U3865,U3914,U5912,U11517,U11518,U11519,U11520
+I	252776	Pattern: Wisdom's Leather Armor	U643,U644,U645,U646,U647,U1763,U3586,U3653,U3669,U3671,U3864,U3865,U3914,U5912,U11517,U11518,U11519,U11520
 I	252777	Pattern: Brawler's Leather Gloves	U647,U11517
 I	252778	Pattern: Trapper's Leather Gloves	U645,U647
 I	252779	Pattern: Defender's Leather Gloves	U643,U646,U3653
 I	252780	Pattern: Totemic Leather Gloves	U644,U11519
 I	252781	Pattern: Stormrider's Leather Gloves	U645,U3864
 I	252782	Pattern: Wisdom's Leather Gloves	U3669,U3671
-I	252792	Pattern: Brawler's Leather Pants	U639,U1696,U3654,U3670,U3673,U3674,U3865,U3872,U3886,U3887,U3927,U4274,U4275,U4278,U4279,U4831,U4887,U5775
-I	252793	Pattern: Trapper's Leather Pants	U639,U1696,U3654,U3670,U3673,U3674,U3865,U3872,U3886,U3887,U3927,U4274,U4275,U4278,U4279,U4831,U4887,U5775
-I	252794	Pattern: Defender's Leather Pants	U639,U1696,U3654,U3670,U3673,U3674,U3865,U3872,U3886,U3887,U3927,U4274,U4275,U4278,U4279,U4831,U4887,U5775
-I	252795	Pattern: Totemic Leather Pants	U639,U1696,U3654,U3670,U3671,U3673,U3674,U3865,U3872,U3886,U3887,U3927,U4274,U4275,U4278,U4279,U4831,U4887,U5775
-I	252796	Pattern: Stormrider's Leather Pants	U639,U1696,U3654,U3670,U3673,U3674,U3865,U3872,U3886,U3887,U3927,U4274,U4275,U4278,U4279,U4831,U4887,U5775
-I	252797	Pattern: Wisdom's Leather Pants	U639,U1696,U3654,U3670,U3673,U3674,U3865,U3872,U3886,U3887,U3927,U4274,U4275,U4278,U4279,U4831,U4887,U5775
+I	252792	Pattern: Brawler's Leather Pants	U639,U1696,U3654,U3670,U3673,U3674,U3865,U3872,U3886,U3927,U4274,U4275,U4279,U4831,U4887,U5775
+I	252793	Pattern: Trapper's Leather Pants	U639,U1696,U3654,U3670,U3673,U3674,U3865,U3872,U3886,U3927,U4274,U4275,U4279,U4831,U4887,U5775
+I	252794	Pattern: Defender's Leather Pants	U639,U1696,U3654,U3670,U3673,U3674,U3865,U3872,U3886,U3927,U4274,U4275,U4279,U4831,U4887,U5775
+I	252795	Pattern: Totemic Leather Pants	U639,U1696,U3654,U3670,U3671,U3673,U3674,U3865,U3872,U3886,U3927,U4274,U4275,U4279,U4831,U4887,U5775
+I	252796	Pattern: Stormrider's Leather Pants	U639,U1696,U3654,U3670,U3673,U3674,U3865,U3872,U3886,U3927,U4274,U4275,U4279,U4831,U4887,U5775
+I	252797	Pattern: Wisdom's Leather Pants	U639,U1696,U3654,U3670,U3673,U3674,U3865,U3872,U3886,U3927,U4274,U4275,U4279,U4831,U4887,U5775
 I	252798	Pattern: Brawler's Leather Hood	U3670,U3674
-I	252799	Pattern: Trapper's Leather Hood	U639,U3670,U3887
+I	252799	Pattern: Trapper's Leather Hood	U639,U3670
 I	252800	Pattern: Defender's Leather Hood	U4887,U5775
 I	252801	Pattern: Totemic Leather Hood	U3670,U3872,U3927,U5775
 I	252802	Pattern: Stormrider's Leather Hood	U4887
-I	252803	Pattern: Wisdom's Leather Hood	U4275,U4278,U4831,U4887,U5775
+I	252803	Pattern: Wisdom's Leather Hood	U4275,U4831,U4887,U5775
 I	252804	Pattern: Hillman's Leather Boots	U3817
 I	252814	Pattern: Brawler's Leather Helm	U1663,U1666,U1716,U1717,U1720,U3974,U3983,U4420,U4421,U4422,U4424,U4425,U4428,U4543,U4829,U4830,U4832,U4842,U6168,U6228,U6229,U6235,U6243,U6488,U6489,U6490,U7079,U7361,U7800,U12876,U12902
 I	252815	Pattern: Trapper's Leather Helm	U1663,U1666,U1716,U1717,U1720,U3974,U3983,U4420,U4421,U4422,U4424,U4425,U4428,U4543,U4829,U4830,U4832,U4842,U6168,U6228,U6229,U6235,U6243,U6488,U6489,U6490,U7079,U7361,U7800,U12876,U12902
@@ -6473,25 +6444,25 @@ I	252822	Pattern: Defender's Leather Kilt	U1716
 I	252823	Pattern: Totemic Leather Leggings	U4829,U6243
 I	252824	Pattern: Stormrider's Leather Kilt	U4428,U4832
 I	252825	Pattern: Wisdom's Leather Leggings	U1716,U6243
-I	252843	Pattern: Prowler's Leather Shoes	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7206,U7228,U7272,U7291,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
-I	252844	Pattern: Skulker's Leather Shoes	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7206,U7228,U7272,U7291,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
-I	252845	Pattern: Warden's Leather Shoes	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7206,U7228,U7272,U7291,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
-I	252846	Pattern: Skycaller's Leather Shoes	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7206,U7228,U7272,U7291,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
-I	252847	Pattern: Mender's Leather Shoes	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7206,U7228,U7272,U7291,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
+I	252843	Pattern: Prowler's Leather Shoes	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7228,U7272,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
+I	252844	Pattern: Skulker's Leather Shoes	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7228,U7272,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
+I	252845	Pattern: Warden's Leather Shoes	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7228,U7272,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
+I	252846	Pattern: Skycaller's Leather Shoes	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7228,U7272,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
+I	252847	Pattern: Mender's Leather Shoes	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7228,U7272,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
 I	252858	Pattern: Tooled Leather Belt	U6116
 I	252859	Pattern: Blue Suede Shoes	U5846
 I	252865	Pattern: Tooled Leather Boots	U7158
 I	252866	Pattern: Blue Suede Gloves	U7153
-I	252867	Pattern: Prowler's Leather Gauntlets	U2748,U5709,U5710,U5715,U5719,U5721,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8440,U8580,U9018,U9024,U9025,U9056,U9319,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
-I	252868	Pattern: Skulker's Leather Gauntlets	U2748,U5709,U5710,U5715,U5719,U5721,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8440,U8580,U9018,U9024,U9025,U9056,U9319,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
-I	252869	Pattern: Warden's Leather Gauntlets	U2748,U5709,U5710,U5715,U5719,U5721,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8440,U8580,U9018,U9024,U9025,U9056,U9319,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
-I	252870	Pattern: Skycaller's Leather Gauntlets	U2748,U5709,U5710,U5715,U5719,U5721,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8440,U8580,U9018,U9024,U9025,U9056,U9319,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
-I	252871	Pattern: Mender's Leather Gauntlets	U2748,U5709,U5710,U5715,U5719,U5721,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8440,U8580,U9018,U9024,U9025,U9056,U9319,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
+I	252867	Pattern: Prowler's Leather Gauntlets	U2748,U5709,U5710,U5715,U5719,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8580,U9018,U9024,U9025,U9056,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
+I	252868	Pattern: Skulker's Leather Gauntlets	U2748,U5709,U5710,U5715,U5719,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8580,U9018,U9024,U9025,U9056,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
+I	252869	Pattern: Warden's Leather Gauntlets	U2748,U5709,U5710,U5715,U5719,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8580,U9018,U9024,U9025,U9056,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
+I	252870	Pattern: Skycaller's Leather Gauntlets	U2748,U5709,U5710,U5715,U5719,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8580,U9018,U9024,U9025,U9056,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
+I	252871	Pattern: Mender's Leather Gauntlets	U2748,U5709,U5710,U5715,U5719,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8580,U9018,U9024,U9025,U9056,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
 I	252878	Pattern: Blue Suede Pants	U6557
 I	252879	Pattern: Wicked Leather Boots	U9878
 I	252880	Pattern: Tooled Leather Gauntlets	U1809
 I	252881	Pattern: Blue Suede Shoulders	U1831
-I	252882	Pattern: Tooled Leather Crown	U6520,U272319
+I	252882	Pattern: Tooled Leather Crown	U6520
 I	252883	Pattern: Blue Suede Armor	U6005
 I	252884	Pattern: Wicked Leather Shoulders	U8523
 I	252885	Pattern: Tooled Leather Bracers	U8534
@@ -6502,23 +6473,22 @@ I	252889	Pattern: Tooled Leather Pants	U7376
 I	252890	Pattern: Blue Suede Hat	U7440
 I	252891	Pattern: Living Crown	U11462
 I	252892	Pattern: Dawn Armor	U11443
-I	252893	Pattern: Timbermaw Tunic	U258516
 I	252894	Pattern: Warbear Helm	U11469
 I	252895	Pattern: Ironfeather Leggings	U9262
-I	252896	Pattern: Stalker's Mail Boots	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7206,U7228,U7272,U7291,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
-I	252897	Pattern: Skycaller's Mail Boots	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7206,U7228,U7272,U7291,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
-I	252898	Pattern: Skirmisher's Mail Boots	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7206,U7228,U7272,U7291,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
-I	252899	Pattern: Mender's Mail Boots	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7206,U7228,U7272,U7291,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
+I	252896	Pattern: Stalker's Mail Boots	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7228,U7272,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
+I	252897	Pattern: Skycaller's Mail Boots	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7228,U7272,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
+I	252898	Pattern: Skirmisher's Mail Boots	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7228,U7272,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
+I	252899	Pattern: Mender's Mail Boots	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7228,U7272,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
 I	252908	Pattern: Supple Scorpid Boots	U5471
 I	252909	Pattern: Charged Scorpid Belt	U5296
 I	252914	Pattern: Supple Scorpid Leggings	U6505
 I	252915	Pattern: Charged Scorpid Helm	U9318
 I	252916	Pattern: Supple Scorpid Bracers	U5262
 I	252917	Pattern: Charged Scorpid Shoulders	U950
-I	252918	Pattern: Stalker's Mail Gauntlets	U2748,U5709,U5710,U5715,U5719,U5721,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8440,U8580,U9018,U9024,U9025,U9056,U9319,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
-I	252919	Pattern: Skycaller's Mail Gauntlets	U2748,U5709,U5710,U5715,U5719,U5721,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8440,U8580,U9018,U9024,U9025,U9056,U9319,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
-I	252920	Pattern: Skirmisher's Mail Gauntlets	U2748,U5709,U5710,U5715,U5719,U5721,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8440,U8580,U9018,U9024,U9025,U9056,U9319,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
-I	252921	Pattern: Mender's Mail Gauntlets	U2748,U5709,U5710,U5715,U5719,U5721,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8440,U8580,U9018,U9024,U9025,U9056,U9319,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
+I	252918	Pattern: Stalker's Mail Gauntlets	U2748,U5709,U5710,U5715,U5719,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8580,U9018,U9024,U9025,U9056,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
+I	252919	Pattern: Skycaller's Mail Gauntlets	U2748,U5709,U5710,U5715,U5719,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8580,U9018,U9024,U9025,U9056,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
+I	252920	Pattern: Skirmisher's Mail Gauntlets	U2748,U5709,U5710,U5715,U5719,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8580,U9018,U9024,U9025,U9056,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
+I	252921	Pattern: Mender's Mail Gauntlets	U2748,U5709,U5710,U5715,U5719,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8580,U9018,U9024,U9025,U9056,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
 I	252926	Pattern: Supple Scorpid Shoulders	U7115
 I	252927	Pattern: Charged Scorpid Bracers	U6527
 I	252928	Pattern: Heavy Scorpid Boots	U6004
@@ -6530,7 +6500,6 @@ I	252934	Pattern: Charged Scorpid Leggings	U11291
 I	252935	Pattern: Supple Scorpid Sabatons	U8597
 I	252936	Pattern: Charged Scorpid Boots	U7379
 I	252937	Pattern: Red Dragonscale Leggings	U10425
-I	252938	Pattern: Blue Dragonscale Helm	U261770,U261774,U261780,U261968,U262167,U262197
 I	252939	Pattern: Black Dragonscale Helm	U10318
 I	252940	Pattern: Pristine Scorpid Leggings	U10499
 I	253239	Azgalor's Ashes	O650227
@@ -6544,16 +6513,16 @@ I	253710	Bruuz's Dorsal Fin	U209797
 I	253711	Goliath's Wristguards	U218032
 I	253902	Pattern: Filigreed Pristine Gown	U643,U644,U645,U646,U647,U1763,U3586,U3653,U3669,U3671,U3864,U3865,U3914,U5912,U11517,U11518,U11519,U11520
 I	253904	Pattern: Filigreed Silky Gown	U643,U644,U645,U646,U647,U1763,U3586,U3653,U3669,U3671,U3864,U3865,U3914,U5912,U11517,U11518,U11519,U11520
-I	253906	Pattern: Filigreed Flame Gown	U643,U644,U645,U646,U647,U1763,U3586,U3653,U3669,U3671,U3864,U3865,U3914,U5912,U11517,U11518,U11519,U11520,U255699
+I	253906	Pattern: Filigreed Flame Gown	U643,U644,U645,U646,U647,U1763,U3586,U3653,U3669,U3671,U3864,U3865,U3914,U5912,U11517,U11518,U11519,U11520
 I	253908	Pattern: Filigreed Shadow Gown	U643,U644,U645,U646,U647,U1763,U3586,U3653,U3669,U3671,U3864,U3865,U3914,U5912,U11517,U11518,U11519,U11520
-I	253910	Pattern: Filigreed Pearly Gown	U643,U644,U645,U646,U647,U1763,U3586,U3653,U3669,U3671,U3864,U3865,U3914,U5912,U11517,U11518,U11519,U11520,U255699
-I	253912	Pattern: Filigreed Shining Gown	U643,U644,U645,U646,U647,U1763,U3586,U3653,U3669,U3671,U3864,U3865,U3914,U5912,U11517,U11518,U11519,U11520,U255699
-I	253938	Pattern: Filigreed Pristine Leggings	U639,U1696,U3654,U3670,U3673,U3674,U3865,U3872,U3886,U3887,U3927,U4274,U4275,U4278,U4279,U4831,U4887,U5775
-I	253940	Pattern: Filigreed Silky Leggings	U639,U1696,U3654,U3670,U3673,U3674,U3865,U3872,U3886,U3887,U3927,U4274,U4275,U4278,U4279,U4831,U4887,U5775
-I	253942	Pattern: Filigreed Flame Leggings	U639,U1696,U3654,U3670,U3673,U3674,U3865,U3872,U3886,U3887,U3927,U4274,U4275,U4278,U4279,U4831,U4887,U5775
-I	253944	Pattern: Filigreed Shadow Leggings	U639,U1696,U3654,U3670,U3673,U3674,U3864,U3865,U3872,U3886,U3887,U3927,U4274,U4275,U4278,U4279,U4831,U4887,U5775
-I	253946	Pattern: Filigreed Pearly Leggings	U639,U1696,U3654,U3670,U3673,U3674,U3865,U3872,U3886,U3887,U3927,U4274,U4275,U4278,U4279,U4831,U4887,U5775
-I	253948	Pattern: Filigreed Shining Leggings	U639,U1696,U3654,U3670,U3673,U3674,U3865,U3872,U3886,U3887,U3927,U4274,U4275,U4278,U4279,U4831,U4887,U5775
+I	253910	Pattern: Filigreed Pearly Gown	U643,U644,U645,U646,U647,U1763,U3586,U3653,U3669,U3671,U3864,U3865,U3914,U5912,U11517,U11518,U11519,U11520
+I	253912	Pattern: Filigreed Shining Gown	U643,U644,U645,U646,U647,U1763,U3586,U3653,U3669,U3671,U3864,U3865,U3914,U5912,U11517,U11518,U11519,U11520
+I	253938	Pattern: Filigreed Pristine Leggings	U639,U1696,U3654,U3670,U3673,U3674,U3865,U3872,U3886,U3927,U4274,U4275,U4279,U4831,U4887,U5775
+I	253940	Pattern: Filigreed Silky Leggings	U639,U1696,U3654,U3670,U3673,U3674,U3865,U3872,U3886,U3927,U4274,U4275,U4279,U4831,U4887,U5775
+I	253942	Pattern: Filigreed Flame Leggings	U639,U1696,U3654,U3670,U3673,U3674,U3865,U3872,U3886,U3927,U4274,U4275,U4279,U4831,U4887,U5775
+I	253944	Pattern: Filigreed Shadow Leggings	U639,U1696,U3654,U3670,U3673,U3674,U3864,U3865,U3872,U3886,U3927,U4274,U4275,U4279,U4831,U4887,U5775
+I	253946	Pattern: Filigreed Pearly Leggings	U639,U1696,U3654,U3670,U3673,U3674,U3865,U3872,U3886,U3927,U4274,U4275,U4279,U4831,U4887,U5775
+I	253948	Pattern: Filigreed Shining Leggings	U639,U1696,U3654,U3670,U3673,U3674,U3865,U3872,U3886,U3927,U4274,U4275,U4279,U4831,U4887,U5775
 I	253976	Pattern: Filigreed Pristine Circlet	U1663,U1666,U1716,U1717,U1720,U3974,U3983,U4420,U4421,U4422,U4424,U4425,U4428,U4543,U4829,U4830,U4832,U4842,U6168,U6228,U6229,U6235,U6243,U6488,U6489,U6490,U7079,U7361,U7800,U12876,U12902
 I	253978	Pattern: Filigreed Silky Circlet	U1663,U1666,U1716,U1717,U1720,U3974,U3983,U4420,U4421,U4422,U4424,U4425,U4428,U4543,U4829,U4830,U4832,U4842,U6168,U6228,U6229,U6235,U6243,U6488,U6489,U6490,U7079,U7361,U7800,U12876,U12902
 I	253980	Pattern: Filigreed Flame Circlet	U1663,U1666,U1716,U1717,U1720,U3974,U3983,U4420,U4421,U4422,U4424,U4425,U4428,U4543,U4829,U4830,U4832,U4842,U6168,U6228,U6229,U6235,U6243,U6488,U6489,U6490,U7079,U7361,U7800,U12876,U12902
@@ -6567,22 +6536,22 @@ I	254018	Pattern: Earthen Silk Gloves	U701
 I	254020	Pattern: Earthen Silk Cuffs	U4359
 I	254022	Pattern: Gilded Handwraps	U873
 I	254034	Pattern: Earthen Silk Shoulders	U2907
-I	254038	Pattern: Gilded Cord	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7206,U7228,U7272,U7291,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
-I	254040	Pattern: Frothing Cord	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7206,U7228,U7272,U7291,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
-I	254042	Pattern: Fiery Cord	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7206,U7228,U7272,U7291,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
-I	254044	Pattern: Black Cord	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7206,U7228,U7272,U7291,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
-I	254046	Pattern: Golden Cord	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7206,U7228,U7272,U7291,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
-I	254048	Pattern: Radiant Cord	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7206,U7228,U7272,U7291,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
+I	254038	Pattern: Gilded Cord	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7228,U7272,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
+I	254040	Pattern: Frothing Cord	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7228,U7272,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
+I	254042	Pattern: Fiery Cord	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7228,U7272,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
+I	254044	Pattern: Black Cord	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7228,U7272,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
+I	254046	Pattern: Golden Cord	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7228,U7272,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
+I	254048	Pattern: Radiant Cord	U3975,U3976,U3977,U4542,U4854,U6487,U6906,U6907,U6910,U7023,U7228,U7272,U7354,U7355,U7356,U7357,U7358,U7604,U7796,U8567,U10080,U10081,U10082
 I	254074	Pattern: Ghostweave Cord	U6126
 I	254076	Pattern: Earthenweave Gloves	U5852
 I	254078	Pattern: Earthenweave Cord	U4467
 I	254094	Pattern: Earthenweave Boots	U5297
-I	254096	Pattern: Gilded Gloves	U2748,U5709,U5710,U5715,U5719,U5721,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8440,U8580,U9018,U9024,U9025,U9056,U9319,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
-I	254098	Pattern: Frothing Gloves	U2748,U5709,U5710,U5715,U5719,U5721,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8440,U8580,U9018,U9024,U9025,U9056,U9319,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12258,U13282,U13596,U13601
-I	254100	Pattern: Fiery Gloves	U2748,U5709,U5710,U5715,U5719,U5721,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8440,U8580,U9018,U9024,U9025,U9056,U9319,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
-I	254102	Pattern: Black Gloves	U2748,U5709,U5710,U5715,U5719,U5721,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8440,U8580,U9018,U9024,U9025,U9056,U9319,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
-I	254104	Pattern: Golden Gloves	U2748,U5709,U5710,U5715,U5719,U5721,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8440,U8580,U9018,U9024,U9025,U9056,U9319,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
-I	254106	Pattern: Radiant Gloves	U2748,U5709,U5710,U5715,U5719,U5721,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8440,U8580,U9018,U9024,U9025,U9056,U9319,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
+I	254096	Pattern: Gilded Gloves	U2748,U5709,U5710,U5715,U5719,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8580,U9018,U9024,U9025,U9056,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
+I	254098	Pattern: Frothing Gloves	U2748,U5709,U5710,U5715,U5719,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8580,U9018,U9024,U9025,U9056,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12258,U13282,U13596,U13601
+I	254100	Pattern: Fiery Gloves	U2748,U5709,U5710,U5715,U5719,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8580,U9018,U9024,U9025,U9056,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
+I	254102	Pattern: Black Gloves	U2748,U5709,U5710,U5715,U5719,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8580,U9018,U9024,U9025,U9056,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
+I	254104	Pattern: Golden Gloves	U2748,U5709,U5710,U5715,U5719,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8580,U9018,U9024,U9025,U9056,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
+I	254106	Pattern: Radiant Gloves	U2748,U5709,U5710,U5715,U5719,U7267,U7271,U7272,U7273,U7275,U7796,U7797,U8127,U8580,U9018,U9024,U9025,U9056,U9499,U9502,U9537,U9543,U12201,U12203,U12225,U12236,U12237,U12258,U13282,U13596,U13601
 I	254120	Pattern: Earthenweave Mantle	U1785
 I	254122	Pattern: Earthenweave Vest	U7523
 I	254126	Pattern: Earthenweave Leggings	U7139
@@ -6632,8 +6601,8 @@ I	255730	Manual: Surgical Tourniquet	U6575
 I	255875	Necromantic Garb	U11559
 I	255878	Tear of Theradras	O587299
 I	255945	Accursed Skull	O587276
-I	256036	Handful of Dirt	U11458,U11459,U11461,U11465,U11489,U13021,U13196,U13197,U13285,U14303,U248395,U254566,U254567,U260822,U261770,U261774,U262166,U269175
-I	256037	Grass Clippings	U11458,U11459,U11461,U11465,U11489,U13021,U13196,U13197,U13285,U248395,U254566,U254567,U260822,U261774,U262167,U262197,U269175
+I	256036	Handful of Dirt	U11458,U11459,U11461,U11465,U11489,U13021,U13196,U13197,U13285,U14303,U248395,U254566,U254567,U260822,U269175
+I	256037	Grass Clippings	U11458,U11459,U11461,U11465,U11489,U13021,U13196,U13197,U13285,U248395,U254566,U254567,U260822,U269175
 I	256058	Uthek's Staff	O587338
 I	256892	Stolen Supplies	O602101
 I	257107	Shriekling Matriarch's Head	U253283
@@ -6643,7 +6612,6 @@ I	257226	Lesser Essence of the Four Winds	U251662,U251676
 I	257941	Windsong Crawler Meat	U254588
 I	257942	Vulgara's Head	U254589
 I	257945	Pilfered Windstone	U251918,U255534
-I	258296	Vial of Earth Song Water	O612179
 I	258323	Missing Mail	U7458
 I	258530	Lucky Lure	U757
 I	258734	Unfinished Masterwork Sword	O613223
@@ -6693,7 +6661,6 @@ I	263935	Elunar Longstaff	U250936
 I	263936	Windforged Shortblade	U250936
 I	263937	Skyseeker's Greatstaff	U250936
 I	263972	Woodworker's Axe	U256434
-I	263992	Overseer's Keyring	U255391
 I	263993	Skybreaker Bulwark	U257196
 I	264207	Schematic: SAF-T Bronze Bomb	U4281
 I	264208	Schematic: SAF-T Jumbo Dynamite	U1054,U275045
@@ -6714,7 +6681,7 @@ I	264229	Schematic: EZ-Thro Field Transporter: Gadgetzan	U10498
 I	264230	Schematic: SAF-T Emergency Ripper: Everlook	U10426
 I	264231	Schematic: EZ and SAF Field Transporter: Mt. Hyjal	U250027,U280424
 I	264356	Iceclaw Bear Pendant	U706,U946
-I	264360	Diemetradon Meat	U9162,U9163,U9164,U279811
+I	264360	Diemetradon Meat	U9162,U9163,U9164
 I	264361	Pterrordax Meat	U9165,U9166,U9167
 I	264501	Ancient Skyborne Blade	O618822
 I	264693	Scarlet Crusade Attack Plans	U1537,U1538
@@ -6748,16 +6715,9 @@ I	266888	Prized Lion Hide	U259054,U259055
 I	266889	Komuk's Warmaul	U259056
 I	266897	Saw Blade	O624265
 I	267073	Twilight Finger Bone	U254560,U256798,U256952,U260969
-I	267086	Eye of Mugg	U258968
-I	267091	Cultist Ear	U258042,U258100,U258102,U258104,U258972,U268423
-I	267104	Tome of Twilight	U258964
-I	267137	Krol'dok Moulding	U259256
-I	267138	Krol'dok Moulding	U259256
 I	267223	Pawprint Tracing	O625779
-I	267234	Twilight Bangle	U258042,U258100,U258102,U258104,U258972,U268423
 I	267266	Mudfin Murloc Head	U255899,U258573,U258574
 I	267289	Scarlet Dart Tuber	O626685
-I	267361	Enchanted Silver Ingot	O629065
 I	267412	Fenris Isle Key	U1942,U1943,U1944,U1948
 I	267413	Gnomeregan Archival Data	O629596
 I	267414	Pristine Leopard Pelt	U260157
@@ -6777,13 +6737,9 @@ I	268506	Lamora's Loot	O629472
 I	268507	Broken Staff	U259875
 I	268518	Head of the Baron	U250660
 I	268520	Lamora's Key	U257861
-I	268535	Bloodied Insignia	U250618,U250622,U250623,U250624,U250626,U250627,U250630,U250656,U250689,U255109,U255964
 I	268536	Bundle of Hay	O629484
-I	268540	Bloodied Insignia	U250618,U250622,U250623,U250624,U250626,U250627,U250630,U250656,U250689,U255109,U255964
 I	268548	Empty Powder Keg	U1115,U1116,U1117,U1118
 I	268573	Reanimator's Amulet	U260148
-I	268579	Crest of Lordaeron	O614679
-I	268580	Intact Limbs	U250618,U250622,U250623,U250624,U250626,U250627,U250630,U250656,U250689,U255109,U255964
 I	268581	Scoutmaster's Eye	U260211
 I	268586	Trapclaw's Pincer	U260235
 I	268632	Beast Entrails	U255851,U255901,U256807,U257017,U258331,U258522,U259046,U259054,U259055,U259267,U259269,U260235,U262037,U263307,U263343,U263348,U263380,U266862,U268831
@@ -6809,28 +6765,14 @@ I	269920	Hyjal Owl Egg	O644820
 I	270151	Benedict's Orders	U262119
 I	270180	Horrible Rootcore	U260808
 I	270227	Ephemeral Choker	U261306
-I	270228	Golemheart Stave	U261311
-I	270229	Treads of the Protector Golem	U261311
-I	270230	Kindlegem Girdle	U261316
-I	270231	Flamefist Grips	U261316
 I	270256	Durgen's Crescent Axe	U261319
 I	270260	Direhammer Leggings	U261319
 I	270261	Robes of the Disgraced Thane	U261319
 I	270302	Chakuyak's Pelt	U268558
 I	270305	Brinescale Trident	U262397
-I	270308	The First Tablet of I'lalai	O642943
-I	270309	The Second Tablet of I'lalai	O642944
-I	270310	The Third Tablet of I'lalai	O642945
-I	270311	The Fourth Tablet of I'lalai	O642946
-I	270333	Voodoo-Infused Artifact	U259979,U259981,U259987,U260353
-I	270343	I'lalai Fetish	U258792,U263196,U263899
 I	270435	Rudolph Gelhardt's Head	U259431
-I	270865	Titan Relic	U260326
-I	270866	Titan Relic	U260326
-I	271095	Fang of Magmatus	U261316
 I	271096	Aetherwisp Bracers	U261306
 I	271097	Spiritwraith Drape	U261306
-I	271098	Golemguard Chest	U261311
 I	271100	Thicket Raptor Meat	U260325,U260800,U260801,U271732
 I	271201	Atrophic Girdle	U250483
 I	271202	Witherbite Bracers	U250483
@@ -6838,18 +6780,9 @@ I	271203	Segmented Spider Leg	U250483
 I	271204	Meathook Slicer	U250660
 I	271205	Abomination Bones	U250660
 I	271206	Leftover Abomination Skin	U250660
-I	271207	Rotmender's Leggings	U250631
-I	271208	Grip of Fear	U250631
-I	271209	Bonerust Leggings	U256097
-I	271210	Tuskwrap Belt	U256097
-I	271211	Vilewalkers	U256035
-I	271212	Bloodied Chestwraps	U256035
 I	271213	Mirror of Rath'mael	U250657
 I	271214	Rotmender's Treads	U250657
 I	271215	Coldspire Staff	U250657
-I	271216	Scepter of the Abandoned	U250631
-I	271217	Corpse Chopper	U256097
-I	271218	Vileblood Scimitar	U256035
 I	271220	Ephemeral Essence	U249230
 I	271343	Note Scrap	U1973,U1974
 I	271350	Tortured Soul	U1973,U1974
@@ -6862,9 +6795,6 @@ I	271613	Head of Scaldaron	U263141
 I	271620	Foreman's Crate	O645449
 I	271629	Wood Bundle	O645516
 I	271650	Crawler Spittle	U256807
-I	271718	Linken's Boots of Iron	U258905,U258924,U260042,U260202,U260243,U260468,U263886,U264172,U264177
-I	271721	Krol'dok Ogre Key	U258968
-I	271771	Drained Crystal Fragment	O648579
 I	271776	Glade Viper Venom	U263307
 I	271778	Intact Tallstrider Beak	U263348
 I	271793	Plains Buzzard Feather	U263343
@@ -6874,21 +6804,13 @@ I	271872	Broken Staff of Incinerator Gar'im	U214519
 I	271877	Wood Bundle	O645516
 I	271892	Good Rock	O649094
 I	271893	Bad Rock	O649094
-I	271894	Fiery Crystal	O649099
-I	271898	Charged Crystal	O649097
-I	271902	Noxious Crystal	O649100
-I	271912	Moist Crystal	O649103
-I	271972	Partially Digested Journal Page	U253214,U253215,U261786,U262685,U262696,U262697
 I	272004	Marsh Gas Vial	O649232
 I	272017	Nefarion's Remit	U10363
 I	272018	Overseer's License	U9568
 I	272019	Bronzebeard Wedding Contract	U9019
-I	272020	Felvine Seed	U11492
 I	272021	Ancient Memento	U11486
 I	272022	Earthstone Diamond Pinky Ring	U11501
 I	272026	Ysera's Tear	U5709
-I	272027	Mark of Xavius	U247234
-I	272028	Freya's Sigil	U261809
 I	272190	Gronok's Key	U263749
 I	272936	Deadwood Key	U259874
 I	272973	Drop of Stolen Life	U249226,U249228,U249247
@@ -6901,40 +6823,10 @@ I	273003	Searing Dagger	U11519
 I	273005	Satyrskin Cloak	U11519
 I	273007	Chasm Walkers	U11519
 I	273008	Fel-Slime Ooze	U243509
-I	273022	Supple Bellyskin Leggings	U260322
-I	273023	Saltscale Girdle	U260322
-I	273024	Glinteye Slippers	U260322
 I	273025	Raptorclaw Greaves	U260325
 I	273026	Garb of Florid Feathers	U260325
 I	273027	Raptor's Gaze	U260325
-I	273028	Reliquary Mantle	U260326
-I	273029	Golemsight Long Gun	U260326
-I	273030	Ring of Power Regulation	U260326
-I	273031	Runemender's Seal	U245999
-I	273032	Bonebinder's Signet	U247126
-I	273033	Gravespike Repeater	U247126
-I	273034	Ephemeral Grips	U245999
-I	273035	Mana-Warped Chain Shirt	U245999
-I	273036	Graveweave Bindings	U247126
-I	273037	Felbough Arm	U246003
-I	273038	Garb of Fallen Felbark	U246003
-I	273039	Blightleaf Rope	U246003
-I	273040	Spine of the Devourer	U246008
-I	273041	Slitherwrap Girdle	U246008
-I	273042	Manascale Treads	U246008
-I	273043	Wand of Mana Concentration	U246016
-I	273044	Violet Sorcerer's Robes	U246016
-I	273045	Drape of Shifting Energy	U246016
-I	273046	Guardian's Dualblade	U246017
-I	273047	Unstable Crystalline Shoulderpads	U246017
-I	273048	Refractory Scaleguards	U246017
-I	273049	Archmagister's Faceted Pendant	U246020
-I	273050	Blackmaw Pouch	U247195,U247198,U247206,U247207,U247209,U247231,U247234,U247235,U247237,U247248,U247249,U247412,U250023,U250027,U250034,U255247,U255347,U255394,U258152,U258264,U258329,U258508,U258516,U258668,U268834,U268864,U268865,U269104,U269111,U269151,U272307,U277474,U280422,U280423,U280424,U280425,U280426,U280427
-I	273051	Violet Sorcerer's Mantle	U246020
-I	273052	Ponderous Orb	U246020
-I	273053	Tendonscraper Dagger	U247032
-I	273054	Cartilage Shapers	U247032
-I	273055	Bonepile Gaze	U247032
+I	273050	Blackmaw Pouch	U247237,U250023,U250027,U255247,U255347,U255394,U272307,U280422,U280424,U280425,U280427
 I	273084	Cloak of Hermitic Bliss	U3653
 I	273085	Blueprint: Fermenter	U250657
 I	273086	Blueprint: Anvil	U1763
@@ -6943,19 +6835,14 @@ I	273088	Snake Eye Kaleidoscope	U3671
 I	273089	Slither Cord	U3670
 I	273092	Blueprint: Repair Bot	U643
 I	273096	Blueprint: Tanning Rack	U3886
-I	273097	Blueprint: Rock Garden	U260326
 I	273098	Blueprint: Field Guide	U3671
-I	273099	Blueprint: Spinning Wheel	U246017
-I	273101	Blueprint: Expert Campfire	U258966
 I	273102	Blueprint: Cookie's Feast	U645
-I	273103	Blueprint: Arcane Salvager	U4421,U246020,U250657
-I	273105	Blueprint: Toxin Study	U4278
+I	273103	Blueprint: Arcane Salvager	U4421,U250657
 I	273106	Blueprint: Greenhouse	U260325
 I	273109	Blueprint: Trapper's Workbench	U3974,U10430
 I	273112	Blueprint: Alchemy Laboratory	U10508
 I	273113	Blueprint: Master Forge	U8983
 I	273115	Blueprint: Iron Oven	U9736
-I	273116	Blueprint: Arcane Forge	U261809
 I	273117	Blueprint: Anarchist's Workbench	U11058
 I	273118	Blueprint: Plague Doctor's Laboratory	U11261
 I	273119	Blueprint: Fishing Hut	U5710
@@ -6965,14 +6852,12 @@ I	273122	Blueprint: Molten Foundry	U9156
 I	273124	Blueprint: Loom	U10436
 I	273125	Lich's Index Finger	U10508
 I	273127	Golem Heart	U8983
-I	273128	Maker's Spark	U261809
 I	273129	Essence of Anarchy	U11058
 I	273130	Undeath Engine	U10432
 I	273131	Bottled Screams	U10436
 I	273137	Skum's Bucket	U3674
 I	273141	Blueprint: Fishing Rack	U6243
 I	273164	Tarnished Highfeather Bangle	O650902
-I	273169	The Lost Magic of the Runemasters	O650929
 I	273181	Crystalline Silk	U264081
 I	273289	Ogre Loincloth	U644
 I	273290	Bones of Frezzlie Popwhiz	U260818
@@ -6985,9 +6870,7 @@ I	273304	Prickly Pinecone	O651048
 I	273322	Watcher's Eye	U249237
 I	273456	Cell Keeper's Claws	U3914
 I	273457	Sorcerer Collar	U3914
-I	273637	Blade of Silverlaine	U3887
 I	273642	Ring of the Fallen Soldier	U249228
-I	273643	Worgenbane Talisman	U4278
 I	273645	Blindwatcher's Sight	U4279
 I	273646	Half-Eaten Boots	U4274
 I	273647	Worgpelt Leggings	U3927
@@ -7017,9 +6900,6 @@ I	273841	Twilight Maul	U12902
 I	273842	Treacherous Treads	U12902
 I	273843	Fallenroot Longbow	U12902
 I	273846	Twilight Lord Girdle	U4832
-I	273883	Ca'zass's Head	U255997
-I	274028	Blood Red Bandana	U255262,U255271,U255276,U255309,U255364,U255377,U255391,U256236,U257016,U271780,U271784
-I	274029	Ornate Shackle Key	U256236
 I	274042	Skullduggery Belt	U7361
 I	274043	Irradiated Shield	U7361
 I	274044	Twisted Fire Totem	U2701,U2715,U2716,U2717,U2718,U2719,U2720,U2892,U2893,U2894,U2906,U2907,U2944,U2945,U6733
@@ -7042,7 +6922,6 @@ I	274268	Dark Iron Map	U6123,U6124
 I	274286	Durgen Dirgehammer's Head	U261319
 I	274287	Grand Hippogryph Feather	U249491
 I	274288	Oily Chimaera Hair	U249490
-I	274289	Dwarven Heirloom	O652227,O652228
 I	274290	Painwalker Buckler	U3983
 I	274291	Polished Skullcap	U4543
 I	274292	Houndmaster Boomerang	U3974
@@ -7057,31 +6936,12 @@ I	274412	Fel-Slime Crystal	O637622
 I	274425	White Obsidian Wand	U7023
 I	274428	Dark Golem Breastplate	U7023
 I	274430	Rock Sentinel Slicer	U7023
-I	274431	Sandstorm Staff	U7206
 I	274432	Stone Keeper Spire	U2748
 I	274463	Tattered Note	U4421
 I	274484	Axe of Inevitable Ruin	U7228
 I	274485	Axe of Lingering Dread	U7023
 I	274517	Unerring Purpose	U249247
 I	274586	Rustleaf Fox Tail	U249474
-I	274598	Bloodslash Axe	U258905
-I	274599	Oathbound Bracers	U258905
-I	274600	Berserker Shackles	U258905
-I	274601	Harpoon of Command	U258924
-I	274602	Brinebelly Leggings	U258924
-I	274603	Dreadfrost Saber	U260042
-I	274604	Frosty Blunderbuss	U260042
-I	274605	Briny Sash	U260042
-I	274606	Bloodspine Staff	U260202
-I	274607	Viscera Spaulders	U260202
-I	274608	Maw of Min'loth	U260243
-I	274609	Serpentbane Crown	U260243
-I	274610	Ritual-Binder's Gloves	U260243
-I	274611	Robe of the Drowned	U263886
-I	274612	Waterlogged Burial Shroud	U263886
-I	274613	Priestess Cloak	U258924
-I	274614	Knucklebone Ring	U260202
-I	274615	Heart of the Primeval	U263886
 I	274617	Sturdy Tree Branch	O653120
 I	274638	Sandfury Pauldrons	U7272
 I	274639	Sacrificial Chain Vest	U7272
@@ -7108,25 +6968,8 @@ I	274958	Especially Delicious Berries	O654509
 I	274966	Silvermoon Shimmerwine	U6198,U6199,U8581,U246920,U246991,U247006,U247013
 I	274975	Rog'mar Supply Crate	O654618
 I	274979	Hyjal Silphium	O654624
-I	274995	Slavecrusher Scepter	U258966
-I	274996	Resistance Breaker Spaulder	U258966
-I	274997	Chain of Binding	U258966
-I	274998	Shadowlight Athame	U258972
-I	274999	Shadecaster's Leggings	U258972
-I	275000	Zarmok's Plated Signet	U258972
-I	275001	Bloodied Gutslicer	U259281
-I	275002	War Handler's Gaze	U259281
-I	275003	Worgbinder's Treads	U259281
-I	275004	Chain of the Corruptor	U258964
-I	275005	Krol'dok Warplate Chest	U258964
-I	275006	Krol'dok Warplate Helmet	U258964
-I	275007	Mugg's Jabber	U258968
-I	275008	Mugg's Crosser	U258968
-I	275009	Emblem of Slamming	U258968
-I	275010	Strongly Scented Hood	U258968
 I	275443	Highly Toxic Strain	U250483
 I	275482	Barton's Scouting Report	U266357
-I	275521	Crest of Lordaeron	O614679
 I	275635	Blade of House Perenolde	O656100
 I	275636	Royal Aegis of Perenolde	O656101
 I	275709	Stolen Funds	O656405
@@ -7144,15 +6987,10 @@ I	275843	Tuft of Hair	O656332,O656333
 I	275851	Necrotic Crystal Fragment	U267006,U275437,O656366
 I	275864	Putridus Wall	U12236
 I	275882	Intercepted Shipment	O656398
-I	275891	Dwarven Skull	U263396,U263397,U263438
-I	275892	Short Stout	U263396,U263397,U263438
-I	275893	Searing Gourd	U263396,U263397,U263438
-I	275894	Ghastly Cloth	U250620,U250650,U250651,U250652,U263389,U263390,U272260,U272273,U272284,U272291
-I	275895	Fading Echo	U250620,U250650,U250651,U250652,U263389,U263390,U272260,U272273,U272284,U272291
+I	275894	Ghastly Cloth	U263389,U263390,U272260,U272273,U272284,U272291
+I	275895	Fading Echo	U263389,U263390,U272260,U272273,U272284,U272291
 I	275927	Sun-Bleached Bone	O656518
 I	275958	Abandoned Supplies	O656604
-I	275996	The Founding of Dalaran	O656681
-I	275997	Cracked Sentry Core	U246017,U246664,O708078
 I	276069	Gravetoll Gavel	U10433
 I	276070	Chol'aruk's Head	U267307
 I	276071	The Black Helm	U10433
@@ -7161,9 +6999,6 @@ I	276073	Band of the Damned	U10432
 I	276087	Nail	O656809
 I	276088	Metal Bracket	O656812
 I	276100	Felhound Spike	U249230
-I	276158	Crystallized Shard	U246600,U246664,U246888,U246990,U246992,U246993,U247001,U247003
-I	276160	Mana Fragment	U246600,U246664,U246888,U246990,U246992,U246993,U247001,U247003
-I	276235	Seeping Slime Essence	U262684
 I	276394	Luxurious Smoking Jacket	U11058
 I	276395	Grimm's Packing Gloves	U11058
 I	276396	Ezra's Seal of Authenticity	U11058
@@ -7176,31 +7011,11 @@ I	276419	Lightcrest Hammer	U11120
 I	276434	Black Guard Skullcap	U11121
 I	276455	Swordsmith Mitts	U11121
 I	276456	Plague Defiled Buckler	U11121
-I	276561	Black Tome	O659376
-I	276732	Alcaz Willcrusher	U255391
-I	276733	Grips of Control	U255391
-I	276734	Wrex's Pinky Ring	U255391
-I	276735	Tidesong Wand	U255997
-I	276736	Seascale Bracers	U255997
-I	276737	Cloak of the Tidemistress	U255997
-I	276738	Katerina's Shanker	U257016
-I	276739	Cutthroat Chestguard	U257016
-I	276740	Sentimental Locket	U257016
-I	276741	Defias Enforcer's Shoulderpads	U256236
-I	276742	Girdle of Extracted Answers	U256236
-I	276743	Fingerbreaker Stamp	U256236
-I	276744	Zarla's Snack Pouch	U255702
-I	276745	Beastbond Robe	U255702
-I	276746	Defias Enforcer's Legguards	U255702
 I	276784	Charger's Lost Soul	U14516
 I	276877	Brewmancer Nightcap	U9499
 I	276879	Backroom Bulwark	U9502
 I	276884	Verek's Loyal Wraps	U9042
-I	276890	Zarla's Journal	U255702
-I	276893	Blackmaw Ritual Totem	U247209
-I	276894	Ancient Gurubashi Idol	U260202
 I	276909	Corrupted Cat Figurine	O660432
-I	276916	The Coldbringer's Eye	O660624
 I	277056	Al'Aketh Chainmail	U253195,U253511,U253622,U270201
 I	277057	Al'Aketh Wristguards	U253195,U253511,U253622
 I	277058	Al'Aketh Gauntlets	U253195,U253511,U253622
@@ -7225,12 +7040,10 @@ I	277076	Al'Aketh Handwraps	U253195,U253511,U253622
 I	277077	Al'Aketh Cord	U253195,U253511,U253622
 I	277078	Al'Aketh Leggings	U253195,U253511,U253622
 I	277079	Al'Aketh Shoes	U252664,U253195,U253511,U253622,U270201
-I	277112	Zum'rah's Head	U7271,U220076
+I	277112	Zum'rah's Head	U7271
 I	277117	Savage Gladiator Shoulders	U9028
 I	277128	Bloodtalon Matriarch Eggs	U268530
-I	277129	Fragment of the Firelands	U9938
 I	277135	Forgotten Loa Idol	O660647
-I	277140	An'she's Radiance	O660652
 I	277190	Fang of Githyiss	U1994
 I	277194	Trollbane Conquests	O660730
 I	277195	The Forsaken Ally	O660729
@@ -7263,7 +7076,6 @@ I	277972	Mirrorscale's Wing	U269057
 I	277976	Gozwin's Mechanic's Log	O664122
 I	277986	Drum of Crude Oil	U1097,O665153
 I	278029	Dark Purple Berries	O665270
-I	278030	Scarlet Banner	O424373
 I	278049	Excavation Tools	O665282
 I	278091	Hailspite Frostmoss	U269213
 I	278097	Kuroma's Head	U269275
@@ -7284,8 +7096,7 @@ I	278515	Mus'hale's Stolen Supplies	U2701,U2715
 I	278570	Mardenholde Armbands	U1838
 I	278744	Mirage Mirror	U269756
 I	278868	Tremayne Family Blacksmithing Techniques	O668295
-I	279046	Cracked Crab Pincer	U258818
-I	279082	Gnarlpine Totem	O668482,O668493
+I	279082	Gnarlpine Totem	O668482
 I	279171	Diplomatic Satchel	O668515
 I	279186	Stormheart's Still-beating Heart	U270094
 I	279225	Vilebranch Totem	U4467,O669105
@@ -7306,68 +7117,11 @@ I	279591	Marek's Croc-Hunting Knife	U270693
 I	279601	Intact Raptor Hide	U4356,U4357
 I	279821	Khaz Modan Timber	O670771,O670773
 I	279822	Khaz Modan Iron	O670774
-I	279857	Kroog's Backscratcher	U262716
-I	279863	Black Horn Necklace	U262716
 I	279913	Ti'ik's Head	U270772
 I	279915	Nord'el	O670962
 I	279934	Shed Dark Dragonscale	U4323,U4324,U4329,U4331,O671148
 I	279991	Dry Branch	O671154
 I	279993	Titanic Keystone	U270892
-I	280009	Titanosaur Scale Pendant	U253201
-I	280010	Gargantuan Wristguards	U253201
-I	280011	Deeproar Cord	U253201
-I	280012	Talon of Tor'Rel	U261811
-I	280013	Frostfang Mail Vest	U261811
-I	280014	Raptorscale Bulwark	U261811
-I	280015	Venomvessel Ring	U261813
-I	280016	Spiderchitin Wrap	U261813
-I	280017	Octoclaw Chain Boots	U261813
-I	280018	Hammer of Thundering Hooves	U261812
-I	280019	Dinofrill Casque	U261812
-I	280020	Deep Jungle Rifle	U261812
-I	280021	Tooth of the Matriarch	U262127
-I	280022	Scaleguard Scimitar	U262127
-I	280023	Nanaya's Control Spire	U261809
-I	280024	Legplates of Reinforced Crystal	U261809
-I	280025	Leggings of Curation	U261809
-I	280026	Albinofur Grips	U261993,U262297,U272561
-I	280027	Crownroar Chestplate	U261993,U262297,U272561
-I	280028	Heartflame Gauntlets	U261974,U272561
-I	280029	Cinderedge Crescent	U261974,U272561
-I	280031	Sparklance Wand	U262081,U272561
-I	280032	Bolt's Charged Eyeball	U262081,U272561
-I	280045	Regal Direhorn Drape	U262127
-I	280056	Flameslash Crescent	U247206
-I	280057	Robes of Dark Summons	U247206
-I	280058	Impish Chain Hood	U247206
-I	280059	Tuskblade Halberd	U247198
-I	280060	Lucky Shovelnose Tuft	U247198
-I	280061	Spike Crested Bracers	U247198
-I	280062	Cloak of the Fleshborer	U247195
-I	280063	Bloodfur Bulwark	U247195
-I	280064	Withering Grips	U247195
-I	280065	Behemoth Bones	U247207
-I	280066	Trousers of the Ebon Giant	U247207
-I	280067	Blackmaw Chain Belt	U247207
-I	280068	Bloody Claws of Attack	U247209
-I	280069	Shamanic Wristguards	U247209
-I	280070	Veilpiercer Girdle	U247209
-I	280071	Flamebreak Talisman	U247231
-I	280072	Cowl of Dark Ambition	U247231
-I	280073	Burnished Pridescales	U247231
-I	280074	Scalding Flamehoof	U247234
-I	280075	Bleak Eye Shoulderplates	U247234
-I	280076	Horns of Varrox	U247234
-I	280077	Fist of Revelation	U269111
-I	280078	Apprentice's Protective Treads	U269111
-I	280079	Lunarlight Robe	U269104
-I	280080	Claymore of Two Moons	U269104
-I	280081	Sad-Sack Sandals	U247412
-I	280082	Staff of Sorrow	U247412
-I	280083	Truesight Rifle	U269151
-I	280084	Furbolg Rib Protector	U269151
-I	280085	Tunnelweb Pincer	U250034
-I	280086	Octofinger Gauntlets	U250034
 I	280087	Soft Nightsaber Pelt	U2042
 I	280092	Wyrmtail	O671644
 I	280103	Razormaw Incisor	U1018,U1019
@@ -7388,7 +7142,7 @@ I	280413	Flintfire's Shipment	O672508,O7983211
 I	280417	Damaged Blue Crystal	O672518
 I	280426	Sack of Fish	U271587
 I	280438	Abominable Head	U250660
-I	280459	Crystal Infused Scale	U6505,U6506,U6507,U6508,U9162,U9163,U9164,U9165,U9166,U9167,U279811
+I	280459	Crystal Infused Scale	U6505,U6506,U6507,U6508,U9162,U9163,U9164,U9165,U9166,U9167
 I	280502	Relic of the Fang	O672821
 I	280608	Eldarath Relic	U6194,U6195,U6196
 I	280610	Lord Sarthiss' Head	U239939
@@ -7404,7 +7158,6 @@ I	280841	Stolen Weapon	O673390,O673399
 I	280911	Spiked Collar	U712
 I	281014	Vine-Wrapped Scroll	O673431
 I	281023	Mature Fel Moss	U272116
-I	281030		O673474
 I	281031	Mulgore Expansion Plans	U3051
 I	281035	Shredder Operation Instructions	O673494
 I	281036	Barrens Operations Best Practices	O673496
@@ -7529,15 +7282,12 @@ I	284063	Witherbark Hatecleaver	U8219
 I	284064	Cliffbreaker's Pauldrons	U8215
 I	284065	Crown of Maldazzar	U1848
 I	284067	Rusted Family Memento	U1847
-I	284070	Dreadwhisper's Touch	U1849
 I	284072	Scarlet Judge's Mace	U1837
 I	284079	High Clerist's Seal	U1839
 I	284086	Scarlet Executioner's Guise	U1841
 I	284091	Scarlet Forgemaster's Bindings	U1843
 I	284097	Everstaring Abomination Eye	U1850
 I	284100	Horseman's Unyielding Shroud	U10819
-I	284101	Blade of Senseless Slaughter	U10820
-I	284102	Signet of the Soulless Rider	U10818
 I	284104	Cultist's Cuffs	U10827
 I	284105	Wildhammer Soldier's Spaulders	U10817
 I	284146	Essene's Waterskin	O678585
@@ -7611,7 +7361,7 @@ I	284715	First Mate Band	U646
 I	284717	Royal Satyr Slicer	U14225
 I	284843	Sturdy Bearhide Legguards	U5352
 I	284844	Dragonmaw Dispatch	U275046
-I	284845	Thicket Raptor Hide	U260325,U260800,U260801,U260802
+I	284845	Thicket Raptor Hide	U260325,U260800,U260801
 I	284847	Hippogryph Down Leggings	U5347
 I	284850	Naga Caster's Staff	U5343
 I	284859	Silithid Sinew Crossbow	U5350
@@ -7687,49 +7437,13 @@ I	286209	Shiny Junk	O694785
 I	286214	Duskweed Petal	O694855
 I	286215	Vial of Animal Blood	U113,U822
 I	286259	Faintly Glowing Bone	U260428,U260430,U260432
-I	286263	Muradin Bronzebeard's Silver Coin	O35591
-I	286264	Aegwynn's Silver Coin	O35591
-I	286265	Alleria's Silver Coin	O35591
-I	286266	Antonidas' Silver Coin	O35591
-I	286267	Arcanist Doan's Silver Coin	O35591
-I	286268	Fandral Staghelm's Silver Coin	O35591
 I	286269	Glowing Crystal Fragment	O694895
-I	286270	High Tinker Mekkatorque's Silver Coin	O35591
-I	286271	Khadgar's Silver Coin	O35591
-I	286272	King Terenas Menethil's Silver Coin	O35591
-I	286273	Maiev Shadowsong's Silver Coin	O35591
-I	286274	Medivh's Silver Coin	O35591
-I	286275	Prince Magni Bronzebeard's Silver Coin	O35591
-I	286280	Uther Lightbringer's Gold Coin	O35591
-I	286283	Arugal's Gold Coin	O35591
-I	286284	Brann Bronzebeard's Gold Coin	O35591
-I	286291	Sylvanas Windrunner's Gold Coin	O35591
-I	286299	Thrall's Gold Coin	O35591
-I	286302	Zarla Ober's Gold Coin	O35591
-I	286304	A Footman's Copper Coin	O35591
-I	286306	Vargoth's Copper Coin	O35591
-I	286307	Ansirem's Copper Coin	O35591
-I	286308	Attumen's Copper Coin	O35591
-I	286309	Danath's Copper Coin	O35591
-I	286310	Elling Trias' Copper Coin	O35591
-I	286312	Inigo's Copper Coin	O35591
-I	286313	Landro Longshot's Copper Coin	O35591
-I	286314	Squire Rowan's Copper Coin	O35591
-I	286315	Rath'mael's Copper Coin	O35591
-I	286316	Mason's Copper Coin	O35591
-I	286317	Ofalo's Copper Coin	O35591
-I	286318	Sair's Copper Coin	O35591
 I	286325	Avala's Core	U276009
 I	286326	Riptear's Heart	U276020
-I	286328	Elaadrin Evengale's Silver Coin	O35591
 I	286339	Mostly Dry Firewood	O694934
 I	286358	Coalbeard's Rifle	O695222
 I	286359	Sunhammer's Rifle	O695223
 I	286360	Stoneanvil's Rifle	O695277
-I	286415	Reliquary of Tyr	U247209
-I	286428	Band of Bossman	U264773
-I	286429	Big-Belly Belt	U264773
-I	286430	Toofbreaker	U264773
 I	286533	Cheetah Hide Grips	U5865
 I	286534	Silithid Piercer	U3253
 I	286535	Sludge-Stained Band	U3295
@@ -7739,7 +7453,6 @@ I	286540	The Skyblade	U5834
 I	286541	Bael'dun Tankard	U5848
 I	286552	Sandcaster's Mantle	U8200
 I	286554	Warleader's Signet	U8199
-I	286556	Winds of Tanaris	U8206
 I	286568	Blisterpaw Bones	U8208
 I	286569	Firebird Leggings	U8207
 I	286570	Silithid Flesh Bindings	U8205
@@ -7757,13 +7470,7 @@ I	286619	Big Basher's Belt	U6585
 I	286639	Ambassador's Bloodrobes	U7895
 I	286640	High Priestess's Kilt	U11383
 I	286644	Shattered Atal'ai Spear	U5400
-I	286646	Gill's Gills	U264177
 I	286647	Depleted Crystal Heart	U252711
-I	286649	Tidebound Dagger	U264177
-I	286650	Pyromancer's Baton	U260468
-I	286651	Flamestarter's Signet	U260468
-I	286658	Umbral Scaled Belt	U264172
-I	286662	Deep-Dweller's Grips	U264172
 I	286745	Furlfeather Ring	U276194
 I	286746	Shal'ma's Shawl	U276198
 I	286748	Bristlebark Bow	U276189
@@ -7774,79 +7481,24 @@ I	286752	Igleggings	U276108
 I	286753	Snarlsnout Shooter	U276109
 I	286754	Ukta's Conduit	U276105
 I	286755	Helm Splitter	U276089
-I	286977	Sword of the Fallen	U250622,U250627,U250630
-I	286978	Rotmender's Garb	U250484,U250488,U250618,U250619,U250620,U250622,U250623,U250624,U250625,U250626,U250627,U250629,U250630,U250650,U250651,U250652,U250654,U250656,U250689,U250735,U255109,U255964,U256040
-I	286979	Rotmender's Gloves	U250484,U250618,U250619,U250620,U250622,U250623,U250624,U250625,U250626,U250627,U250629,U250630,U250650,U250651,U250652,U250654,U250656,U250689,U250735,U255109,U255964,U256040
-I	286980	Rotmender's Sash	U250484,U250618,U250619,U250620,U250622,U250623,U250624,U250625,U250626,U250627,U250629,U250630,U250650,U250651,U250652,U250654,U250656,U250689,U250735,U255109,U255964,U256040
-I	286981	Death Bindings	U250618,U250624,U250626,U255964
-I	286982	Unearthed Barrier	U260796,U260797,U260798,U260799,U260800,U260801,U260802,U260803,U260804,U260808,U260809,U260810,U274715
-I	286983	Ancient Cleaver	U260796,U260797,U260798,U260799,U260800,U260801,U260802,U260803,U260804,U260810,U274715
-I	286984	Mark of the Marsh	U260796,U260797,U260798,U260799,U260800,U260801,U260802,U260803,U260804,U260809,U260810,U274715
-I	286985	Thicket Bindings	U260796,U260797,U260798,U260799,U260800,U260801,U260802,U260803,U260804,U260808,U260809,U260810,U274715
-I	286986	Abandoned Leggings	U260796,U260797,U260798,U260799,U260800,U260801,U260802,U260803,U260804,U260808,U260809,U260810,U271732,U274715
-I	286987	Violet Sorcerer's Sandals	U246600,U246664,U246888,U246990,U246992,U246993,U247001,U247003,U255066,U255068,U255069,U255070,U255072,U269134
-I	286988	Violet Sorcerer's Leggings	U246600,U246664,U246888,U246990,U246992,U246993,U247001,U247003,U255066,U255068,U255069,U255070,U255072,U269134
-I	286989	Violet Sorcerer's Wraps	U246600,U246664,U246888,U246990,U246992,U246993,U247001,U247003,U255066,U255068,U255069,U255070,U255072,U269134
-I	286990	Arcane Remnant Leggings	U246600,U246664,U246888,U246990,U246992,U246993,U247001,U247003,U255066,U255068,U255069,U255070,U255072,U269134
-I	286991	Roused Nature Footwraps	U246600,U246664,U246888,U246990,U246992,U246993,U247001,U247003,U255066,U255068,U255069,U255070,U255072,U269134
-I	286992	Construct's Grips	U246664
-I	286993	Suffused Bindings	U246600,U246664,U246888,U246990,U246992,U246993,U247001,U247003,U255066,U255068,U255069,U255070,U255072,U269134
-I	286994	Tattered Kirin Tor Cloak	U246600,U246664,U246888,U246990,U246992,U246993,U247001,U247003,U255066,U255068,U255069,U255070,U255072,U269134
-I	286995	Guardian's Emblem	U246600,U246664,U246888,U246990,U246992,U246993,U247001,U247003,U255066,U255068,U255069,U255070,U255072,U269134
-I	286996	City Guard's Tarnished Blade	U246600,U246664,U246888,U246990,U246992,U246993,U247001,U247003,U255066,U255068,U255069,U255070,U255072,U269134
-I	286997	Depth-Risen Leggings	U250187,U258792,U258797,U258799,U258804,U258818,U258897,U259979,U259981,U259987,U260353,U263196,U263899,U268321
-I	286998	Deep Flora Bindings	U250187,U258792,U258797,U258799,U258804,U258818,U258897,U259979,U259981,U259987,U260353,U263196,U263899,U268321,U268462
-I	286999	Deathcrawler's Chest	U250187,U258792,U258797,U258799,U258804,U258818,U258897,U259979,U259981,U259987,U263196,U263899,U268321,U268462
-I	287000	Skin-Flayed Footguards	U250187,U258792,U258797,U258799,U258804,U258818,U258897,U259979,U259981,U259987,U260353,U263196,U263899,U268321,U268462
-I	287001	Waterlogged Shoulderpads	U250187,U258792,U258797,U258799,U258804,U258818,U258897,U259979,U259981,U259987,U260353,U263196,U263899,U268321,U268462
-I	287002	Risen Sentry's Links	U258792
-I	287003	Corroded Handguards	U250187,U258792,U258797,U258799,U258804,U258818,U258897,U259979,U259981,U259987,U260353,U263196,U263899,U268321,U268462
-I	287004	Touch of the Depths	U250187,U258792,U258797,U258799,U258804,U258818,U258897,U259979,U259981,U259987,U260353,U263196,U263899,U268321,U268462
-I	287005	Sword of Dismemberment	U250187,U258792,U258797,U258799,U258804,U258818,U258897,U259979,U259981,U259987,U260353,U263196,U263899,U268321,U268462
-I	287006	Resurged Axe	U250187,U258792,U258797,U258799,U258804,U258818,U258897,U259979,U259981,U259987,U260353,U263196,U263899,U268321,U268462
-I	287007	Stretched Footpads	U257885,U257888,U257900,U258038,U258040,U258042,U258100,U258102,U258104,U258687,U262065,U262067
-I	287008	Ogre Magi's Mantle	U257885,U257888,U257900,U258038,U258040,U258042,U258100,U258102,U258104,U258687,U262065,U262067,U268423
-I	287009	Twilight Enforcer's Legs	U257885,U257888,U257900,U258038,U258040,U258042,U258100,U258102,U258104,U258687,U262065,U262067,U268423
-I	287010	Outrider's Gloves	U258102
-I	287011	Guise of Battle	U257885,U257888,U257900,U258038,U258040,U258042,U258100,U258102,U258104,U258687,U262065,U262067,U268423
-I	287012	Krol'dok Warplate Gauntlets	U257885,U257888,U257900,U258038,U258040,U258042,U258100,U258102,U258104,U258687,U262065,U262067,U262716,U268423
-I	287013	Krol'dok Warplate Legplates	U257885,U257888,U257900,U258038,U258040,U258042,U258100,U258102,U258104,U258687,U262065,U262067,U262716,U268423
-I	287014	Krol'dok Warplate Pauldrons	U257885,U257888,U257900,U258038,U258040,U258042,U258100,U258102,U258104,U258687,U262065,U262067,U268423
-I	287015	Supreme Smasher	U257885,U257888,U257900,U258038,U258040,U258042,U258100,U258102,U258104,U258687,U262067,U268423
-I	287016	Shadow-Seer Orb	U257885,U257888,U257900,U258038,U258040,U258042,U258100,U258102,U258104,U258687,U262065,U262067,U268423,U276078
-I	287017	Chaplain's Mitre	U255262,U255267,U255271,U255276,U255309,U255364,U255373,U255377,U255995,U271780,U271784
-I	287018	Compound Gloves	U255262,U255267,U255271,U255276,U255309,U255364,U255373,U255377,U255995,U271784
-I	287019	Defias Enforcer's Mask	U255262,U255267,U255271,U255276,U255309,U255364,U255373,U255377,U255995,U271780,U271784
-I	287020	Defias Enforcer's Chest	U255262,U255267,U255271,U255276,U255309,U255364,U255373,U255377,U255995,U271780,U271784
-I	287021	Defias Enforcer's Prowlers	U255262,U255267,U255271,U255276,U255309,U255364,U255373,U255377,U255995,U271780,U271784
-I	287022	Spaulders of Containment	U255262,U255267,U255271,U255276,U255309,U255364,U255373,U255377,U255995,U271780,U271784
-I	287023	Iron-Wrought Cuffs	U255262,U255267,U255271,U255276,U255309,U255364,U255373,U255377,U255995,U271780,U271784
-I	287024	Mark of Captivity	U255262,U255267,U255271,U255276,U255309,U255364,U255373,U255377,U255995,U271780,U271784
-I	287025	Enchantresses' Spire	U255373
-I	287026	Escape Plan	U255262,U255267,U255271,U255276,U255309,U255373,U255377,U255995,U271780,U271784
-I	287028	Tormented Cuffs	U247235,U247237,U247248,U250023,U250027,U255247,U255347,U255394,U258152,U258264,U258508,U258516,U258668,U277474
-I	287029	Nature Guardian's Legguards	U247235,U247237,U247248,U250023,U250027,U255347,U258668
-I	287030	Blackmaw Bindings	U247235,U247237,U247248,U250023,U250027,U255347,U255394,U258264,U258508,U268834,U277474,U280423,U280427
-I	287031	Spearfisher's Waders	U247235,U247237,U247248,U250023,U250027,U255247,U255347,U255394,U258264,U258516,U258668,U268864,U272307,U277474,U280426
-I	287032	Den Champion's Binding	U247235,U247237,U250023,U250027,U255347,U255394,U258264,U258508
-I	287033	Furbolg Berserker's Boots	U247235,U247237,U250023,U250027,U255247,U255347,U255394,U258152,U258329,U258508
-I	287034	Grove Subjugator's Blade	U247235,U247248,U255247,U255347,U258668,U268864,U272307
-I	287035	Demon Worshipper's Necklace	U247235,U247237,U250023,U250027,U255247,U255347,U258508,U277474,U280427
-I	287036	Satyr's Touch	U247235,U247248,U255247,U255347,U258668,U268864,U272307,U280426
-I	287037	Shaper's Robe	U253215,U261750,U261773,U261783,U261786,U261898,U261934
-I	287038	Naturopathy Footpads	U261785,U262684,U262696
-I	287039	Tattered Explorer's Cuffs	U253214,U261779,U261934,U262168,U262684
-I	287040	Dinosaur Hide Belt	U253215,U261786,U261934,U262164,U262689
-I	287041	Time-Forgotten Bindings	U261784,U261786
-I	287042	Pauldrons of the Stone Guardian	U261781,U262167,U262682,U262684
-I	287043	Predaceous Band	U253214,U253215,U261783,U262684,U262689
-I	287044	Predator's Shroud	U253215,U261774,U262684
-I	287045	Ancient Mattock	U261749,U261783,U262301,U262689
-I	287046	Pylon Poker	U253215,U261786,U261898,U261934,U262167,U262197
-I	287068	Excavated Dagger	U260796,U260797,U260798,U260799,U260800,U260801,U260802,U260803,U260804,U260808,U260809,U260810,U271732
-I	287070	Skypierce Javelin	U678,U783,U1551,U1564,U1565,U1653,U1907,U2257,U2658,U2686,U2692,U2693,U2725,U2736,U2925,U2928,U4465,U4466,U4467,U4506,U5239,U5245,U5258,U5278,U5292,U5293,U5295,U5305,U5308,U5336,U5420,U5472,U5474,U5481,U5615,U5623,U5648,U5649,U5650,U5839,U5843,U5844,U5850,U5984,U6116,U6127,U7246,U7247,U7269,U7272,U7276,U7396,U7397,U7584,U7604,U7606,U7803,U7855,U7856,U7857,U7858,U8199,U8311,U8318,U8759,U8959,U11783,U11784,U11789,U11791,U11794,U12216,U12218,U12219,U12220,U12221,U12222,U12224,U12242,U13141,U13142,U256795,U256797,U256800,U256892,U257885,U257910,U257915,U257916,U258042,U263141,U263749,O4149
+I	286982	Unearthed Barrier	U260796,U260797,U260800,U260801,U260803,U260804,U260808,U260809
+I	286983	Ancient Cleaver	U260796,U260797,U260800,U260801,U260803,U260804
+I	286984	Mark of the Marsh	U260796,U260797,U260800,U260801,U260803,U260804,U260809
+I	286985	Thicket Bindings	U260796,U260797,U260800,U260801,U260803,U260804,U260808,U260809
+I	286986	Abandoned Leggings	U260796,U260797,U260800,U260801,U260803,U260804,U260808,U260809,U271732
+I	287016	Shadow-Seer Orb	U276078
+I	287028	Tormented Cuffs	U247237,U250023,U250027,U255247,U255347,U255394
+I	287029	Nature Guardian's Legguards	U247237,U250023,U250027,U255347
+I	287030	Blackmaw Bindings	U247237,U250023,U250027,U255347,U255394,U280427
+I	287031	Spearfisher's Waders	U247237,U250023,U250027,U255247,U255347,U255394,U272307
+I	287032	Den Champion's Binding	U247237,U250023,U250027,U255347,U255394
+I	287033	Furbolg Berserker's Boots	U247237,U250023,U250027,U255247,U255347,U255394
+I	287034	Grove Subjugator's Blade	U255247,U255347,U272307
+I	287035	Demon Worshipper's Necklace	U247237,U250023,U250027,U255247,U255347,U280427
+I	287036	Satyr's Touch	U255247,U255347,U272307
+I	287068	Excavated Dagger	U260796,U260797,U260800,U260801,U260803,U260804,U260808,U260809,U271732
+I	287070	Skypierce Javelin	U678,U783,U1551,U1564,U1565,U1653,U1907,U2257,U2658,U2686,U2692,U2693,U2725,U2736,U2925,U2928,U4465,U4466,U4467,U4506,U5239,U5245,U5258,U5278,U5292,U5293,U5295,U5305,U5308,U5336,U5420,U5472,U5474,U5481,U5615,U5623,U5648,U5649,U5650,U5839,U5843,U5844,U5850,U5984,U6116,U6127,U7246,U7247,U7269,U7272,U7276,U7396,U7397,U7584,U7604,U7606,U7803,U7855,U7856,U7857,U7858,U8199,U8311,U8759,U8959,U11783,U11784,U11789,U11791,U11794,U12216,U12218,U12219,U12220,U12221,U12222,U12224,U12242,U13141,U13142,U256795,U256797,U256800,U256892,U257910,U257915,U257916,U263141,U263749,O4149
 I	287505	Tender Strider Meat	U2956,U2957,U3068
-I	288206	Recipe: Draught of Water Walking	O35591
 I	288358	Gnoll Greataxe	U278256
 I	288823	Arcanist Crown	U285,U1995,U2009,U2152,U3100
 I	288824	Arcanist Leggings	U116,U524,U2008,U3100,U3128,U256092,U278863
