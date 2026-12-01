@@ -12,14 +12,12 @@
 
 Free, open source and in nine languages.
 
-## New in 1.5.1
+## New in 1.6.0
 
-- **Your own city, walked to directly:** a trainer or service inside the city you're in is a straight walk. It used to say "Leave Darnassus" and point the arrow the wrong way. Duplicate copies of city trainers and services are merged.
-- **Through the city gates:** routes into and out of Orgrimmar, Thunder Bluff, Undercity and Darnassus walk through the gate instead of flying round.
-- **Jumps that are worth it:** after a teleport or hearthstone the route moves on as soon as you land. Your hearthstone, Astral Recall and teleport items are used only when they save at least 2 minutes, class teleports at least 45 seconds, and never into the place you're already in.
-- **Nearest picks the one you'll reach first** when the closest spawn is behind a wall or barrier.
-- **The arrow says why:** when it can't follow a route, a short note under it says why. The route stays on after flights and boats and through the Deeprun Tram.
-- **Updating from 1.5.0: fully restart the game.** A new file was added, so `/reload` is not enough.
+- **WoW Forever's own world:** quest givers, vendors, trainers, enemies and objects as recorded in WoW Forever itself. Riverglades, Shen'dralas, Mount Hyjal and Zephras Isle now have theirs (Riverglades goes from 16 known NPCs to 284), and 1,208 of the quests new in Forever have a giver to point at, up from 394.
+- **Fewer wrong waypoints:** NPCs Forever moved are no longer sent to their old Classic spot. Checked against over 700 friendly NPCs seen in the game, 591 are within 40 yards of where the arrow points (was 374) and 11 are still missing (was 226).
+- **Stop navigating:** Ctrl + left-click the minimap button (or the Addon Compartment entry), use the quick menu, `/wp stop` or a key binding to end the route, stop following the quest and leave the arrow off. Your other waypoints stay.
+- **Updating from 1.5.1: fully restart the game.** A new file was added, so `/reload` is not enough.
 
 ![The arrow turns to face the waypoint, goes from gold to green as you walk, then shows 'You have arrived!'](https://raw.githubusercontent.com/sanjaygbhat/wowforever-waypoint-tracker/main/docs/images/arrow-demo.gif)
 
@@ -163,6 +161,7 @@ Use `/wp treasure status` to report what it sees. [Full guide](https://github.co
 | `/wp treasure show` | Open the Treasure (beta) tab |
 | `/wp treasure status` | Report current detections and recent finds |
 | `/wp clear` | Remove the current waypoint |
+| `/wp stop` | Stop navigating: end the route and leave the arrow off |
 
 Every command and setting: [Commands & Options](https://github.com/sanjaygbhat/wowforever-waypoint-tracker/wiki/Commands-and-Options).
 
@@ -180,13 +179,17 @@ Every command and setting: [Commands & Options](https://github.com/sanjaygbhat/w
 
 **Lua errors from party or raid frames mentioning WaypointTracker?** Fixed in 1.2.5. Update to 1.5.1 and fully restart the game. Opening Edit Mode from the addon (Settings, the quick menu or `/wp editmode`) affected the game's own frames in earlier versions.
 
-**Will it slow my game down?** It is built to stay light. With nothing to show it does almost nothing, and the database loads in small slices instead of freezing the game the first time you search. Version 1.5.0 uses about 17% less memory than 1.4.1 once the database is loaded, and walking to a waypoint makes about 95% less garbage.
+**Will it slow my game down?** It is built to stay light. With nothing to show it does almost nothing, and the database loads in small slices instead of freezing the game the first time you search. Walking to a waypoint makes about 95% less garbage than in 1.4.1. The database is bigger in 1.6.0 (WoW Forever's own world was added), and still loads in slices without a freeze.
 
 **How do I find an NPC or quest giver?** Type `/wp find` and a name, or a title like `blacksmith`, then double-click a result.
 
 **Does it send my data anywhere?** Not with the default settings. Discovery exports are manual, and route sharing is off unless you turn it on. Sharing the paths you walk with Real routes is off unless you turn it on in **Settings → Routes** ([details](https://github.com/sanjaygbhat/wowforever-waypoint-tracker/wiki/Discoveries-Privacy-and-Contributing)).
 
 **Which languages?** English, Deutsch, Français, Español, Português, Русский, 한국어, 简体中文 and 繁體中文, following your game client.
+
+## Data credits
+
+Quest and NPC data from pfQuest, All The Things, QuestieDB and ForeverCore, and Data from ForeverDB.net (https://foreverdb.net). Licences and details: THIRD-PARTY-LICENSES.txt in the download.
 
 ## Links
 

@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.6.0
+
+- **WoW Forever's own world, in Find and Nearest.** Waypoint Tracker now ships where NPCs and objects stand in WoW Forever and who gives, takes and needs what for its quests, as recorded in the game itself. Riverglades, Shen'dralas, Mount Hyjal and Zephras Isle were nearly empty; they now have their quest givers, vendors, trainers and enemies (Riverglades goes from 16 known NPCs to 284). Of the quests new in Forever, 1,208 now have a quest giver to point at, up from 394.
+- **Fewer wrong waypoints.** NPCs that Forever moved, like Kira Songshine, Thief Catcher Thunderbrew or Officer Brady, are no longer sent to their old Classic spot. Checked against over 700 friendly NPCs seen in the game: 591 are now where the arrow points (within 40 yards), up from 374, and 11 are still missing, down from 226.
+- **Stop navigating.** Clearing the arrow's waypoint moves the arrow on to the next stop of a route, the closest other waypoint or the quest you track, so the arrow never went away. The new **Stop navigating** ends the route, stops following the quest and leaves the arrow off, keeping your other waypoints. Use **Ctrl + left-click** on the minimap button or the Addon Compartment entry, the quick menu, `/wp stop`, or bind a key to it in the game's Key Bindings.
+- Data credits: QuestieDB, ForeverCore and Data from ForeverDB.net (https://foreverdb.net); see THIRD-PARTY-LICENSES.txt.
+- **Updating: please fully restart the game.** The database has a new file; a `/reload` won't find it.
+
 ## 1.5.1
 
 - **Trainers and services in your own city are walked to directly.** A city NPC was listed twice, on the city map and on the zone map around it, and Nearest could pick the zone-map copy: from the Darnassus bank the route said "Leave Darnassus" and the arrow pointed the wrong way. Duplicate copies of city trainers and services are now merged, and a target inside the city you're in is a straight walk.

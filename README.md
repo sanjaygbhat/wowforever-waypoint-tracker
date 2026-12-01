@@ -29,7 +29,7 @@
 
 It's a TomTom-style arrow and a quest and NPC finder in one addon, with nothing to configure.
 
-Open `/wp` or left-click the minimap button for one window with **Waypoints**, **Find**, **Routes** and **Treasure (beta)** tabs. Editors, imports and help stay inside the tabs; **Back** returns to the previous page. Feedback appears below the title, above the tab content. Right-click the minimap button for the quick menu; Shift + left-click adds a waypoint where you stand. The Addon Compartment also opens the window or quick menu.
+Open `/wp` or left-click the minimap button for one window with **Waypoints**, **Find**, **Routes** and **Treasure (beta)** tabs. Editors, imports and help stay inside the tabs; **Back** returns to the previous page. Feedback appears below the title, above the tab content. Right-click the minimap button for the quick menu; Shift + left-click adds a waypoint where you stand; Ctrl + left-click stops navigating. The Addon Compartment also opens the window or quick menu, and Ctrl + left-click on it stops navigating too.
 
 | | |
 |---|---|
@@ -338,6 +338,7 @@ Turn Real routes off in **Settings → Routes** for a straight arrow.
 | `/wp here [name]` · `/wayb [name]` | Add a waypoint where you stand |
 | `/wp share [zone x y] [name]` | Prepare a map pin in chat; without coordinates, share where you stand |
 | `/wp clear` · `/wp reset` · `/wp remove` | Remove the arrow's waypoint; add `all` to remove every waypoint |
+| `/wp stop` | Stop navigating: end the route, stop following the quest and leave the arrow off (your other waypoints stay) |
 | `/wp list` | List waypoints and distances in chat |
 | `/wp arrow` | Show or hide the arrow |
 | `/wp closest` · `/cway` | Point to the closest waypoint |
@@ -569,6 +570,6 @@ Releases are built and published by GitHub Actions. The website in `site/` is bu
   <img src="docs/images/logo.png" width="72" alt=""><br>
   <sub>Made for WoW Forever by <a href="https://github.com/sanjaygbhat">sanjaygbhat</a>, who also made <a href="https://github.com/sanjaygbhat/wow-translate">WoW Translate</a>. MIT licensed.<br>
   Enjoying it? Give the repository a ⭐, rate it on CurseForge, or <a href="https://github.com/sponsors/sanjaygbhat">support its development on GitHub Sponsors</a> ❤️<br>
-  The database bundles MIT-licensed third-party data; see <a href="WaypointTracker_Data/THIRD-PARTY-LICENSES.txt">THIRD-PARTY-LICENSES.txt</a>.<br>
+  The database bundles third-party data (MIT, GPL and CC BY), among it data from QuestieDB, ForeverCore and <a href="https://foreverdb.net">Data from ForeverDB.net (https://foreverdb.net)</a>; see <a href="WaypointTracker_Data/THIRD-PARTY-LICENSES.txt">THIRD-PARTY-LICENSES.txt</a>.<br>
   World of Warcraft is a trademark of Blizzard Entertainment. This project isn't affiliated with Blizzard.</sub>
 </p>

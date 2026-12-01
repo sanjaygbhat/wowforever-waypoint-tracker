@@ -2,7 +2,7 @@
 
 # Commands & Settings
 
-Open `/wp` or left-click the minimap button for one window with **Waypoints**, **Find**, **Routes** and **Treasure (beta)** tabs. Editors, imports and help stay inside the tabs; **Back** returns to the previous page. Feedback appears below the title, above the tab content. Right-click the minimap button for the quick menu; Shift + left-click adds a waypoint where you stand. The Addon Compartment also opens the window or quick menu.
+Open `/wp` or left-click the minimap button for one window with **Waypoints**, **Find**, **Routes** and **Treasure (beta)** tabs. Editors, imports and help stay inside the tabs; **Back** returns to the previous page. Feedback appears below the title, above the tab content. Right-click the minimap button for the quick menu; Shift + left-click adds a waypoint where you stand; Ctrl + left-click stops navigating. The Addon Compartment also opens the window or quick menu, and Ctrl + left-click on it stops navigating too.
 
 ## Commands
 
@@ -22,6 +22,7 @@ Open `/wp` or left-click the minimap button for one window with **Waypoints**, *
 | `/wp here [name]` · `/wayb [name]` | Add a waypoint where you stand |
 | `/wp share [zone x y] [name]` | Prepare a map pin in chat; without coordinates, share where you stand |
 | `/wp clear` · `/wp reset` · `/wp remove` | Remove the arrow's waypoint; add `all` to remove every waypoint |
+| `/wp stop` | Stop navigating: end the route, stop following the quest and leave the arrow off (your other waypoints stay) |
 | `/wp list` | List waypoints and distances in chat |
 | `/wp arrow` | Show or hide the arrow |
 | `/wp closest` · `/cway` | Point to the closest waypoint |
