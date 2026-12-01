@@ -15,7 +15,7 @@ Free, open source and in nine languages.
 ## New in 1.6.0
 
 - **WoW Forever's own world:** quest givers, vendors, trainers, enemies and objects as recorded in WoW Forever itself. Riverglades, Shen'dralas, Mount Hyjal and Zephras Isle now have theirs (Riverglades goes from 16 known NPCs to 284), and 1,208 of the quests new in Forever have a giver to point at, up from 394.
-- **Fewer wrong waypoints:** NPCs Forever moved are no longer sent to their old Classic spot. Checked against over 700 friendly NPCs seen in the game, 591 are within 40 yards of where the arrow points (was 374) and 11 are still missing (was 226).
+- **Fewer wrong waypoints:** NPCs Forever moved are no longer sent to their old Classic spot. Checked against over 700 friendly NPCs seen in the game, 585 are within 40 yards of where the arrow points (was 374) and 12 are still missing (was 226).
 - **Stop navigating:** Ctrl + left-click the minimap button (or the Addon Compartment entry), use the quick menu, `/wp stop` or a key binding to end the route, stop following the quest and leave the arrow off. Your other waypoints stay.
 - **Updating from 1.5.1: fully restart the game.** A new file was added, so `/reload` is not enough.
 
