@@ -14,6 +14,9 @@
     <Binding name="WAYPOINTTRACKER_CLEAR">
         WaypointTracker_ClearActive()
     </Binding>
+    <Binding name="WAYPOINTTRACKER_STOP">
+        WaypointTracker_StopNavigating()
+    </Binding>
     <Binding name="WAYPOINTTRACKER_CLOSEST">
         WaypointTracker_SetClosest()
     </Binding>

@@ -27,7 +27,7 @@ if arg[1] == "--bare" then
     -- a real right-click: without MenuUtil the click opens no menu and the
     -- shared fallback runs Add here
     check(M.ClickButton(button, "RightButton") == nil, "bare minimap right-click opens no native menu")
-    check(ns.WP.Count() == 1 and ns.Widgets.lastMenu and #ns.Widgets.lastMenu.items == 13, "bare minimap right-click falls back to Add here")
+    check(ns.WP.Count() == 1 and ns.Widgets.lastMenu and #ns.Widgets.lastMenu.items == 14, "bare minimap right-click falls back to Add here")
     ns.WP.ClearAll(true)
     WaypointTracker_OnAddonCompartmentClick("WaypointTracker", "RightButton")
     check(ns.WP.Count() == 1, "bare compartment right-click falls back to Add here")
@@ -101,9 +101,9 @@ for _, item in ipairs(root.items) do
     if item.text then items[item.text] = item end
 end
 check(counts.checkbox == 3, "menu has three checkboxes")
-check(counts.button == 7 and items[L.BINDING_HERE] and items[L.BINDING_SHARE] and items[L.BINDING_CLEAR] and items[L.NEAREST_MENU], "menu has three waypoint actions and Nearest")
+check(counts.button == 8 and items[L.BINDING_HERE] and items[L.BINDING_SHARE] and items[L.BINDING_CLEAR] and items[L.BINDING_STOP] and items[L.NEAREST_MENU], "menu has four waypoint actions (with Stop navigating) and Nearest")
 check(items[L.OPEN_EDIT_MODE] and items[L.SETTINGS], "menu has Edit Mode and Settings")
-check(counts.divider == 2 and #root.items == 13, "menu groups separated by two dividers")
+check(counts.divider == 2 and #root.items == 14, "menu groups separated by two dividers")
 check(items[L.BINDING_CLEAR].enabled == true, "clear active is enabled with an active waypoint")
 
 local changes = {}
@@ -187,8 +187,8 @@ local function hover()
     button:RunScript("OnEnter")
 end
 hover()
-check(tooltipOwner == button and #M.tooltip == 5, "inactive minimap tooltip has title and four hints")
-check(M.tooltip[1] == L.ADDON_TITLE and M.tooltip[2] == L.MINIMAP_TOOLTIP_LEFT and M.tooltip[3] == L.MINIMAP_TOOLTIP_RIGHT and M.tooltip[4] == L.MINIMAP_TOOLTIP_SHIFT and M.tooltip[5] == L.MINIMAP_TOOLTIP_DRAG, "minimap tooltip wording and order")
+check(tooltipOwner == button and #M.tooltip == 6, "inactive minimap tooltip has title and five hints")
+check(M.tooltip[1] == L.ADDON_TITLE and M.tooltip[2] == L.MINIMAP_TOOLTIP_LEFT and M.tooltip[3] == L.MINIMAP_TOOLTIP_RIGHT and M.tooltip[4] == L.MINIMAP_TOOLTIP_SHIFT and M.tooltip[5] == L.MINIMAP_TOOLTIP_CTRL and M.tooltip[6] == L.MINIMAP_TOOLTIP_DRAG, "minimap tooltip wording and order")
 local wp = WP.Add(52, 0.45, 0.65, { title = "Sentinel Hill", silent = true })
 hover()
 check(M.tooltip[2] == L.POINTING_TO:format(WP.ShortName(wp)) .. " · " .. Geo.FormatDistance(Geo.GetVector(wp)), "active tooltip has waypoint name and distance")
@@ -210,7 +210,7 @@ WaypointTracker_OnAddonCompartmentClick("WaypointTracker", "RightButton", compar
 check(menuOwner == compartment, "compartment right-click uses its supplied frame before any hover")
 M.tooltip = {}
 WaypointTracker_OnAddonCompartmentEnter("WaypointTracker", compartment)
-check(tooltipOwner == compartment and #M.tooltip == 5 and M.tooltip[5] == L.MINIMAP_TOOLTIP_SHIFT, "compartment tooltip omits drag hint")
+check(tooltipOwner == compartment and #M.tooltip == 6 and M.tooltip[6] == L.MINIMAP_TOOLTIP_CTRL, "compartment tooltip omits drag hint")
 WaypointTracker_OnAddonCompartmentClick("WaypointTracker", "RightButton")
 check(menuOwner == compartment and #M.lastMenu.items == #root.items, "compartment right-click uses cached owner")
 local nextCompartment = CreateFrame("Button", nil, UIParent)
@@ -268,7 +268,7 @@ for _, unavailable in ipairs({ "absent", "missing method", "throwing method" }) 
     end
     WP.ClearAll(true)
     click("RightButton")
-    check(WP.Count() == 1 and ns.Widgets.lastMenu and #ns.Widgets.lastMenu.items == 13, "minimap menu fallback: " .. unavailable)
+    check(WP.Count() == 1 and ns.Widgets.lastMenu and #ns.Widgets.lastMenu.items == 14, "minimap menu fallback: " .. unavailable)
     WP.ClearAll(true)
     WaypointTracker_OnAddonCompartmentClick("WaypointTracker", "RightButton")
     check(WP.Count() == 1, "compartment menu fallback: " .. unavailable)
