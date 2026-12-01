@@ -49,10 +49,13 @@ assert(D.units[241334].name=='The Will of the Ashbringer' and count(D.units[2413
 assert(D.units[217996].name=='Aeonas' and count(D.units[217996])==0)
 assert(D.objects[15084].name=='The Sparklematic 5200' and count(D.objects[15084])==0)
 assert(D.objects[15085].name=='The Sparklematic 5200' and count(D.objects[15085])==0)
-assert(D.units[251314].name=='Skyhopper' and count(D.units[251314])==0)
+-- (1.6.0: positions QuestieDB recorded in the game, from the Forever world layer;
+-- still none from a name or an instance)
+local function onlyOn(e, m) for _, p in ipairs(D.Points(e)) do if p.m ~= m then return false end end return count(e) > 0 end
+assert(D.units[251314].name=='Skyhopper' and onlyOn(D.units[251314], 2521))
 assert(D.units[251247].name=='Shadowgale Manticore' and count(D.units[251247])==0)
 assert(D.items[226701].name=='Shadowcraft Belt' and D.items[226702].name=='Shadowcraft Gloves')
 assert(D.items[216661].name=='Grime-Encrusted Ring')
-assert(D.objects[673399].name=='Stolen Weapon' and count(D.objects[673399])==0)
+assert(D.objects[673399].name=='Stolen Weapon' and onlyOn(D.objects[673399], 1433))
 assert(#M.errors==0,table.concat(M.errors,'\n'))
 print('Source recovery v2: integration checks passed; coordinates, source collection, 9 quest titles, namespace exclusions, conflict names and non-location guards.')

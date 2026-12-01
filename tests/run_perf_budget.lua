@@ -81,9 +81,9 @@ local BUDGET = {
     { "ev_item_info.alloc_addon_kb_per_event", 0.01 },
     -- the Find database (measured for 1.5.0: 33,483 KB; 243 thousand
     -- instructions in the longest frame of its load; 820 rows in a slice).
-    -- 1.6.0 adds the Forever world layer (World.lua: 3,359 NPCs, 2,092 objects,
-    -- 1,899 quests, 1,903 items, 24,000 positions) and 997 more players'
-    -- sightings: 47,243 KB, deliberately (docs/data-audit.md, "Forever world layer")
+    -- 1.6.0 adds the Forever world layer (World.lua: 2,103 NPCs, 2,057 objects,
+    -- 1,899 quests, 1,903 items) and 997 more players'
+    -- sightings: 46,875 KB, deliberately (docs/data-audit.md, "Forever world layer")
     { "database.heap_kb", 49500 },
     { "database.longest_step_kinstr", 320 },
     { "database.slice_rows_max", 900 },

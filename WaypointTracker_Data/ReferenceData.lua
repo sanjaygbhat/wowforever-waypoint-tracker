@@ -1195,7 +1195,6 @@ O	160836	Relic Coffer
 O	160845	Dark Coffer	
 O	161495	Secret Safe	
 O	161513	Farm Chicken Egg	
-O	164690	Krom'zar's Banner	
 O	164820	Dark Keeper Nameplate	
 O	164869	Spectral Chalice	
 O	165554	Heart of the Mountain	
@@ -1297,7 +1296,6 @@ O	300403	Gordok Tribute
 O	300404	Gordok Tribute	
 O	300405	Gordok Tribute	
 N	150	[UNUSED] Brother Milius					
-N	219	[UNUSED] Logan Mar					
 N	314	Eliza					
 N	412	Stitches					
 N	598	Defias Miner					

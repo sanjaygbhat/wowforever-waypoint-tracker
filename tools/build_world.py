@@ -15,7 +15,9 @@ needs what for its quests, from sources that recorded the game itself:
   4. ForeverCore live captures    (packet captures of the live servers; only on maps the
                                   classic database has nothing for that entry: captures are
                                   a few sessions, not every spawn)
-On each map the highest of these that has a position for an entry wins. Where
+On each map the highest of these that has a position for an entry wins, except for
+entries the curated database (Curated.lua, reviewed) already places: those stay its own
+(verified routes rest on some of its points; a zone edge can put one spot on two maps). Where
 players' shared discoveries (Forever.lua) place a friendly NPC this layer has at one
 or two spots on a map, the sightings win and that map is left out here (the report
 lists where they disagreed by over 100 yards). Classic
@@ -199,6 +201,83 @@ def classic_maps():
     return out
 
 
+def curated_maps():
+    """{"N"/"O": {id: {uiMap}}} the curated database (Curated.lua) places entries on."""
+    out = {"N": {}, "O": {}}
+    for line in (ROOT / "WaypointTracker_Data/Curated.lua").read_text().splitlines():
+        f = line.split("\t")
+        if f[0] not in out or not f[1:2] or not f[1].isdigit():
+            continue
+        col = 6 if f[0] == "N" else 3
+        if len(f) > col and f[col]:
+            out[f[0]][int(f[1])] = {int(seg.split(":")[0]) for seg in f[col].split(";") if ":" in seg}
+    return out
+
+
+CITY_TWIN_YARDS = 30
+# the walled capitals and the zone map around each (the client parents them to the continent)
+CITY_ZONE = {1453: 1429, 1455: 1426, 1457: 1438, 1454: 1411, 1456: 1412, 1458: 1420}
+CITIES = set(CITY_ZONE)
+CITY_OF_ZONE = {}
+for _c, _z in sorted(CITY_ZONE.items()):
+    CITY_OF_ZONE.setdefault(_z, []).append(_c)
+
+
+def world_of(m, p):
+    """(continent, x, y) of a 0..1000 spot on uiMap m."""
+    if m not in RECT:
+        return None
+    c, minx, miny, maxx, maxy = RECT[m]
+    x, y = p[0] / 1000, p[1] / 1000
+    return c, maxx - y * (maxx - minx), maxy - x * (maxy - miny)
+
+
+def city_positions():
+    """{"N"/"O": {id: {cityMap: [(x, y)]}}} (0..1000) from the other layers: classic
+    (Data.lua, on Forever's map: CLASSIC_BOUNDS cities are converted), Curated.lua, Forever.lua."""
+    import re
+    out = {"N": {}, "O": {}}
+    classic_bounds = {1453: (0, -9175.205, 36.7006, -8278.8506, 1380.9714)}  # Database.lua CLASSIC_BOUNDS (cities)
+    text = (ROOT / "WaypointTracker_Data/Data.lua").read_text()
+    for kind, name, col in (("N", "units", 4), ("O", "objects", 2)):
+        block = re.search(r"\b" + name + r" = \[==\[\n(.*?)\]==\]", text, re.S).group(1)
+        for line in block.splitlines():
+            f = line.split("\t")
+            if len(f) <= col or not f[col]:
+                continue
+            for seg in f[col].split(";"):
+                if ":" not in seg:
+                    continue
+                a, nums = seg.split(":", 1)
+                m = area_ui(int(a))
+                if m not in CITIES:
+                    continue
+                n = [int(v) for v in nums.split(",") if v]
+                for k in range(0, len(n) - 1, 2):
+                    x, y = n[k], n[k + 1]
+                    if m in classic_bounds:
+                        c, minx, miny, maxx, maxy = classic_bounds[m]
+                        wx, wy = maxx - y / 1000 * (maxx - minx), maxy - x / 1000 * (maxy - miny)
+                        xy = to_map(c, wx, wy, m)
+                        if not xy:
+                            continue
+                        x, y = cell(xy[0]), cell(xy[1])
+                    out[kind].setdefault(int(f[0]), {}).setdefault(m, []).append((x, y))
+    for fname in ("Curated.lua", "Forever.lua"):
+        for line in (ROOT / "WaypointTracker_Data" / fname).read_text().splitlines():
+            f = line.split("\t")
+            if f[0] not in out or len(f) < 2 or not f[1].isdigit():
+                continue
+            col = 6 if f[0] == "N" else 3
+            for seg in (f[col] if len(f) > col else "").split(";"):
+                if ":" in seg:
+                    m, nums = seg.split(":")
+                    if int(m) in CITIES:
+                        n = [int(v) for v in nums.split(",") if v]
+                        out[f[0]].setdefault(int(f[1]), {}).setdefault(int(m), []).extend((n[k], n[k + 1]) for k in range(0, len(n) - 1, 2))
+    return out
+
+
 def sightings():
     """Friendly NPCs' spots in the shared discoveries: {id: {uiMap: [(x, y)]}} (0..1000)."""
     import re
@@ -275,13 +354,71 @@ def build():
     ent, quests, items, givers = load()
     report = {"N": 0, "O": 0, "Q": 0, "I": 0, "by_source": {}, "giver_names_resolved": 0, "giver_names_unresolved": 0}
     resolved = {"N": {}, "O": {}}
+    reviewed = curated_maps()
+    # Reference-only targets (tools/reference_ids.tsv: names with no verified Forever
+    # position) take a position only from what QuestieDB recorded in the game
+    reference = set()
+    for line in (ROOT / "tools/reference_ids.tsv").read_text().splitlines():
+        f = line.split("\t")
+        if len(f) > 1 and f[0] in ("U", "O") and f[1].isdigit():
+            reference.add(("N" if f[0] == "U" else "O", int(f[1])))
+    # Identities a reviewed audit left out on purpose (non-routable v2 exceptions) stay out
+    excluded = set()
+    for line in (ROOT / "tools/nonroutable_v2/package/remaining_exceptions.tsv").read_text().splitlines():
+        for ref in line.split("\t")[3:4]:
+            if ref[:1] in ("U", "O") and ref[1:].isdigit():
+                excluded.add(("N" if ref[0] == "U" else "O", int(ref[1:])))
+    report["excluded_by_review"] = sorted(f"{k}{i}" for k, i in excluded if i in ent[k])
+    for k, i in excluded:
+        ent[k].pop(i, None)
+    for kind in ("N", "O"):
+        for i, e in ent[kind].items():
+            if (kind, i) in reference:
+                for src in ("foreverdb", "forevercore"):
+                    e["spots"].pop(src, None)
+    report["left_to_curated"] = 0
     for kind in ("N", "O"):
         for i, e in ent[kind].items():
             sp, src_of = resolve(e)
+            # the curated database (Curated.lua, reviewed; verified routes rest on some of
+            # its points) keeps the entries it places: another map's copy of the same
+            # spot (a zone edge) would be a second pin
+            if reviewed[kind].get(i) and sp:
+                sp = {}
+                report["left_to_curated"] += 1
             if sp:
                 resolved[kind][i] = (e, sp)
                 for s in src_of.values():
                     report["by_source"][s] = report["by_source"].get(s, 0) + 1
+
+    # A city NPC or object listed on the zone map around its city as well (a few yards
+    # from its city-map spot, from any layer) keeps only the city copy, as the loader
+    # does for classic twins: a zone-map copy sent players "out of the city" (1.5.1)
+    city_spots = city_positions()
+    report["city_twins_dropped"] = 0
+    for kind in ("N", "O"):
+        for i, (e, sp) in list(resolved[kind].items()):
+            mine = {m: pts for m, pts in sp.items() if m in CITIES}
+            for zone in [m for m in sp if m in CITY_OF_ZONE]:
+                keep = []
+                for p in sp[zone]:
+                    w = world_of(zone, p)
+                    twin = False
+                    for city in CITY_OF_ZONE[zone]:
+                        for q in mine.get(city, []) + city_spots[kind].get(i, {}).get(city, []):
+                            c = world_of(city, q)
+                            if w and c and w[0] == c[0] and ((w[1] - c[1]) ** 2 + (w[2] - c[2]) ** 2) ** 0.5 <= CITY_TWIN_YARDS:
+                                twin = True
+                    if twin:
+                        report["city_twins_dropped"] += 1
+                    else:
+                        keep.append(p)
+                if keep:
+                    sp[zone] = keep
+                else:
+                    del sp[zone]
+            if not sp:
+                del resolved[kind][i]
 
     # What players saw wins: where the shared discoveries (Forever.lua) place a friendly
     # NPC that this layer has at one or two spots on a map, this layer leaves that map to

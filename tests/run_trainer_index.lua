@@ -23,7 +23,10 @@ for i=1,100 do
  local entries=DB.TrainerEntries('trainer_weapon')
  assert(entries[1]==first[1] and ns.Trainers.Index(DB.generation)==index,'warm requests reuse parsed text and resolved fallback')
 end
-assert(#DB.TrainerEntries('trainer_profession_alchemy')==1,'per-service index is complete')
+-- (the shipped sightings, Forever.lua, add real alchemy trainers next to the test roster's)
+local alchemists, has991004 = DB.TrainerEntries('trainer_profession_alchemy'), false
+for _, e in ipairs(alchemists) do if e.id == 991004 then has991004 = true end end
+assert(has991004,'per-service index is complete')
 WaypointTrackerData.trainerLocations='991001\tChanged\t37:0.8,0.8'
 assert(ns.Trainers.Index(DB.generation)~=index,'replaced source strings invalidate same generation')
 local index2=ns.Trainers.Index(DB.generation)
