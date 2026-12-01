@@ -1,8 +1,8 @@
 {
- "I": 1903,
+ "I": 1558,
  "N": 2103,
- "O": 2057,
- "Q": 1899,
+ "O": 2058,
+ "Q": 1895,
  "agreement": {
   "npc_maps": 438,
   "off": [
@@ -118,7 +118,7 @@
   "within_100_yards": 420
  },
  "by_source": {
-  "forevercore": 1600,
+  "forevercore": 1601,
   "foreverdb": 594,
   "questiedb-fixes": 319,
   "questiedb-traces": 2586
@@ -131,6 +131,7 @@
  "giver_names_resolved": 0,
  "giver_names_unresolved": 0,
  "left_to_curated": 936,
+ "links_dropped": 1554,
  "superseded_by_sightings": [
   [
    242498,

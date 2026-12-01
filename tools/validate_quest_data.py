@@ -130,7 +130,7 @@ def main():
     areas = {int(f[0]) for _, f in names["zones"]}
     ids = {k: {f[0] for _, f in raw[k]} for k in KIND.values()}
     # All definitions, including later discovery layers and named source items.
-    for stem in ("Curated", "Forever", "ReferenceData"):
+    for stem in ("World", "Curated", "Forever", "ReferenceData"):
         for label, rows in blocks[stem]:
             if label == "WaypointTrackerData.serviceSupplement":
                 # A separate precise format in the existing file. Validate
@@ -247,7 +247,7 @@ def main():
     for key, spots in positions.items():
         prior_world[key] = [w for mid,x,y in spots
                             if (w := world(area_ui.get(mid), x, y, True))]
-    for stem in ("Curated", "Forever", "ReferenceData"):
+    for stem in ("World", "Curated", "Forever", "ReferenceData"):
         file = stem + ".lua"
         seen = {}
         for label, rows in blocks[stem]:
@@ -269,8 +269,10 @@ def main():
                     a.fail("duplicate", file, line, entry, f, "first definition at line %d" % seen[entry])
                 seen[entry] = line
                 fac_ix = 7 if kind == "N" else 10 if kind == "Q" else None
-                if fac_ix is not None and len(f) > fac_ix and f[fac_ix] not in ("", "A", "H"):
-                    a.fail("faction", file, line, entry, f[fac_ix], "expected empty/A/H")
+                # the Forever world layer also records NPCs friendly to both sides (AH)
+                allowed = ("", "A", "H", "AH") if stem == "World" and kind == "N" else ("", "A", "H")
+                if fac_ix is not None and len(f) > fac_ix and f[fac_ix] not in allowed:
+                    a.fail("faction", file, line, entry, f[fac_ix], "expected " + "/".join(x or "empty" for x in allowed))
                 coord_ix = {"N": 6, "O": 3, "Q": 6}.get(kind)
                 if coord_ix is not None and len(f) > coord_ix:
                     spots = a.coords(f[coord_ix], file, line, entry, ui)

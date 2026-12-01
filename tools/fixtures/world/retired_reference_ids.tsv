@@ -1,5 +1,27 @@
-# Reference-only IDs given a position by the Forever world layer (QuestieDB, recorded in the game), 1.6.0
+# Reference-only IDs given a position in 1.6.0: by the Forever world layer (QuestieDB, recorded in the game) or by players' sightings (Forever.lua)
 N	219
+N	314
+N	412
+N	698
+N	756
+N	775
+N	1755
+N	1981
+N	2149
+N	2919
+N	4661
+N	4969
+N	6549
+N	7332
+N	7808
+N	7809
+N	11560
+N	12936
+N	12937
+N	12938
+N	12976
+N	12977
+N	214519
 N	215655
 N	221269
 N	221651
@@ -24,10 +46,13 @@ N	257655
 N	260157
 N	265944
 N	269185
+N	270693
 N	271898
 N	275103
 N	276003
+N	276009
 N	276061
+O	103574
 O	164690
 O	403041
 O	403105

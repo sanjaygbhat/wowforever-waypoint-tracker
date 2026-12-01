@@ -1154,9 +1154,7 @@ local function MergeStore(st, source, note)
             DB.items[id] = e
         end
         if e then
-            -- (an item from the game client stays the game's when the curated
-            -- store only adds where it drops)
-            if not e.learned or (e.learned == "game" and Label(l) ~= "curated") then
+            if not e.learned or e.learned == "game" then
                 e.learned = Label(l)
             end
             if mine and not e.ship then
