@@ -44,6 +44,9 @@ end)
 -- The quest you're tracking
 -- ---------------------------------------------------------------------------
 local questWp, questID, clickedQuest
+-- a quest the player stopped navigating to (ns.StopNavigating): the game's tracked
+-- quest isn't followed again until another is tracked or it is clicked
+local dismissed
 -- questWp's quest stage when it was placed, and whether the game's marker
 -- on your map placed it
 local questStage, questFromMap
@@ -144,15 +147,18 @@ end
 
 -- Stop navigating (ns.StopNavigating): the quest the arrow followed is let go,
 -- and the game's tracked quest isn't followed again until another is tracked.
-local dismissed
+-- Nothing followed: nothing is let go (a quest with no position yet stays followable).
 function Follow.Dismiss()
-    local had = questWp ~= nil and WP.IsValid(questWp)
-    local id = questID or clickedQuest
-    if ns.Get("followQuest") and C_SuperTrack and C_SuperTrack.GetSuperTrackedQuestID then
-        local tracked = ns.Num(C_SuperTrack.GetSuperTrackedQuestID())
-        if tracked and tracked ~= 0 then id = tracked end
+    -- (questID stays set while a quest is followed, also once Stop has taken its waypoint)
+    local had = questID ~= nil
+    if had then
+        local id = questID or clickedQuest
+        if ns.Get("followQuest") and C_SuperTrack and C_SuperTrack.GetSuperTrackedQuestID then
+            local tracked = ns.Num(C_SuperTrack.GetSuperTrackedQuestID())
+            if tracked and tracked ~= 0 then id = tracked end
+        end
+        dismissed = id
     end
-    dismissed = id
     beforeDeath = nil
     ClearQuestWaypoint()
     if had then ns.Fire("QUEST_TRACKING_CHANGED") end
@@ -373,15 +379,18 @@ ns.On("LOGIN", OnGhost)
 -- quest and take the arrow's waypoint away without moving on to another.
 -- Your other waypoints stay in the list. True when something was stopped.
 -- ---------------------------------------------------------------------------
-function ns.StopNavigating()
+-- quiet: no chat line from the route ending (a click; the arrow going is the answer)
+function ns.StopNavigating(quiet)
     local stopped = false
     local Routes = ns.Routes
     if Routes and Routes.Run and Routes.Run() then
-        Routes.Stop(true)
+        Routes.Stop(true, quiet)
         stopped = true
     end
     local wp = WP.GetActive()
     if wp then
+        -- the body's waypoint, stopped as a ghost, is not put back at the next loading screen
+        if wp == corpseWp then reached = true end
         WP.Remove(wp, true, true)
         stopped = true
     end
@@ -390,7 +399,7 @@ function ns.StopNavigating()
 end
 
 function WaypointTracker_StopNavigating()
-    if ns.StopNavigating() then
+    if ns.StopNavigating(true) then
         ns.Print(L.NAV_STOPPED)
     else
         ns.Print(L.NO_WAYPOINT_ACTIVE, true)
