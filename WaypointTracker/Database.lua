@@ -460,19 +460,24 @@ local function Build(call, spread)
         for _, source in ipairs({ "curated", "community" }) do
             local field = source == "curated" and "curated" or "forever"
             local text = data and data[field]
-            if type(text) == "string" then
+            -- The Forever world layer (World.lua: what was recorded in the
+            -- game) goes into the curated store first: its names, givers and
+            -- positions come before the curated database's, and like them
+            -- replace the classic positions on the maps they cover. Either
+            -- one alone still makes the store; one that can't be read is left out.
+            local world = source == "curated" and data and data.foreverWorld
+            if type(text) == "string" or type(world) == "string" then
                 data[field] = nil
+                if source == "curated" then data.foreverWorld = nil end
                 local st = { npcs = {}, objects = {}, quests = {}, mailboxes = {} }
-                -- The Forever world layer (World.lua: what was recorded in the
-                -- game) goes into the curated store first: its names, givers and
-                -- positions come before the curated database's, and like them
-                -- replace the classic positions on the maps they cover.
-                local world = source == "curated" and data.foreverWorld
-                if type(world) == "string" then
-                    data.foreverWorld = nil
-                    call(ns.Learn.Import, world, st, true, Tick)
+                local read = false
+                if type(world) == "string" and call(ns.Learn.Import, world, st, true, Tick) then
+                    read = true
                 end
-                if call(ns.Learn.Import, text, st, true, Tick) then
+                if type(text) == "string" and call(ns.Learn.Import, text, st, true, Tick) then
+                    read = true
+                end
+                if read then
                     DB[source] = st
                 end
             end

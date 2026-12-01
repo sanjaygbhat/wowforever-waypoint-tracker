@@ -89,5 +89,25 @@ for _, sliced in ipairs({ false, true }) do
     check(#M.errors == 0, 'no Lua errors' .. mode .. ': ' .. tostring(M.errors[1]))
 end
 
+-- Without the curated database the world layer still loads (and the other way round)
+do
+    local load = C_AddOns.LoadAddOn
+    for _, drop in ipairs({ "curated", "foreverWorld" }) do
+        C_AddOns.LoadAddOn = function(name)
+            local ok, why = load(name)
+            if ok and WaypointTrackerData then WaypointTrackerData[drop] = nil end
+            return ok, why
+        end
+        local ns = Load(false)
+        local DB = ns.DB
+        if drop == "curated" then
+            check(DB.units[259352] and #DB.Points(DB.units[259352]) > 0, 'without Curated.lua the world layer still places Watcher Cornelius')
+        else
+            check(DB.curated ~= nil and DB.ready, 'without World.lua the curated database still loads')
+        end
+    end
+    C_AddOns.LoadAddOn = load
+end
+
 print(('world layer: %d passed, %d failed'):format(passed, failed))
 if failed > 0 then os.exit(1) end
