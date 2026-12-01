@@ -233,7 +233,7 @@ if way then
     check(Printed(L.INVALID_COORDS), "/way rejects coordinates out of range")
     M.printed = {}
     command("", way)
-    check(#M.printed == 20, "/way without arguments retains help")
+    check(#M.printed == 21, "/way without arguments retains help")
 end
 command("#52 20 30 Direct")
 check(WP.GetActive().m == 52 and WP.GetActive().title == "Direct", "/wp accepts coordinates directly")
