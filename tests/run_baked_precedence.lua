@@ -171,7 +171,7 @@ end
 
 D.curated = D.curated .. "\n" .. table.concat(text.curated, "\n")
 D.forever = D.forever .. "\n" .. table.concat(text.community, "\n")
-local curatedText, communityText = D.curated, D.forever
+local curatedText, communityText, worldText = D.curated, D.forever, D.foreverWorld
 D.raw.units = D.raw.units .. "\n" .. table.concat(raw, "\n")
 D.names_enUS.units = D.names_enUS.units .. "\n" .. table.concat(names, "\n")
 D.trainers = "trainer_weapon\t" .. table.concat(roster, ",")
@@ -390,12 +390,16 @@ end
 -- everything above still holds.
 do
     local taken = Rows()
-    local function Whole(text)
+    -- (the curated store as the loader reads it: the Forever world layer, then the curated database)
+    local function Whole(...)
         local store = { npcs = {}, objects = {}, quests = {}, mailboxes = {} }
-        Learn.Import(text, store, true)
+        for i = 1, select("#", ...) do
+            local text = select(i, ...)
+            if text then Learn.Import(text, store, true) end
+        end
         return store
     end
-    DB.curated, DB.community = Whole(curatedText), Whole(communityText)
+    DB.curated, DB.community = Whole(worldText, curatedText), Whole(communityText)
     DB.MergeLearned()
     local same, where = SameRows(taken, Rows())
     check(same, "merged whole, every service's rows are the same and in the same order: " .. tostring(where))

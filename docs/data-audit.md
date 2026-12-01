@@ -945,3 +945,88 @@ compile/execute at **2.089 ms**; even this conservative **22.526 ms** total is
 below the 30 ms added-work allowance. Complete cold clicks retain the existing
 roughly half-second database load. Timings are Lua 5.1 mock measurements, not
 in-game frame-time or availability claims.
+
+## Forever world layer (2026-12-01)
+
+**Why.** An audit against one player's in-game sightings (1,044 NPCs, 41 objects, 604
+quests seen on build 1.60.1.71139) found that 318 seen NPCs were absent from the
+database (142 in Riverglades, 29 in Shen'dralas) and that 99 of 718 friendly ones were
+shipped more than 100 yards from where they stand. Of the 1,768 quests new in Forever
+(IDs 90000 and up), 1,358 had no known giver. Forever's map frames did not cause this:
+only Stormwind, Mulgore, Redridge and the Eastern Plaguelands changed between Classic
+Era 1.15.9.70576 and Forever 1.60.1.71139, and `CLASSIC_BOUNDS` already handles them. The
+classic sources do not know Forever's new zones, quests or moved NPCs.
+
+**Sources** (pinned in `tools/fixtures/world/sources.json`, files and SHA-256):
+
+| Source | What is used | Licence |
+|---|---|---|
+| QuestieDB `3d6ad7a` | Forever traces (QuestieTrace, recorded by players' addons) and maintainers' Forever fixes, applied over its Forever base | GPL-3.0 |
+| ForeverDB.net data 2026-12-01 (build 71139) | vendors/trainers players saw in Forever; new quests' givers | GPL-3.0 + attribution (7(b)) |
+| ForeverCore `fed11fd` (forever branch) | creature/gameobject spawns from its live-server capture updates | GPL-2.0 |
+
+Deliberately **not** used, because they are derived from Wowhead: QuestieDB's
+`src/corrections/Forever/generated/` delta-base (its own documentation describes a
+Wowhead page import) and ForeverCore update files named `*wowhead*`/`*questie*`. Also not
+used: ForeverDB.net's Classic (CMaNGOS) places and its `QuestCompletist.lua`, which says
+it is not licensed for reuse. Measured on the sightings above, leaving the Wowhead-derived
+delta-base out loses nothing: 604/718 friendly NPCs within 40 yards with or without it.
+
+**Pipeline.** `tools/fetch_world_sources.py` downloads the pinned files into
+`tools/.cache/world/` (hash-checked). `tools/extract_world_sources.py` reduces them to the
+facts-only fixtures `questiedb.tsv`, `forevercore.tsv` and `foreverdb.tsv`; QuestieDB's
+tables are evaluated by `tools/extract_questiedb_forever.lua` in an empty Lua sandbox,
+applying its own layer order and `_add`/`_remove` semantics. `tools/build_world.py` turns
+the fixtures into `WaypointTracker_Data/World.lua` (a WTL1 store, `WaypointTrackerData.foreverWorld`)
+and `tools/fixtures/world/build-report.json`. Database.lua imports it into the curated
+store just before `Curated.lua`, so its positions replace the classic ones on the maps
+they cover, as the curated database's do; players' discoveries still win.
+
+**Precedence.** On each map the highest source with a position wins: QuestieDB fixes,
+QuestieDB traces, ForeverDB.net sightings, ForeverCore captures. ForeverCore captures are
+a few sessions, not every spawn, so they are used only on maps where the classic database
+has nothing for that entry. Spots are reduced to Learn.AddSpot's 1% cells and, beyond 30
+per map, to 30 that cover the area (farthest-point sampling); an entry keeps at most 20
+maps and 120 spots, so no line is long for the loader's per-frame share. Where the shared
+discoveries (`Forever.lua`) place a friendly NPC that the layer has at one or two spots on
+a map, the layer leaves that map to the sightings (no second pin a few yards off): 658
+times where they agree, 9 where they disagree by over 100 yards (listed in
+`tools/fixtures/world/build-report.json`).
+
+**Result** (same sightings, before they were merged into `Forever.lua`):
+
+| | within 40 yd | 40–100 yd | over 100 yd | missing |
+|---|---|---|---|---|
+| friendly NPCs, 1.5.1 | 374 | 20 | 99 | 226 |
+| friendly NPCs, with World.lua | 591 | 31 | 86 | 11 |
+| all NPCs and objects, 1.5.1 | 393 | 98 | 234 | 360 |
+| all, with World.lua | 672 | 143 | 226 | 44 |
+
+Most remaining "over 100 yards" cases are NPCs that walk a route (couriers, patrols,
+travelling merchants), guards with dozens of posts, and classic positions no Forever
+source covers yet. The sightings themselves were then merged into `Forever.lua`
+(`tools/merge_discoveries.py`: 997 NPCs, 36 objects, 592 quests and 4,334 positions added),
+so those NPCs are right for everyone. Forever-new quests with a positioned giver: 394 → 1,208
+of 1,768; of the remaining 560, 421 have never been seen by any player (ForeverDB.net)
+and 116 start from an item.
+
+**Gate.** `tests/check_world_data.py`: World.lua and its build report regenerate
+byte-identically; no Wowhead-derived input is pinned; the ForeverDB.net credit is
+present; measured before it defers to them, the layer is within 100 yards of every
+sighting for at least 95% of the friendly NPC maps it shares with the shared discoveries
+(726 of 748, 97.1%), and the rest are known walkers or within a sighting's range (120
+yards) but for at most 1%; sightings overrule it for at most 3%; each zone Forever added
+has NPCs in the layer (after deferring to the sightings: Riverglades 220, Zephras Isle
+314, Mount Hyjal 171, Shen'dralas 50). `tests/run_world_layer.lua` loads the real database
+(all at once and sliced) and checks Forever quests' givers, hand-ins and objectives, item
+drop sources and the new zones' NPCs.
+
+**Cost.** The Find database's heap grows from 33.5 MB to about 47 MB and its load reads
+about 60% more rows; the load stays a slice a frame, and no frame of it is longer than
+before (`tests/run_perf_budget.lua`). Learn.Import now counts a line's length a little
+more (0.05 per character): a line with many spots costs more than its length said.
+
+**Refresh.** Update the commits/URLs in `sources.json`, run `fetch_world_sources.py
+--record`, `extract_world_sources.py`, `build_world.py`, then review the diff, the build
+report and the gate. A data-only refresh changes existing files only (`/reload` is enough);
+adding `World.lua` to the data TOC in 1.6.0 needs a full game restart.

@@ -1,0 +1,200 @@
+{
+ "I": 1903,
+ "N": 2710,
+ "O": 2092,
+ "Q": 1899,
+ "agreement": {
+  "npc_maps": 748,
+  "off": [
+   [
+    242498,
+    "Reagent Bot",
+    1426,
+    1444
+   ],
+   [
+    246848,
+    "Kirin Tor Guard",
+    1416,
+    434
+   ],
+   [
+    254100,
+    "Zephras Citizen",
+    2521,
+    1399
+   ],
+   [
+    259254,
+    "Lost Horse",
+    2548,
+    218
+   ],
+   [
+    260995,
+    "Ogre Miner",
+    2548,
+    105
+   ],
+   [
+    267007,
+    "Stormwind Harbor Guard",
+    1453,
+    398
+   ],
+   [
+    268047,
+    "Theramore Emissary",
+    1453,
+    268
+   ],
+   [
+    268047,
+    "Theramore Emissary",
+    1455,
+    182
+   ],
+   [
+    268047,
+    "Theramore Emissary",
+    1457,
+    120
+   ],
+   [
+    268048,
+    "Darkspear Emissary",
+    1454,
+    163
+   ],
+   [
+    268048,
+    "Darkspear Emissary",
+    1458,
+    102
+   ],
+   [
+    268745,
+    "Mayhoa Skyhoof",
+    1454,
+    102
+   ],
+   [
+    268992,
+    "Zimmix Sputterspark",
+    1434,
+    147
+   ],
+   [
+    274757,
+    "Temple Highguard",
+    1457,
+    109
+   ],
+   [
+    3291,
+    "Greishan Ironstove",
+    1432,
+    710
+   ],
+   [
+    3367,
+    "Felika",
+    1454,
+    187
+   ],
+   [
+    3537,
+    "Zixil",
+    1424,
+    706
+   ],
+   [
+    3562,
+    "Alaindia",
+    1457,
+    210
+   ],
+   [
+    3937,
+    "Kira Songshine",
+    1429,
+    496
+   ],
+   [
+    4571,
+    "Morley Bates",
+    1458,
+    106
+   ],
+   [
+    5124,
+    "Sognar Cliffbeard",
+    1455,
+    105
+   ],
+   [
+    9099,
+    "Sraaz",
+    1455,
+    108
+   ]
+  ],
+  "within_100_yards": 726
+ },
+ "by_source": {
+  "forevercore": 1602,
+  "foreverdb": 1293,
+  "questiedb-fixes": 416,
+  "questiedb-traces": 2739
+ },
+ "deferred_to_sightings": 658,
+ "giver_names_resolved": 0,
+ "giver_names_unresolved": 0,
+ "superseded_by_sightings": [
+  [
+   242498,
+   "Reagent Bot",
+   1426
+  ],
+  [
+   254100,
+   "Zephras Citizen",
+   2521
+  ],
+  [
+   259254,
+   "Lost Horse",
+   2548
+  ],
+  [
+   268047,
+   "Theramore Emissary",
+   1457
+  ],
+  [
+   268745,
+   "Mayhoa Skyhoof",
+   1454
+  ],
+  [
+   274757,
+   "Temple Highguard",
+   1457
+  ],
+  [
+   3937,
+   "Kira Songshine",
+   1429
+  ],
+  [
+   4571,
+   "Morley Bates",
+   1458
+  ],
+  [
+   5124,
+   "Sognar Cliffbeard",
+   1455
+  ]
+ ]
+}
