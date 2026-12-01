@@ -1,10 +1,10 @@
 {
  "I": 1903,
- "N": 2710,
- "O": 2092,
+ "N": 2103,
+ "O": 2057,
  "Q": 1899,
  "agreement": {
-  "npc_maps": 748,
+  "npc_maps": 438,
   "off": [
    [
     242498,
@@ -97,18 +97,6 @@
     710
    ],
    [
-    3367,
-    "Felika",
-    1454,
-    187
-   ],
-   [
-    3537,
-    "Zixil",
-    1424,
-    706
-   ],
-   [
     3562,
     "Alaindia",
     1457,
@@ -125,31 +113,24 @@
     "Morley Bates",
     1458,
     106
-   ],
-   [
-    5124,
-    "Sognar Cliffbeard",
-    1455,
-    105
-   ],
-   [
-    9099,
-    "Sraaz",
-    1455,
-    108
    ]
   ],
-  "within_100_yards": 726
+  "within_100_yards": 420
  },
  "by_source": {
-  "forevercore": 1602,
-  "foreverdb": 1293,
-  "questiedb-fixes": 416,
-  "questiedb-traces": 2739
+  "forevercore": 1600,
+  "foreverdb": 594,
+  "questiedb-fixes": 319,
+  "questiedb-traces": 2586
  },
- "deferred_to_sightings": 658,
+ "city_twins_dropped": 2,
+ "deferred_to_sightings": 350,
+ "excluded_by_review": [
+  "O668493"
+ ],
  "giver_names_resolved": 0,
  "giver_names_unresolved": 0,
+ "left_to_curated": 936,
  "superseded_by_sightings": [
   [
    242498,
@@ -190,11 +171,6 @@
    4571,
    "Morley Bates",
    1458
-  ],
-  [
-   5124,
-   "Sognar Cliffbeard",
-   1455
   ]
  ]
 }

@@ -8,159 +8,77 @@
 WaypointTrackerData = WaypointTrackerData or {}
 WaypointTrackerData.foreverWorld = [==[
 WTL1	world	1
-N	54	Corina Steele				1429:416,658	A	Weaponsmith
-N	66	Tharynn Bouden				1429:419,671	A	Trade Supplies
-N	78	Janos Hammerknuckle				1429:473,419	A	Weaponsmith
 N	151	Brog Hamfist				1429:439,660	A	General Supplies
 N	152	Brother Danil				1429:475,416	A	General Supplies
-N	190	Dermot Johns				1429:476,415	A	Cloth & Leather Armor Merchant
-N	198	Khelden Bremen				1429:496,394	A	Mage Trainer
 N	219	Groundskeeper Lomar		45		1417:270,572
-N	222	Nillen Andemar				1432:429,99	A	Macecrafter
 N	223	Dan Golthas				1458:705,587	H	Journeyman Leatherworker
-N	225	Gavin Gnarltree				1431:737,489	A	Weaponsmith
-N	226	Morg Gnarltree				1431:738,486	A	Armorer
-N	228	Avette Fellwood		24		1431:732,448	A	Bowyer
 N	258	Joshua Maclure				1429:424,893	A	Vintner
-N	328	Zaldimar Wefhellt				1429:433,663	A	Mage Trainer
-N	340	Kendor Kabonka				1453:775,529	A	Master of Cooking Recipes
 N	372	Karm Ironquill				1432:372,473	A	Mining Supplies
-N	375	Priestess Anetta				1429:498,396	A	Priest Trainer
-N	376	High Priestess Laurena		60		1453:494,448	A	Priest Trainer
-N	377	Priestess Josetta		13		1429:433,656	A	Priest Trainer
-N	384	Katie Hunter		10		1429:841,653	A	Horse Breeder
-N	459	Drusilla La Salle				1429:499,427	A	Warlock Trainer
-N	460	Alamar Grimm				1426:287,662	A	Warlock Trainer
-N	461	Demisette Cloyce				1453:393,849	A	Warlock Trainer
-N	464	Guard Parker		30		1433:104,713	A
 N	721					2548:562,490,423,467,393,465,384,464,631,455,431,442,360,441,421,433,579,402,638,386,322,344
 N	791	Lindsay Ashlock				1433:236,472	A	General Supplies
 N	812	Alma Jainrose				1433:163,456	A	Herbalism Trainer
 N	829	Adlin Pridedrift				1426:300,716	A	General Supplies
 N	894	Homer Stonefield				1429:336,830	A	Fruit Seller
-N	895	Thorgas Grimson				1426:291,674	A	Hunter Trainer
 N	896	Veldan Lightfoot				1429:252,739	A	Leather Armor Merchant
 N	906	Maximillian Crowe				1429:444,662	A	Warlock Trainer
 N	908	Flora Silverwind				1434:277,778		Superior Herbalist
-N	911	Llane Beshere				1429:501,422	A	Warrior Trainer
 N	913	Lyria Du Lac				1429:411,658	A	Warrior Trainer
 N	914	Ander Germaine				1453:802,611	A	Warrior Trainer
-N	915	Jorik Kerridan				1429:505,399	A	Rogue Trainer
-N	917	Keryn Sylvius				1429:438,659	A	Rogue Trainer
 N	918	Osborne the Night Man				1453:775,654	A	Rogue Trainer
-N	925	Brother Sammuel				1429:504,422	A	Paladin Trainer
-N	926	Bromos Grummner				1426:289,683	A	Paladin Trainer
-N	927	Brother Wilhelm				1429:410,660	A	Paladin Trainer
-N	928	Lord Grayson Shadowbreaker		60		1453:486,502	A	Paladin Trainer
-N	954	Kat Sampson				1432:828,641	A	Leather Armor Merchant
-N	955	Sergeant De Vries		10		1429:241,731	A	Morale Officer
 N	958	Dawn Brightstar				1429:649,693	A	Arcane Goods
-N	959	Morley Eberlein				1429:648,696	A	Clothier
 N	960	Gunder Thornbush				1431:738,452	A	Tradesman
 N	980	Grimnal				1435:450,505	H	Mail & Plate Merchant
 N	981	Hartash				1435:458,510	H	Weapon Merchant
 N	982	Thultash				1435:464,542	H	Food & Drink Vendor
 N	983	Thultazor				1435:457,530	H	Arcane Goods Vendor
-N	984	Thralosh				1435:451,516	H	Cloth & Leather Armor Merchant
 N	985	Malosh				1435:449,576	H	Warrior Trainer
 N	986	Haromm				1435:482,579	H	Shaman Trainer
 N	987	Ogromm				1435:472,533	H	Hunter Trainer
 N	988	Kartosh				1435:485,554	H	Warlock Trainer
-N	989	Banalash				1435:446,567	H	Trade Goods
-N	1070	Deputy Feldon		33		1433:257,601	A	Druid Trainer
 N	1103	Eldrin		22		1429:793,690	A	Journeyman Tailor
-N	1146	Vharr				1434:323,279	H	Superior Weaponsmith
 N	1147	Hragran				1434:316,291	H	Cloth & Leather Armor Merchant
-N	1148	Nerrist		40		1434:326,292	H	Trade Goods
-N	1149	Uthok				1434:316,280	H	General Supplies
-N	1198	Rallic Finn				1429:832,661	A	Bowyer
-N	1213	Godric Rothgar				1429:477,414	A	Armorer & Shieldcrafter
 N	1215	Alchemist Mallory		26		1429:399,484	A	Journeyman Alchemist
 N	1218	Herbalist Pomeroy		10		1429:399,484	A	Herbalism Trainer
-N	1231	Grif Wildheart				1426:459,530	A	Hunter Trainer
-N	1234	Hogral Bakkan				1426:476,526	A	Rogue Trainer
-N	1238	Gamili Frosthide				1426:452,520	A	Cloth & Leather Armor Merchant
-N	1240	Boran Ironclink				1426:452,518	A	Armorer
 N	1249	Quartermaster Hudson				1429:253,740	A	Armorer & Shieldcrafter
-N	1250	Drake Lindgren				1429:832,666	A	General & Trade Supplies
 N	1257	Keldric Boucher				1453:629,751	A	Arcane Goods Vendor
-N	1261	Veron Amberstill		10		1426:634,507	A	Ram Breeder
-N	1263	Yarlyn Amberstill				1426:633,502	A
 N	1275	Kyra Boucher				1453:632,749	A	Reagent Vendor
-N	1292	Maris Granger				1453:723,624	A	Skinning Trainer
 N	1294	Aldric Moore				1453:621,672	A	Mail Armor Merchant
-N	1296	Felder Stover				1428:852,684	A	Weaponsmith
-N	1297	Lina Stover				1453:587,689	A	Bow & Gun Merchant
-N	1298	Frederick Stover				1453:586,691	A	Bow & Arrow Merchant
-N	1299	Lisbeth Schneider				1453:581,671	A	Clothier
-N	1301	Julia Gallina				1453:599,774	A	Wine Vendor
-N	1302	Bernard Gump				1453:694,715	A	Florist
-N	1303	Felicia Gump				1453:695,715	A	Herbalism Supplier
-N	1304	Darian Singh				1453:425,771	A	Fireworks Vendor
 N	1305	Jarel Moor				1453:419,826	A	Bartender
-N	1307	Charys Yserian				1453:447,863	A	Arcane Trinkets Vendor
-N	1310	Evan Larson				1453:525,835	A	Hatter
-N	1312	Ardwyn Cailen				1453:528,752	A	Wand Merchant
-N	1315	Allan Hafgan				1453:529,752	A	Staves Merchant
 N	1316	Adair Gilroy				1453:517,750	A	Librarian
-N	1317	Lucan Cordell				1453:531,743	A	Expert Enchanter
-N	1318	Jessara Cordell				1453:530,741	A	Enchanting Supplies
-N	1319	Bryan Cross				1453:694,576	A	Shield Merchant
-N	1320	Seoman Griffith				1453:720,622	A	Leather Armor Merchant
 N	1321	Alyssa Griffith				1453:718,624	A	Bag Vendor
-N	1323	Osric Strang				1453:771,612	A	Heavy Armor Merchant
-N	1324	Heinrich Stone				1453:770,576	A	Blade Merchant
 N	1326	Sloan McCoy				1453:788,709	A	Poison Supplier
 N	1328	Elly Langston				1453:773,528	A	Barmaid
-N	1333	Gerik Koen				1453:732,574	A	Two Handed Weapon Merchant
 N	1339	Mayda Thane				1453:717,579	A	Cobbler
-N	1341	Wilhelm Strang				1453:773,614	A	Mail Armor Merchant
-N	1348	Gregory Ardus				1453:483,549	A	Staff & Mace Merchant
-N	1350	Theresa Moulaine				1453:534,581	A	Robe Vendor
 N	1351	Brother Cassius				1453:531,455	A	Reagent Vendor
 N	1355	Cook Ghilm				1426:683,544	A	Cooking Trainer
 N	1381	Krakk				1434:325,280	H	Superior Armorer
 N	1382	Mudduk				1434:313,280	H	Superior Cook
 N	1385	Brawn				1434:317,289	H	Expert Leatherworker
-N	1386	Rogvar				1435:484,557	H	Master Alchemist
 N	1404	Kragg				1434:313,287	H	Hunter Trainer
 N	1407	Sranda				1418:29,474	H	Light Armor & Weapons Merchant
 N	1411	Ian Strom				1434:269,772		Rogue Trainer
 N	1412					2548:391,423,394,415
 N	1420					2548:549,487,577,426,605,375,579,345
 N	1430	Tomas		10		1429:443,660	A	Cook
-N	1441	Brak Durnad				1437:114,596	A	Weaponsmith
-N	1448	Neal Allen				1437:107,568	A	Engineering & General Goods Supplier
-N	1450	Brahnmar				1437:115,597	A	Armorer
 N	1453	Dewin Shimmerdawn				1437:80,563	A	Alchemy Supplies
-N	1454	Jennabink Powerseam				1437:81,560	A	Tailoring Supplies & Specialty Goods
 N	1456	Kersok Prond				1437:104,606	A	Tradesman
-N	1457	Samor Festivus				1437:105,603	A	Shady Dealer
 N	1458	Telurinon Moonshadow				1437:80,559	A	Herbalism Trainer
-N	1461	Murndan Derth				1437:114,595	A	Gunsmith
 N	1462	Edwina Monzor				1437:110,583	A	Fletcher
 N	1463	Falkan Armonis				1437:83,565	A	Reagent Vendor
 N	1464	Innkeeper Helbrek				1437:107,608	A	Innkeeper
 N	1466	Gretta Finespindle		24		1455:392,334	A	Journeyman Leatherworker
-N	1469	Vrok Blunderblast				1432:358,435	A	Gunsmith
 N	1632	Adele Fielder		22		1429:463,621	A	Journeyman Leatherworker
 N	1645	Quartermaster Hicks				1429:253,740	A	Master Weaponsmith
 N	1650	Terry Palin				1429:829,633	A	Lumberjack
-N	1651	Lee Brown		8		1429:475,623	A	Fisherman
 N	1654	Gregor Agamand		10		1420:458,294
 N	1656	Thurman Agamand		10		1420:428,325
 N	1657	Devlin Agamand		9		1420:472,400
-N	1669	Defias Profiteer				1436:435,669		Free Wheeling Merchant
 N	1671	Lamar Veisilli				1433:160,463	A	Fruit Seller
 N	1672	Lohgan Eva				1431:758,445	A	Tailoring Supplies
 N	1676	Finbus Geargrind				1431:774,488	A	Expert Engineer
 N	1678	Vernon Hale				1433:223,476	A	Bait and Tackle Supplier
 N	1680	Matthew Hooper				1433:218,511	A	Fishing Trainer
 N	1683	Warg Deepwater				1432:406,396	A	Fisherman
-N	1684	Khara Deepwater		15		1432:396,393	A	Fishing Supplies
-N	1685	Xandar Goodbeard				1432:825,632	A	General Supplies
-N	1686	Irene Sureshot				1432:832,633	A	Gunsmith
-N	1687	Cliff Hadin				1432:829,631	A	Bowyer
 N	1690	Thrawn Boltar				1426:453,516	A	Blacksmithing Supplies
 N	1691	Kreg Bilmn				1426:472,524	A	General Supplies
 N	1697	Keeg Gibn				1426:304,459	A	Ale and Wine
@@ -168,102 +86,50 @@ N	1700	Paxton Ganter		10		1426:355,403	A	Fisherman
 N	1702	Bronk Guzzlegear		24		1426:501,504	A	Journeyman Engineer
 N	1703	Uthrar Threx		24		1455:436,279	A	Journeyman Tailor
 N	1901	Kelstrum Stonebreaker				1455:671,895	A	Warrior Trainer
-N	2046	Andrew Krighton				1429:418,657	A	Armorer & Shieldcrafter
 N	2113	Archibald Kava				1420:324,656	H	Cloth & Leather Armor Merchant
 N	2115	Joshua Kien				1420:323,654	H	General Supplies
-N	2119	Dannal Stern				1420:325,655	H	Warrior Trainer
-N	2122	David Trias				1420:325,656	H	Rogue Trainer
-N	2129	Dark Cleric Beryl				1420:616,522	H	Priest Trainer
-N	2130	Marion Call				1420:617,521	H	Rogue Trainer
 N	2135	Abe Winters				1420:602,531	H	Apprentice Armorer
 N	2136	Oliver Dwor				1420:601,533	H	Apprentice Weaponsmith
-N	2150	Zenn Foulhoof		7		1438:604,562	A
 N	2155	Sentinel Shayla Nightbreeze		8		1438:405,507	A
 N	2265	Hillsbrad Apprentice Blacksmith				1424:322,455	A
 N	2271	Dalaran Shield Guard		31		1416:142,884,159,904,160,888,164,911,168,879,169,909,174,900,176,895,176,912,177,882,178,840,180,830,186,844,192,884,193,902,199,893,201,926,202,896,203,916,204,830,204,848,204,908,204,939,206,858,206,874,207,944,211,893,213,915,216,840	AH
 N	2272	Dalaran Theurgist		32		1416:182,908,186,883;1424:247,617,270,315,277,299	AH
-N	2277	Loremaster Dibbs		30		1424:504,571	A
 N	2329	Michelle Belle		11		1429:434,657	A	Physician
 N	2332	Valdred Moray		21		1421:450,849	A
-N	2357	Merideth Carlson		32		1424:521,556	A	Horse Breeder
 N	2358	Dalaran Summoner		34		1416:228,572,232,584,238,572,238,596,240,539,240,546,244,560,247,613,251,575,257,548,260,592,262,610	AH
-N	2359	Elemental Slave		33		1416:224,561,223,585,246,549,233,541,202,523,211,556,211,543,254,531,246,518,236,501,260,580,247,587,252,626,261,602	AH
 N	2364	Neema				1424:511,591	A	Waitress
 N	2365	Bront Coldcleave				1424:488,573	A	Butcher
 N	2366	Barkeep Kelly		40		1424:515,587	A	Bartender
 N	2367	Donald Rabonne				1424:503,643	A	Fisherman
-N	2381	Micha Yance				1424:490,551	A	Trade Goods
-N	2383	Lindea Rabonne				1424:501,625	A	Tackle and Bait
-N	2481	Bliztik				1431:180,545		Alchemy Supplies
-N	2482	Zarena Cromwind				1434:284,754		Superior Weaponsmith
 N	2492	Lexington Mortaim				1458:841,158	H	Portal Trainer
-N	2519	Kin'weelay		39		1434:322,278	H
 N	2622	Sly Garrett				1434:284,769		Shady Goods
-N	2626	Old Man Heming				1434:274,771		Fisherman
 N	2627	Grarnik Goodstitch				1434:287,768		Expert Tailor
 N	2628	Dalaran Worker		33		1416:216,579	AH
-N	2663	Narkk		42		1434:282,745	AH	Pirate Supplies
-N	2664	Kelsey Yance				1434:282,744		Cook
-N	2668	Danielle Zipstitch				1431:758,457	A	Tailoring Supplies
-N	2669	Sheri Zipstitch				1431:757,454	A	Tailoring Supplies
-N	2670	Xizk Goodstitch				1434:287,769		Tailoring Supplies
-N	2672	Cowardly Crosby				1434:270,825		Tailoring Supplies
-N	2679	Wenna Silkbeard				1437:257,258	A	Special Goods Dealer
-N	2682	Fradd Swiftgear				1437:264,259	A	Engineering Supplies
-N	2684	Rizz Loosebolt				1416:474,353		Engineering Supplies
-N	2685	Mazk Snipeshot				1434:284,751		Engineering Supplies
-N	2687	Gnaz Blunderflame		42		1434:511,357	AH	Engineering Supplies
-N	2697	Clyde Ranthal				1433:838,709	A	Leatherworking Supplies
-N	2698	George Candarte				1424:919,383	H	Leatherworking Supplies
-N	2699	Rikqiz				1434:285,760		Leatherworking Supplies
-N	2785	Theldurin the Lost		30		1418:512,768	AH
 N	2798	Pand Stonebinder				1456:295,216	H	Druid Trainer
-N	2803	Malygen				1448:624,258	A	General Goods
-N	2806	Bale				1448:347,531	H	General Goods
 N	2808	Vikki Lonsav				1417:464,474	A	General Goods
-N	2816	Androd Fadran				1417:451,469	A	Leatherworking Supplies
 N	2832	Nixxrax Fillamug		38		1434:270,773	AH	Food and Drink
 N	2834	Myizz Luckycatch				1434:275,771		Superior Fisherman
-N	2836	Brikk Keencraft				1434:290,755		Master Blacksmith
 N	2837	Jaxin Chong				1434:281,780		Expert Alchemist
-N	2838	Crazk Sparks				1434:283,767		Fireworks Merchant
-N	2839	Haren Kanmae				1434:283,747		Superior Bowyer
-N	2840	Kizz Bluntstrike				1434:283,752		Macecrafter
 N	2842	Wigcik				1434:280,769		Superior Fisherman
-N	2846	Blixrez Goodstitch				1434:282,775		Leatherworking Supplies
 N	2847	Jansen Underwood				1434:290,755		Blacksmithing Supplies
-N	2848	Glyx Brewright				1434:281,780		Alchemy Supplies
-N	2849	Qixdi Goodstitch				1434:282,775		Cloth Armor and Accessories
 N	2855	Snang		24		1454:630,497	H	Journeyman Tailor
 N	2856	Angrun				1434:322,275	H	Superior Herbalist
 N	2879	Karrina Mekenda				1453:674,366	A	Pet Trainer
 N	2908	Grawl				1418:30,460	H	General Goods
 N	3000	Gibbert		45		1449:440,73	AH	Weapon Merchant
 N	3001	Brek Stonehoof		35		1456:347,577	H	Mining Trainer
-N	3002	Kurm Stonehoof				1456:345,572	H	Mining Supplier
 N	3004	Tepa				1456:441,451	H	Expert Tailor
-N	3005	Mahu				1456:441,451	H	Leatherworking & Tailoring Supplies
 N	3007	Una				1456:418,426	H	Artisan Leatherworker
 N	3008	Mak				1456:423,432	H	Journeyman Leatherworker
 N	3009	Bena Winterhoof				1456:467,336	H	Expert Alchemist
 N	3010	Mani Winterhoof				1456:472,339	H	Alchemy Supplies
 N	3011	Teg Dawnstrider				1456:450,380	H	Expert Enchanter
-N	3012	Nata Dawnstrider				1456:452,387	H	Enchanting Supplies
 N	3013	Komin Winterhoof		35		1456:499,399	H	Herbalism Trainer
-N	3018	Hogor Thunderhoof				1456:555,566	H	Guns Merchant
-N	3019	Delgo Ragetotem				1456:537,571	H	Axe Merchant
-N	3020	Etu Ragetotem				1456:533,578	H	Mace & Staff Merchant
-N	3021	Kard Ragetotem				1456:532,571	H	Sword and Dagger Merchant
-N	3022	Sunn Ragetotem				1456:495,492	H	Staff Merchant
-N	3023	Sura Wildmane				1456:516,544	H	War Harness Vendor
 N	3026	Aska Mistrunner				1456:508,522	H	Cooking Trainer
-N	3029	Sewa Mistrunner				1456:561,475	H	Fishing Supplier
 N	3030	Siln Skychaser				1456:233,210	H	Shaman Trainer
 N	3031	Tigor Skychaser				1456:238,191	H	Shaman Trainer
 N	3032	Beram Skychaser				1456:222,188	H	Shaman Trainer
-N	3033	Turak Runetotem		50		1456:763,276	H	Druid Trainer
 N	3034	Sheal Runetotem				1456:772,273	H	Druid Trainer
-N	3038	Kary Thunderhorn				1456:582,881	H	Hunter Trainer
 N	3039	Holt Thunderhorn				1456:573,896	H	Hunter Trainer
 N	3040	Urek Thunderhorn				1456:593,862	H	Hunter Trainer
 N	3041	Torm Ragetotem				1456:576,876	H	Warrior Trainer
@@ -272,12 +138,7 @@ N	3043	Ker Ragetotem				1456:578,858	H	Warrior Trainer
 N	3053	Synge				1441:804,769		Gun Merchant
 N	3059	Harutt Thunderhorn				1412:438,767	H	Warrior Trainer
 N	3060	Gart Mistrunner				1412:446,766	H	Druid Trainer
-N	3061	Lanka Farshot				1412:439,765	H	Hunter Trainer
 N	3062	Meela Dawnstrider				1412:446,766	H	Shaman Trainer
-N	3063	Krang Stonehoof		14		1412:484,637	H	Warrior Trainer
-N	3064	Gennia Runetotem				1412:475,629	H	Druid Trainer
-N	3065	Yaw Sharpmane		11		1412:469,596	H	Hunter Trainer
-N	3066	Narm Skychaser				1412:475,626	H	Shaman Trainer
 N	3067	Pyall Silentstride		12		1412:449,615	H	Cook
 N	3069	Chaw Stronghide		23		1412:450,615	H	Journeyman Leatherworker
 N	3072	Kawnie Softbreeze				1412:448,770	H	General Goods
@@ -289,96 +150,49 @@ N	3077	Mahnott Roughwound				1412:452,620	H	Weaponsmith
 N	3078	Kennah Hawkseye				1412:450,619	H	Gunsmith
 N	3079	Varg Windwhisper				1412:453,621	H	Leather Armor Merchant
 N	3080	Harant Ironbrace				1412:454,621	H	Armorer and Shieldcrafter
-N	3081	Wunna Darkmane				1412:455,618	H	Trade Goods
-N	3085	Gloria Femmel				1433:217,434	A	Cooking Supplies
 N	3086	Gretchen Vogel				1433:177,444	A	Waitress
 N	3087	Crystal Boughman				1433:177,438	A	Cooking Trainer
-N	3088	Henry Chapal				1433:187,415	A	Gunsmith
 N	3089	Sherman Femmel				1433:217,434	A	Butcher
 N	3090	Gerald Crawley				1433:199,413	A	Poison Supplier
-N	3091	Franklin Hamar				1433:222,455	A	Tailoring Supplies
-N	3092	Tagain				1456:440,448	H	Cloth Armor Merchant
-N	3093	Grod				1456:428,433	H	Leather Armor Merchant
 N	3095	Fela				1456:428,442	H	Heavy Armor Merchant
-N	3096	Captured Servant of Azora				1433:692,795		Specialist Tailoring Supplies
-N	3097	Bernard Brubaker				1433:832,713	A	Leather Armor Merchant
-N	3134	Kzixx		25		1431:819,199	AH	Rare Goods
 N	3135	Malissa				1431:794,445	A	Poison Supplier
 N	3136	Clarise Gnarltree				1431:740,485	A	Expert Blacksmith
 N	3137	Matt Johnson				1431:740,497	A	Mining Trainer
-N	3138	Scott Carevin				1431:757,487	A	Mushroom Seller
-N	3178	Stuart Fleming				1437:80,583	A	Fisherman
-N	3180	Dark Iron Entrepreneur				1437:466,182		Speciality Goods
 N	3181	Fremal Doohickey				1437:108,613	A	First Aid Trainer
 N	3298	Gabrielle Chase				1428:844,679	A	Food & Drink
 N	3312	Olvia				1454:447,698	H	Meat Vendor
 N	3313	Trak'gen				1454:481,802	H	General Goods Merchant
-N	3317	Ollanus				1454:563,738	H	Light Armor Merchant
 N	3319	Sana				1454:558,731	H	Mail Armor Merchant
-N	3321	Morgum				1454:560,734	H	Leather Armor Merchant
 N	3323	Horthus				1454:456,565	H	Reagents Vendor
 N	3327	Gest				1454:429,515	H	Rogue Trainer
-N	3328	Ormok				1454:439,542	H	Rogue Trainer
 N	3329	Kor'jus				1454:490,540	H	Mushroom Vendor
-N	3330	Muragus				1454:463,514	H	Staff Merchant
-N	3331	Kareth				1454:455,557	H	Blade Merchant
-N	3332	Lumak				1454:698,293	H	Fishing Trainer
-N	3333	Shankys				1454:699,297	H	Fishing Supplies
-N	3334	Rekkul				1454:422,496	H	Poison Vendor
-N	3335	Hagrus				1454:461,459	H	Reagents Vendor
 N	3342	Shan'ti				1454:376,523	H	Fruit Vendor
-N	3345	Godan				1454:537,383	H	Expert Enchanter
-N	3346	Kithas				1454:537,380	H	Enchanting Supplies
 N	3350	Asoran				1454:458,407	H	General Goods Vendor
 N	3351	Magenius				1454:458,406	H	Reagents Vendor
 N	3352	Ormak Grimshot				1454:663,182	H	Hunter Trainer
 N	3353	Grezz Ragefist				1454:799,312	H	Warrior Trainer
 N	3354	Sorek				1454:800,325	H	Warrior Trainer
-N	3359	Kiro				1454:731,422	H	War Harness Maker
-N	3363	Magar		35		1454:634,503	H	Expert Tailor
 N	3369	Gotri				1454:589,529	H	Bag Vendor
-N	3373	Arnok				1454:343,845	H	First Aid Trainer
-N	3401	Shenthul				1454:431,535	H	Rogue Trainer
-N	3405	Zeal'aya				1454:550,397	H	Herbalism Supplier
 N	3406	Xor'juul				1454:670,203	H	Hunter Trainer
-N	3407	Sian'dur				1454:678,177	H	Hunter Trainer
-N	3408	Zel'mak				1454:804,299	H	Warrior Trainer
-N	3410	Jin'sora				1454:779,386	H	Bow Merchant
 N	3411	Denni'ka				1442:736,955	H	Butcher
 N	3476	Isha Awak		27		1413:636,539,655,472,641,509
 N	3477	Hraq				1413:511,290	H	Blacksmithing Supplier
 N	3478	Traugh				1413:513,289	H	Expert Blacksmith
-N	3479	Nargal Deatheye				1413:513,292	H	Weaponsmith
 N	3480	Moorane Hearthgrain				1413:523,306	H	Baker
-N	3483	Jahan Hawkwing				1413:512,291	H	Leather & Mail Armor Merchant
 N	3491	Ironzar				1413:622,375		Weaponsmith
-N	3492	Vexspindle				1413:622,384		Cloth & Leather Armor Merchant
-N	3494	Tinkerwiz				1413:627,363		Journeyman Engineer
-N	3497	Kilxx				1413:627,382		Fisherman
 N	3498	Jazzik				1413:620,388		General Supplies
-N	3499	Ranik				1413:620,387		Trade Supplies
 N	3500	Tarhus				1444:746,448	H	Reagent Vendor
-N	3522	Constance Brisboise				1420:525,557	H	Apprentice Clothier
 N	3523	Bowen Brisboise		24		1420:526,556	H	Journeyman Tailor
 N	3528	Pyrewood Armorer				1421:463,719	A
 N	3530	Pyrewood Tailor				1421:466,724	A
-N	3534	Wallace the Blind		19		1421:439,846	AH	Weaponsmith
-N	3536	Kris Legace		30		1424:801,389	AH	Freewheeling Tradeswoman
-N	3539	Ott		32		1424:604,261	H	Weaponsmith
 N	3540	Hal McAllister				1424:507,627	A	Fish Merchant
 N	3541	Sarah Raycroft				1424:492,551	A	General Goods
 N	3542	Jaysin Lanyda				1424:509,591	A	Poisons & Reagents
 N	3546	Bernie Heisten		45		1419:635,168	A	Food & Drink
-N	3548	Selina Weston				1420:618,500	H	Alchemy & Herbalism Supplies
-N	3550	Martine Tramblay				1420:658,597	H	Fishing Supplies
 N	3551	Patrice Dwyer				1421:430,418	H	Poison Supplies
-N	3552	Alexandre Lefevre				1421:447,392	H	Leather Armor Merchant
 N	3553	Sebastian Meloche				1421:434,412	H	Armorer
-N	3554	Andrea Boynton				1421:447,392	H	Clothier
 N	3555	Johan Focht				1421:434,406	H	Miner
-N	3556	Andrew Hilbert				1421:432,408	H	Trade Goods
 N	3557	Guillaume Sorouy				1421:432,410	H	Journeyman Blacksmith
-N	3561	Kyrai				1457:329,196	A	Poison Vendor
 N	3572	Zizzek				1413:620,391		Fisherman
 N	3577	Dalaran Brewmaster				1421:627,650	A
 N	3578	Dalaran Miner				1421:626,625	A
@@ -388,16 +202,7 @@ N	3589	Keina				1438:593,411	A	Bowyer
 N	3590	Janna Brightmoon				1438:595,411	A	Clothier
 N	3591	Freja Nightwing				1438:590,397	A	Leather Armor Merchant
 N	3592	Andiss				1438:587,398	A	Armorer & Shieldcrafter
-N	3593	Alyissia				1438:596,385	A	Warrior Trainer
-N	3594	Frahun Shadewhisper				1438:596,387	A	Rogue Trainer
-N	3595	Shanda		10		1438:592,405	A	Priest Trainer
-N	3596	Ayanna Everstride				1438:586,405	A	Hunter Trainer
-N	3597	Mardant Strongoak				1438:586,404	A	Druid Trainer
 N	3598	Kyra Windblade				1438:562,593	A	Warrior Trainer
-N	3599	Jannok Breezesong				1438:563,601	A	Rogue Trainer
-N	3600	Laurna Morninglight		21		1438:556,568	A	Priest Trainer
-N	3601	Dazalar				1438:567,595	A	Hunter Trainer
-N	3602	Kal				1438:559,615	A	Druid Trainer
 N	3603	Cyndra Kindwhisper		28		1438:577,607	A	Journeyman Alchemist
 N	3604	Malorne Bladeleaf		17		1438:577,606	A	Herbalist
 N	3605	Nadyia Maneweaver		30		1438:418,495	A	Journeyman Leatherworker
@@ -411,18 +216,11 @@ N	3612	Sinda				1438:562,597	A	Leather Armor Merchant
 N	3613	Meri Ironweave				1438:562,593	A	Armorer & Shieldcrafter
 N	3614	Narret Shadowgrove				1438:553,571	A	Trade Supplies
 N	3621	Kurll		50		1447:219,521	H	Food & Drink
-N	3649	Thundris Windweaver		15		1439:374,402	A	Druid Trainer
-N	3658	Lizzarik				1413:618,383		Weapon Dealer
-N	3683	Kiknikle				1413:418,386		Stylish Clothier
-N	3684	Pizznukle				1413:418,386		Leather Armor Merchant
-N	3685	Harb Clawhoof		45		1412:467,620	H	Kodo Mounts
 N	3688	Reban Freerunner				1412:468,596	H	Druid Trainer
 N	3700	Jadenvis Seawatcher				1444:309,421	A	Reagent Vendor
-N	3702	Alanndarian Nightsong				1439:377,407		Druid Trainer
 N	3703	Krulmoo Fullmoon				1413:449,594	H	Expert Leatherworker
 N	3704	Mahani				1413:449,594	H	Expert Tailor
 N	3705	Gahroot				1413:448,594	H	Butcher
-N	3706	Tai'jin				1411:542,429	H	Priest Trainer
 N	3708	Gruna				1428:655,240	H	Food & Drink
 N	3883	Moodan Sungrain				1412:443,781	H	Baker
 N	3884	Jhawna Oatwind				1412:467,645	H	Baker
@@ -431,11 +229,7 @@ N	3935	Toddrick				1429:442,660	A	Butcher
 N	3948	Honni Goldenoat				1432:353,496	A	Baker
 N	3952	Aeolynn				1440:345,496	A	Clothier
 N	3953	Tandaan Lightmane				1440:346,498	A	Leather Armor Merchant
-N	3954	Dalria				1440:351,521	A	Trade Goods
-N	3956	Harklan Moongrove				1440:508,670	A	Alchemy Supplies
-N	3958	Lardan				1440:347,498	A	Leatherworking Supplies
 N	3959	Nantar				1440:371,499	A	Baker
-N	3960	Ulthaan				1440:500,666	A	Butcher
 N	3961	Maliynn		19		1440:366,499	A	Food & Drink Vendor
 N	3962	Haljan Oakheart				1440:349,509	A	General Goods
 N	3964	Kylanna				1440:509,671	A	Expert Alchemist
@@ -445,195 +239,96 @@ N	3969	Fahran Silentblade				1440:365,495	A	Tools & Supplies
 N	4068					1456:382,486,383,468,470,396,442,391,386,345,555,337,574,335,701,309,628,309,663,285,270,242
 N	4075					2548:483,489,513,483,478,462,471,444
 N	4082	Grawnal				1442:459,587	H	General Goods
-N	4083	Jeeda				1442:476,616	H	Apprentice Witch Doctor
 N	4084	Chylina				1442:356,62	A	General Supplies
-N	4085	Nizzik				1442:628,402		Venture Armor Salesman
-N	4086	Veenix		24		1442:583,517	AH	Venture Co. Merchant
 N	4087	Arias'ta Bladesinger				1457:586,350	A	Warrior Trainer
 N	4090	Astarii Starseeker				1457:383,810	A	Priest Trainer
 N	4091	Jandria				1457:379,824	A	Priest Trainer
-N	4092	Lariia		40		1457:403,883	A	Priest Trainer
 N	4138	Jeen'ra Nightrunner				1457:395,56	A	Hunter Trainer
-N	4146	Jocaste				1457:403,88	A	Hunter Trainer
 N	4156	Astaia		35		1457:477,566	A	Fishing Trainer
 N	4159	Me'lynn				1457:636,224	A	Expert Tailor
-N	4163	Syurna				1457:368,217	A	Rogue Trainer
-N	4164	Cylania				1457:591,458	A	Night Elf Armorer
 N	4167	Dendrythis				1457:385,212	A	Food & Drink Vendor
-N	4168	Elynna				1457:645,216	A	Tailoring Supplies
-N	4173	Landria				1457:633,665	A	Bow Merchant
-N	4175	Vinasia				1457:609,726	A	Cloth Armor Merchant
 N	4181	Fyrenna				1457:690,446	A	Food & Drink Vendor
 N	4182	Dalmond				1439:375,406	A	General Goods
 N	4183	Naram Longclaw				1439:376,404	A	Weaponsmith
-N	4184	Geenia Sunshadow				1450:518,331		Speciality Dress Maker
 N	4185	Shaldyn				1439:382,405	A	Clothier
-N	4186	Mavralyn				1439:370,412	A	Leather Armor & Leatherworking Supplies
 N	4187	Harlon Thornguard				1439:371,413	A	Armorer & Shieldsmith
 N	4188	Illyanie				1442:353,69	A	Cloth Armor Merchant
-N	4189	Valdaron				1439:381,406	A	Tailoring Supplies
 N	4190	Kyndri				1439:369,446	A	Baker
 N	4191	Allyndia				1439:371,437	A	Food & Drink Vendor
 N	4192	Taldan				1439:369,440	A	Drink Vendor
 N	4193	Grondal Moonbreeze				1439:382,405	A	Journeyman Tailor
 N	4194	Ullanna				1439:438,762	A	Trade Supplies
 N	4195	Tiyani				1439:436,767	A	Food & Drink Vendor
-N	4200	Laird				1439:368,442	A	Fish Vendor
-N	4203	Ariyell Skyshadow				1457:586,447	A	Weapon Merchant
-N	4205	Dorion				1457:421,76	A	Hunter Trainer
 N	4211	Dannelor				1457:516,123	A	First Aid Trainer
 N	4212	Telonis				1457:642,216	A	Artisan Leatherworker
 N	4213	Taladan				1457:587,130	A	Expert Enchanter
-N	4214	Erion Shadewhisper				1457:345,259	A	Rogue Trainer
 N	4215	Anishar				1457:379,209	A	Rogue Trainer
-N	4218	Denatharion				1457:349,77	A	Druid Trainer
 N	4219	Fylerian Nightwing				1457:335,85	A	Druid Trainer
 N	4220	Cyroen				1457:340,95	A	Reagent Vendor
 N	4221	Talaelar				1457:474,570	A	Fish Vendor
 N	4222	Voloren				1457:471,568	A	Fishing Supplier
-N	4225	Saenorion				1457:640,222	A	Leatherworking Supplies
-N	4228	Vaean				1457:585,145	A	Enchanting Supplies
-N	4229	Mythrin'dir				1457:612,181	A	General Trade Supplier
 N	4230	Yldan				1457:651,530	A	Bag Merchant
-N	4231	Kieran				1457:651,605	A	Weapon Merchant
-N	4233	Mythidan				1457:653,607	A	Mace & Staff Merchant
-N	4236	Cyridan				1457:530,804	A	Leather Armor Merchant
-N	4240	Caynrus				1457:569,761	A	Shield Merchant
-N	4241	Mydrannul				1457:705,451	A	General Goods Vendor
 N	4254	Geofram Bouldertoe				1455:503,260	A	Mining Trainer
-N	4265	Nyoma				1438:572,611	A	Cooking Supplies
 N	4266	Danlyia				1438:555,572	A	Food & Drink Vendor
-N	4305	Kriggon Talsone				1436:362,901	A	Fisherman
-N	4307	Heldan Galesong				1439:370,564	A	Fisherman
-N	4544	Krueg Skullsplitter				1444:760,428		Druid Trainer
-N	4556	Gordon Wendham				1458:619,423	H	Weapons Merchant
-N	4557	Louis Warren				1458:616,413	H	Weapons Merchant
-N	4560	Walter Ellingson				1458:627,390	H	Heavy Armor Merchant
-N	4563	Kaal Soulreaper				1458:860,154	H	Warlock Trainer
 N	4564	Luther Pickman				1458:864,150	H	Warlock Trainer
 N	4566	Kaelystia Hatebringer				1458:851,143	H	Mage Trainer
 N	4567	Pierce Shackleton				1458:855,141	H	Mage Trainer
-N	4568	Anastasia Hartwell				1458:852,102	H	Mage Trainer
-N	4569	Charles Seaton				1458:770,502	H	Blade Merchant
 N	4573	Armand Cromwell				1458:806,310	H	Fishing Trainer
-N	4574	Lizbeth Cromwell				1458:814,306	H	Fishing Supplier
 N	4575	Hannah Akeley				1458:827,158	H	Reagent Supplier
-N	4578	Josephine Lister				1458:867,221	H	Master Shadoweave Tailor
 N	4582	Carolyn Ward				1458:838,715	H	Rogue Trainer
 N	4583	Miles Dexter				1458:851,712	H	Rogue Trainer
 N	4584	Gregory Charles				1458:844,732	H	Rogue Trainer
-N	4585	Ezekiel Graves				1458:755,516	H	Poison Vendor
-N	4586	Graham Van Talen		30		1458:754,730	H	Journeyman Engineer
 N	4587	Elizabeth Van Talen				1458:757,739	H	Engineering Supplier
 N	4588	Arthur Moore				1458:703,578	H	Expert Leatherworker
-N	4589	Joseph Moore				1458:704,588	H	Leatherworking Supplies
 N	4590	Jonathan Chambers				1458:697,611	H	Bag Vendor
-N	4592	Nathaniel Steenwick				1458:770,500	H	Thrown Weapons Merchant
-N	4600	Geoffrey Hartwell				1458:584,325	H	Weapon Merchant
-N	4601	Francis Eliot				1458:586,323	H	Weapon Merchant
-N	4602	Benijah Fenner				1458:583,326	H	Weapon Merchant
-N	4604	Abigail Sawyer		30		1458:548,380	H	Bow Merchant
 N	4609	Doctor Marsh				1458:515,744	H	Expert Alchemist
-N	4610	Algernon				1458:517,753	H	Alchemy Supplies
-N	4611	Doctor Herbert Halsey				1458:478,728	H	Artisan Alchemist
-N	4612	Boyle		30		1458:557,642	H
 N	4614	Martha Alliestar				1458:543,496	H	Herbalism Trainer
 N	4616	Lavinia Crowe				1458:625,615	H	Expert Enchanter
-N	4617	Thaddeus Webb				1458:621,607	H	Enchanting Supplies
-N	4731	Zachariah Post		30		1420:599,526	H	Undead Horse Merchant
 N	4875	Turhaw				1441:454,510	H	Butcher
 N	4876	Jawn Highmesa				1441:460,515	H	General Goods
-N	4877	Jandia		37		1441:461,515	H	Trade Supplies
-N	4878	Montarr				1441:452,507	H	Lorekeeper
-N	4884	Zulrg				1445:362,317	H	Weaponsmith
-N	4886	Hans Weston				1445:647,504	A	Armorer & Shieldsmith
-N	4888	Marie Holdston				1445:646,501	A	Weaponsmith
 N	4889	Torq Ironblast				1445:675,479	A	Gunsmith
-N	4890	Piter Verance				1445:674,479	A	Weaponsmith & Armorer
 N	4891	Dwane Wertle				1445:682,474	A	Chef
-N	4892	Jensen Farran				1445:679,499	A	Bowyer
 N	4893	Bartender Lillian				1445:666,453	A	Bartender
 N	4894	Craig Nollward				1445:669,452	A	Cook
-N	4897	Helenia Olden				1445:664,515	A	Trade Supplies
 N	4898	Brant Jasperbloom				1445:640,476	A	Herbalist
 N	4899	Uma Bartulm				1445:640,476	A	Herbalism & Alchemy Supplies
 N	4900	Alchemist Narett				1445:640,477	A	Expert Alchemist
 N	4953					2548:523,526,514,525,536,519,548,498,437,459,607,422,571,380,592,366,564,363,561,350
-N	4963	Mikhail				1437:106,606	A	Bartender
-N	5049	Lyesa Steelbrow				1455:362,853	A	Guild Tabard Vendor
 N	5100	Fillius Fizzlespinner				1455:385,740	A	Trade Supplier
 N	5101	Bryllia Ironbrand				1455:387,741	A	General Goods Vendor
-N	5102	Dolman Steelfury				1455:362,662	A	Weapon Merchant
-N	5103	Grenil Steelfury				1455:362,662	A	Weapon Merchant
-N	5106	Bromiir Ormsen				1455:317,582	A	Heavy Armor Merchant
 N	5110	Barim Jurgenstaad				1455:197,562	A	Reagent Vendor
 N	5114	Bilban Tosslespanner				1455:661,887	A	Warrior Trainer
-N	5117	Regnus Thundergranite				1455:696,837	A	Hunter Trainer
-N	5119	Hegnar Swiftaxe				1455:619,887	A	Axe Merchant
-N	5120	Brenwyn Wintersteel				1455:619,887	A	Blade Merchant
-N	5121	Kelomir Ironhand				1455:622,893	A	Maces & Staves
-N	5122	Skolmin Goldfury				1455:717,661	A	Bow Merchant
-N	5125	Dolkin Craghelm				1455:539,879	A	Mail Armor Merchant
 N	5127	Fimble Finespindle				1455:398,335	A	Expert Leatherworker
-N	5128	Bombus Finespindle				1455:395,341	A	Leatherworking Supplies
-N	5129	Lissyphus Finespindle				1455:547,883	A	Light Armor Merchant
 N	5132	Pithwick				1455:384,746	A	Bag Vendor
-N	5133	Harick Boulderdrum				1455:229,164	A	Wands Merchant
 N	5141	Theodrus Frostbeard				1455:241,84	A	Priest Trainer
 N	5143	Toldren Deepiron				1455:255,103	A	Priest Trainer
 N	5146	Nittlebur Sparkfizzle				1455:264,63	A	Mage Trainer
 N	5147	Valgar Highforge				1455:237,51	A	Paladin Trainer
 N	5148	Beldruk Doombrow				1455:246,47	A	Paladin Trainer
-N	5155	Ingrys Stonebrow				1455:386,57	A	Cloth Armor Merchant
-N	5156	Maeva Snowbraid				1455:387,54	A	Robe Merchant
 N	5157	Gimble Thistlefuzz				1455:601,453	A	Expert Enchanter
-N	5158	Tilli Thistlefuzz				1455:608,440	A	Enchanting Supplies
-N	5159	Daryl Riknussun				1455:600,366	A	Cooking Trainer
-N	5160	Emrul Riknussun				1455:599,380	A	Cooking Supplier
-N	5161	Grimnur Stonebrand				1455:484,66	A	Fishing Trainer
-N	5162	Tansy Puddlefizz				1455:479,66	A	Fishing Supplier
-N	5165	Hulfdan Blackbeard				1455:518,146	A	Rogue Trainer
 N	5166	Ormyr Flinteye				1455:522,152	A	Rogue Trainer
 N	5167	Fenthwick				1455:518,150	A	Rogue Trainer
 N	5169	Tynnus Venomsprout				1455:526,136	A	Shady Dealer
-N	5170	Hjoldir Stoneblade				1455:449,61	A	Blade Merchant
 N	5171	Thistleheart				1455:509,66	A	Warlock Trainer
 N	5173	Alexander Calder				1455:503,70	A	Warlock Trainer
-N	5178	Soolie Berryfizz				1455:663,555	A	Alchemy Supplies
-N	5188	Garyl				1454:439,745	H	Tabard Vendor
-N	5189	Thrumn				1456:372,631	H	Tabard Vendor
-N	5191	Shalumon				1457:702,232	A	Tabard Vendor
-N	5193	Rebecca Laughlin				1453:640,773	A	Tabard Vendor
 N	5288					1420:209,719,191,717,173,705,206,703,156,702,159,699,151,676,149,673,205,673,184,652,169,642,187,616;1421:335,14
 N	5392	Yarr Hammerstone		10		1426:500,503	A	Mining Trainer
-N	5398	Warug		44		1443:750,681	AH
 N	5479	Wu Shen				1453:806,597	A	Warrior Trainer
 N	5480	Ilsa Corbin				1453:804,599	A	Warrior Trainer
 N	5484	Brother Benjamin				1453:518,464	A	Priest Trainer
-N	5489	Brother Joshua				1453:497,452	A	Priest Trainer
-N	5491	Arthur the Faithful				1453:495,496	A	Paladin Trainer
 N	5492	Katherine the Pure		50		1453:486,492	A	Paladin Trainer
-N	5493	Arnold Leland				1453:551,695	A	Fishing Trainer
-N	5494	Catherine Leland				1453:552,695	A	Fishing Supplier
 N	5495	Ursula Deline		40		1453:398,842	A	Warlock Trainer
 N	5496	Sandahl				1453:396,855	A	Warlock Trainer
 N	5501	Kaerbrus				1448:619,236	A	Hunter Trainer
 N	5504	Sheldras Moontree		60		1453:360,673	A	Druid Trainer
-N	5505	Theridran				1453:363,643	A	Druid Trainer
 N	5506	Maldryn				1453:344,652	A	Druid Trainer
 N	5508	Strumner Flintheel				1419:661,173	A	Armor Crafter
-N	5510	Thulman Flintcrag				1453:618,363	A	Guns Vendor
-N	5513	Gelman Stonehand		35		1453:590,377	A	Mining Trainer
-N	5514	Brooke Stonebraid				1453:591,377	A	Mining Supplier
-N	5515	Einris Brightspear				1453:674,364	A	Hunter Trainer
 N	5516	Ulfir Ironbeard				1453:676,360	A	Hunter Trainer
 N	5517	Thorfin Stoneshield				1453:680,358	A	Hunter Trainer
 N	5520	Spackle Thornberry				1453:395,847	A	Demon Trainer
-N	5564	Simon Tanner				1453:719,628	A	Expert Leatherworker
 N	5565	Jillian Tanner				1453:717,628	A	Leatherworking Supplies
 N	5569	Fizzlebang Booms				1455:732,531	A	Fireworks Vendor
 N	5570	Bruuk Barleybeard				1455:722,764	A	Bartender
-N	5611	Barkeep Morag				1454:544,679	H
 N	5612	Gimrizz Shadowcog				1426:473,537	A	Warlock Trainer
 N	5666					1458:852,171
 N	5690	Clyde Kellen		16		1420:672,511	H	Fisherman
@@ -641,34 +336,21 @@ N	5695	Vance Undergloom		31		1420:617,517	H	Journeyman Enchanter
 N	5726					1458:778,132
 N	5727					1458:778,133
 N	5730					1458:777,133
-N	5748	Killian Sanatha				1421:331,177	H	Fisherman
 N	5753	Martha Strain				1458:858,158	H	Demon Trainer
-N	5757	Lilly				1421:431,507	H	Enchanting Supplies
-N	5783	Kalldan Felmoon				1414:519,554		Specialist Leatherworking Supplies
 N	5784	Waldor				1414:519,555		Journeyman Leatherworker
 N	5814	Innkeeper Thulbek				1434:315,297	H	Innkeeper
-N	5816	Katis				1454:444,487	H	Wand Merchant
-N	5817	Shimra				1454:481,802	H	General Trade Goods Merchant
-N	5820	Gillian Moore				1458:705,587	H	Leather Armor Merchant
 N	5871	Larhka				1413:519,298	H	Beverage Merchant
 N	5882	Pephredo				1454:385,853	H	Mage Trainer
 N	5883	Enyo				1454:388,854	H	Mage Trainer
-N	5885	Deino				1454:385,862	H	Mage Trainer
 N	5890					1426:250,623,244,621,251,617,246,617
-N	5891	Minor Manifestation of Earth		15		1426:249,619	AH
 N	5938	Uthan Stillwater		14		1412:442,638	H	Fisherman
 N	5939	Vira Younghoof		13		1412:460,639	H	First Aid Trainer
-N	5940	Harn Longcast				1412:467,592	H	Fishing Supplies
 N	5941	Lau'Tiki		14		1411:533,815	H	Fisherman
-N	5944	Yonada				1413:450,593	H	Tailoring & Leatherworking Supplies
 N	5958	Thuul				1454:386,857	H	Portal Trainer
 N	5994	Zayus		60		1454:357,869	H	High Priest
 N	6014	X'yera				1454:360,877	H	Priest Trainer
-N	6018	Ur'kyo				1454:357,875	H	Priest Trainer
 N	6091	Dellylah				1438:596,407	A	Food & Drink Vendor
 N	6094	Byancie		22		1438:553,568	A	First Aid Trainer
-N	6251	Strahad Farsan				1413:626,355		Warlock Trainer
-N	6286	Zarrin		13		1438:571,612	A	Cook
 N	6287	Radnaal Maneweaver		19		1438:420,500	A	Skinner
 N	6290	Yonn Deepcut		8		1412:450,614	H	Skinner
 N	6291	Balthus Stoneflayer		35		1455:395,326	A	Skinning Trainer
@@ -678,9 +360,7 @@ N	6297	Kurdram Stonehammer		35		1439:382,410	A	Mining Trainer
 N	6298	Thelgrum Stonehammer				1439:382,411	A	Mining Supplier
 N	6299	Delfrum Flintbeard				1439:382,410	A	Journeyman Blacksmith
 N	6300	Elisa Steelhand		30		1439:382,412	A	Blacksmithing Supplies
-N	6306	Helene Peltskinner		12		1429:463,623	A	Skinner
 N	6328	Dannie Fizzwizzle				1426:473,537	A	Demon Trainer
-N	6367	Donni Anthania				1429:442,534	A	Crazy Cat Lady
 N	6373	Dane Winslow				1429:500,428	A	Demon Trainer
 N	6374	Cylina Darkheart				1429:444,660	A	Demon Trainer
 N	6376	Wren Darkspring				1426:287,662	A	Demon Trainer
@@ -689,230 +369,100 @@ N	6387	Dranh				1413:450,590	H	Skinner
 N	6491					2521:550,682,402,638,554,449,411,223
 N	6495	Riznek				1441:803,764		Drink Vendor
 N	6496	Brivelthwerp				1441:774,770		Ice Cream Vendor
-N	6567	Ghok'kah				1445:352,308	H	Tailoring Supplies
-N	6568	Vizzklick		50		1446:510,273	AH	Tailoring Supplies
-N	6574	Jun'ha				1417:728,365	H	Tailoring Supplies
-N	6576	Brienna Starglow				1444:890,459	A	Tailoring Supplies
-N	6707	Fahrad		60		1416:846,803	AH	Grand Master Rogue
-N	6730	Jinky Twizzlefixxit				1441:776,778		Engineering Supplies
-N	6731	Harlown Darkweave				1440:182,600	A	Leatherworking Supplies
-N	6735	Innkeeper Saelienne		30		1457:672,157	A	Innkeeper
 N	6736	Innkeeper Keldamyr				1438:557,598	A	Innkeeper
 N	6738	Innkeeper Kimlya				1440:370,492	A	Innkeeper
 N	6747	Innkeeper Kauth				1412:460,641	H	Innkeeper
-N	6777	Zan Shivsproket		60		1416:859,800	AH	Speciality Engineer
-N	6779	Smudge Thunderwood				1416:861,799		Poison Vendor
 N	6791	Innkeeper Wiley		35		1413:620,394	AH	Innkeeper
 N	6807	Innkeeper Skindle				1434:271,773		Innkeeper
 N	6930	Innkeeper Karakul				1435:451,565	H	Innkeeper
 N	7087	Killian Hagey				1458:704,594	H	Skinning Trainer
 N	7089	Mooranta				1456:450,430	H	Skinning Trainer
-N	7311	Uthel'nay				1454:390,863	H	Mage Trainer
 N	7315	Darnath Bladesinger				1457:586,356	A	Warrior Trainer
 N	7427	Taim Ragetotem		61		1456:589,768	H	Alterac Valley Battlemaster
 N	7485	Nargatt				1434:322,292	H	Food & Drink
 N	7714	Innkeeper Byula				1413:456,590	H	Innkeeper
 N	7737	Innkeeper Greul				1444:749,452	H	Innkeeper
 N	7744	Innkeeper Thulfram				1425:136,418	A	Innkeeper
-N	7775	Gregan Brewspewer				1444:451,256
-N	7777	Rok Orhan				1444:748,439		Druid Trainer
-N	7854	Jangdor Swiftstrider				1444:744,430	H	Leatherworking Supplies
-N	7866	Peter Galen				1447:376,654	A	Master Dragonscale Leatherworker
-N	7867	Thorkaf Dragoneye				1418:627,574	H	Master Dragonscale Leatherworker
-N	7868	Sarah Tanner				1427:636,760	A	Master Elemental Leatherworker
-N	7869	Brumn Winterhoof				1417:283,451	H	Master Elemental Leatherworker
-N	7871	Se'Jib				1434:365,341	H	Master Tribal Leatherworker
-N	7875	Hadoken Swiftstrider				1444:749,425		Druid Trainer
-N	7940	Darnall				1450:516,332		Tailoring Supplies
 N	7942	Faralorn				1444:306,434	A	General Supplies
 N	7943	Harklane				1444:310,462	A	Fish Vendor
 N	7945	Savanne				1444:311,462	A	Fishing Supplies
-N	7947	Vivianna				1444:313,434	A	Trade Supplies
-N	7976	Thalgus Thunderfist				1455:614,891	A	Weapon Merchant
-N	7978	Bimble Longberry				1455:295,233	A	Fruit Vendor
-N	8125	Dirge Quikcleave				1446:526,281		Butcher
-N	8126	Nixx Sprocketspring				1446:525,273		Master Goblin Engineer
 N	8128	Pikkle				1446:511,280		Miner
 N	8129	Wrinkle Goodsteel				1446:508,276		Superior Armor Crafter
-N	8131	Blizrik Buckshot				1446:507,276		Gunsmith
-N	8137	Gikkix				1446:666,221		Fisherman
-N	8139	Jabbey				1446:670,221		General Goods
 N	8140	Brother Karman				1445:674,474	A	Paladin Trainer
 N	8141	Captain Evencane				1445:679,483	A	Warrior Trainer
 N	8142	Jannos Lighthoof				1444:760,423	H	Druid Trainer
 N	8143	Loorana				1444:755,438	H	Food & Drink
 N	8144	Kulleg Stonehorn				1444:745,430	H	Skinning Trainer
-N	8145	Sheendra Tallgrass				1444:746,428	H	Trade Supplies
 N	8146	Ruw				1444:760,434	H	Herbalism Trainer
 N	8152	Harnor				1443:513,533	H	Food & Drink
 N	8153	Narv Hidecrafter				1443:553,562	H	Expert Leathercrafter
-N	8158	Bronk				1444:760,434	H	Alchemy Supplies
-N	8159	Worb Strongstitch				1444:747,427	H	Light Armor Merchant
-N	8161	Harggan				1425:135,440	A	Blacksmithing Supplies
-N	8176	Gharash				1435:454,515	H	Blacksmithing Supplies
-N	8177	Rartar				1435:454,570	H	Alchemy Supplies
 N	8305	Kixxle		25		1437:501,379	AH	Potions & Herbs
 N	8306	Duhng				1413:553,318	H	Cook
-N	8307	Tarban Hearthgrain				1413:551,321	H	Baker
 N	8308	Alenndaar Lapidaar				1440:181,598	A	Hunter Trainer
-N	8358	Hewa				1456:454,566	H	Cloth Armor Merchant
-N	8359	Ahanu				1456:456,558	H	Leather Armor Merchant
-N	8362	Kuruk				1456:390,642	H	General Goods Vendor
-N	8363	Shadi Mistrunner				1456:404,635	H	Trade Goods Supplier
-N	8364	Pakwa				1456:390,642	H	Bag Vendor
-N	8398	Ohanko				1456:531,576	H	Two Handed Weapon Merchant
-N	8401	Halpa				1456:622,586	H	Prairie Dog Vendor
-N	8404	Xan'tish				1454:290,618	H	Snake Vendor
-N	8665	Shylenai				1457:698,454	A	Owl Trainer
-N	8666	Lil Timmy				1453:610,450	A	Boy with kittens
-N	8679	Knaz Blunderflame		42		1434:509,358	AH	Engineering Supplies
-N	8681	Outfitter Eric				1455:433,290	A	Speciality Tailoring Supplies
-N	8738	Vazario Linkgrease				1413:627,363		Master Goblin Engineer
-N	8878	Muuran				1443:556,566	H	Superior Macecrafter
-N	9179	Jazzrik				1418:423,526		Blacksmithing Supplies
 N	9356	Innkeeper Shul'kar				1418:29,459	H	Innkeeper
 N	9465	Golhine the Hooded		60		1448:619,245	A	Druid Trainer
-N	9544	Yuka Screwspigot				1428:660,219
-N	9548	Cawind Trueaim				1444:749,456	H	Gunsmith & Bowyer
-N	9551	Starn				1441:450,506	H	Gunsmith & Bowyer
-N	9553	Nadia Vernon				1421:450,394	H	Bowyer
-N	9584	Jalane Ayrole				1453:404,846	A	Master Shadoweave Tailor
-N	9636	Kireena				1443:511,535	H	Trade Goods
 N	10086	Hesuwa Thunderhorn				1456:544,837	H	Druid Trainer
 N	10088	Xao'tsu				1454:666,149	H	Druid Trainer
 N	10090	Belia Thundergranite				1455:708,854	A	Druid Trainer
-N	10216	Gubber Blump				1439:361,449	A
 N	10293	Dulciea Frostmoon				1444:308,432	A	Cloth Armor Merchant
 N	10360	Kergul Bloodaxe		61		1456:567,765	H	Warsong Gulch Battlemaster
 N	10361	Gruul Darkblade				1447:223,512	H	Weaponsmith
 N	10369	Trayexir				1411:565,732	H	B(&
 N	10379	Altsoba Ragetotem				1448:348,531	H	Weapon Merchant
 N	10380	Sanuye Runetotem				1413:451,590	H	Leather Armor Merchant
-N	10667	Chromie		63		1422:395,669	AH
 N	10716					1422:29,375,32,371,29,368
-N	10857	Argent Quartermaster Lightspark				1422:429,837		The Argent Dawn
 N	10930	Dargh Trueaim				1432:824,625	A	Hunter Trainer
 N	10993	Twizwick Sprocketgrind		25		1412:587,394	AH	Journeyman Engineer
 N	11031	Franklin Lloyd				1458:757,738	H	Expert Engineer
 N	11037	Jenna Lemkenilli		26		1439:382,411	A	Journeyman Engineer
-N	11038	Caretaker Alen		52		1423:699,535	AH	The Argent Dawn
 N	11047	Kray		25		1456:469,341	H	Journeyman Alchemist
 N	11050	Trianna		25		1457:638,215	A	Journeyman Tailor
 N	11051	Vhan		26		1456:441,451	H	Journeyman Tailor
-N	11052	Timothy Worthington				1445:662,518	A	Master Tailor
-N	11056	Alchemist Arbington				1422:427,838	A
-N	11057	Apothecary Dithers				1420:833,693	H
 N	11065	Thonys Pillarstone		25		1455:605,448	A	Journeyman Enchanter
-N	11066	Jhag		26		1454:536,383	H	Journeyman Enchanter
 N	11067	Malcomb Wynn				1458:621,606	H	Journeyman Enchanter
-N	11068	Betty Quin		25		1453:530,738	A	Journeyman Enchanter
 N	11070	Lalina Summermoon				1457:590,129	A	Journeyman Enchanter
 N	11071	Mot Dawnstrider		21		1456:452,387	H	Journeyman Enchanter
-N	11072	Kitta Firewind		44		1429:650,707	A	Artisan Enchanter
-N	11074	Hgarth				1442:492,571	H	Artisan Enchanter
 N	11081	Faldron				1457:644,218	A	Expert Leatherworker
 N	11083	Darianna				1457:645,210	A	Journeyman Leatherworker
 N	11084	Tarn				1456:421,426	H	Expert Leatherworker
 N	11096	Randal Worth				1453:722,627	A	Journeyman Leatherworker
-N	11097	Drakk Stonehand				1425:134,434	A	Master Leatherworking Trainer
-N	11098	Hahrana Ironhide				1444:744,431	H	Master Leatherworker
 N	11106	Innkeeper Sikewa				1443:241,683	H	Innkeeper
 N	11116	Innkeeper Abeqwa				1441:461,515	H	Innkeeper
 N	11118	Innkeeper Vizzie		30		1452:613,388	AH	Innkeeper
 N	11137	Xai'ander				1440:358,520	A	Weaponsmith
 N	11182	Nixxrak				1452:616,380		Heavy Armor Merchant
 N	11183	Blixxrak		55		1452:617,379	AH	Light Armor Merchant
-N	11184	Wixxrak				1452:617,380		Weaponsmith & Gunsmith
-N	11185	Xizzer Fizzbolt		57		1452:608,385	AH	Engineering Supplies
 N	11186	Lunnix Sprocketslip				1452:617,385		Mining Supplies
-N	11187	Himmik				1452:614,391		Food & Drink
 N	11188	Evie Whirlbrew		58		1452:608,377	AH	Alchemy Supplies
-N	11189	Qia				1452:612,372		Trade Goods Supplies
-N	11397	Nara Meideros		30		1453:357,633	A	Priest Trainer
-N	11401	Priestess Alathea		60		1457:394,810	A	Priest Trainer
-N	11536	Quartermaster Miranda Breechlock		58		1423:717,502	AH	The Argent Dawn
 N	11703	Graw Cornerstone				1427:416,749	A	Mail Armor Merchant
 N	11752	Blaise Montgomery		47		1444:749,440	H	Druid Trainer
-N	11865	Buliwyf Stonehand				1455:614,893	A	Weapon Master
-N	11866	Ilyenia Moonfire				1457:575,465	A	Weapon Master
-N	11874	Masat T'andr				1435:263,316		Superior Leatherworker
 N	12019	Dargon				1450:487,394		Food & Drink Merchant
 N	12021	Daeolyn Summerleaf				1450:452,346		General Goods
-N	12022	Lorelae Wintersong				1450:484,400		Trade Supplies
-N	12023	Kharedon				1450:566,298		Light Armor Merchant
 N	12024	Meliri		49		1450:513,423	AH	Weaponsmith
 N	12025	Malvor				1450:455,470		Herbalist
 N	12026	My'lanna				1450:447,341		Food & Drink Merchant
 N	12028	Lah'Mawhani				1443:231,718	H	Trade Supplies
 N	12030	Malux				1443:233,698		Druid Trainer
-N	12031	Mai'Lahii				1443:227,721	H	Fishing Supplies
 N	12032	Lui'Mala				1443:228,725	H	Fisherman
-N	12042	Loganaar				1450:524,406		Druid Trainer
-N	12045	Hae'Wilani				1443:257,710	H	Axecrafter
-N	12245	Vendor-Tron 1000				1443:603,381
-N	12246	Super-Seller 680				1443:405,794
-N	12777	Captain Dirgehammer				1453:759,670		Armor Quartermaster
-N	12781	Master Sergeant Biggins				1453:751,674		Officer Accessories Quartermaster
-N	12782	Captain O'Neal				1453:744,676		Weapons Quartermaster
-N	12783	Lieutenant Karter				1453:744,676		Mount Vendor
-N	12784	Lieutenant Jackspring				1453:753,665	A	Reagent Vendor
-N	12785	Sergeant Major Clate				1453:759,670	A	Food and Drink
 N	12788					1454:380,665
 N	12789					1454:377,660
 N	12790					1454:381,664
 N	12791					1454:379,658
-N	12792	Lady Palanseer				1454:372,647		Armor Quartermaster
-N	12793	Brave Stonehide				1454:366,659		Officer Accessories Quartermaster
-N	12794	Stone Guard Zarg				1454:369,672	H	Food and Drink
-N	12795	First Sergeant Hola'mahi				1454:380,644	H	Reagent Vendor
-N	12796	Raider Bork				1454:379,644		Mount Quartermaster
 N	12797					1454:378,675
 N	12798					1454:387,666
-N	12941	Jase Farlane				1423:708,482		Trade Supplies
-N	12942	Leonard Porter				1422:430,842	A	Leatherworking Supplies
-N	12943	Werg Thickblade				1420:833,699	H	Leatherworking Supplies
-N	12956	Zannok Hidepiercer				1451:819,178		Leatherworking Supplies
-N	12957	Blimo Gadgetspring				1447:453,908		Trade Supplier
-N	12959	Nergal		52		1449:433,78	AH	General Goods Vendor
 N	12960	Christi Galvanis				1443:666,69	A	General Goods
 N	12961	Kil'Hiwana				1440:109,337	H	Fisherman
-N	13084	Bixi Wobblebonk				1455:621,898	A	Weapon Master
-N	13217	Thanthaldis Snowgleam				1416:395,817	A	Stormpike Supply Officer
-N	13219	Jekyll Flandring				1416:627,593	H	Frostwolf Supply Officer
-N	13283	Lord Tony Romano				1453:802,687	A	Rogue Trainer
-N	13476	Balai Lok'Wein				1445:365,305	H	Potions, Scrolls and Reagents
 N	14242	Sulhasa				1413:479,776
-N	14301	Brinna Valanaar				1447:120,783	A	Bowyer
-N	14581	Sergeant Thunderhorn				1454:369,671		Weapons Quartermaster
-N	14624	Master Smith Burninate		52		1427:386,285	AH	The Thorium Brotherhood
-N	14637	Zorbin Fandazzle				1444:448,434
-N	14731	Lard				1425:782,813	H	Innkeeper
-N	14737	Smith Slagtree				1425:773,802	H	Blacksmithing Supplies
-N	14738	Otho Moji'ko				1425:793,791	H	Cooking Supplier
-N	14739	Mystic Yayo'jin				1425:788,784	H	Reagent Vendor
-N	14740	Katoom the Angler				1425:803,814	H	Fishing Trainer & Supplies
-N	14753	Illiyana Moonblaze				1440:615,838	A	Silverwing Supply Officer
-N	14754	Kelm Hargunth				1413:467,84	H	Warsong Supply Officer
-N	14828	Gelvas Grimegate				1429:415,690		Darkmoon Faire Ticket Redemption
-N	14844	Sylannia				1429:421,699		B :
-N	14845	Stamp Thunderhorn				1429:421,700		B!:
-N	14846	Lhara				1429:413,698		B":
 N	14847	Professor Thaddeus Paleo				1429:413,698		B#:
-N	14860	Flik				1429:423,655
 N	14961	Mirvyna Jinglepocket				1416:400,804		Smokywood Pastures
 N	14962	Dillord Copperpinch				1416:620,587		Smokywood Pastures
 N	14963	Gapp Jinglepocket				1440:620,828		Smokywood Pastures
 N	14964	Hecht Copperpinch				1413:467,83		Smokywood Pastures
-N	15078	Jang				1434:274,769		Fishmaster Apprentice
-N	15174	Calandrath				1451:519,391		Innkeeper
-N	15175	Khur Hornstriker		57		1451:488,371	AH	Reagent Vendor
-N	15179	Mishta				1451:499,365		General Trade Goods Vendor
 N	15214					1456:487,377,279,248,291,241
 N	15315	Mylini Frostmoon				1448:624,258	A	Weapon Merchant
 N	15353	Katrina Shimmerstar				1455:337,663	A	Hallow's End Treats
 N	15384					2521:658,834,579,807
 N	15991	Lady Dena Kennedy		60		1453:680,289	A
-N	16015	Vi'el				1452:589,783		Exotic Reagent Merchant
 N	16458	Innkeeper Faralia		30		1442:357,58	A	Innkeeper
 N	17598	Renn'az				1425:769,814	H	Ammunition Vendor
 N	28686	Caliel Brightwillow		35		1416:113,661		Assistant Innkeeper
@@ -936,7 +486,6 @@ N	30137	Shifty Vickers		35		1416:144,638,151,648	AH
 N	30726	Archivist Betha		35		1416:99,628,104,637,117,638		Kirin Tor Historian
 N	30885	Blazik Fireclaw		35		1416:161,711		Armor Quartermaster
 N	31282	Argent Healer		63		1456:593,492
-N	32287	Archmage Alvareaux		55		1416:140,633	A	Quartermaster
 N	32330	Minzi the Minx		35		1416:177,639	A	Arathi Basin Battlemaster
 N	32333	"Dapper" Danik Blackshaft		35		1416:162,707	AH	Officer Accessories Quartermaster
 N	32334	Nixi Fireclaw		35		1416:163,712		Weapons Quartermaster
@@ -992,7 +541,6 @@ N	203475	Liv Bradford		30		1453:371,742	A	Bartender
 N	203478	Stuart		10		1453:362,730
 N	205153	Ada Gelhardt		10		1431:44,284
 N	205278	Brother Romulus		30		1453:493,463
-N	205729	Boarton Shadetotem		30		1456:394,658	H	Rogue Trainer?
 N	208841	Unknown		56		1428:396,280	AH
 N	209797	Bruuz		20		1413:653,392
 N	210107	Kackle		15		1432:504,537,509,586,516,558,518,504,518,571,524,546,527,522,530,561,530,500,536,534,536,582,537,603,537,483,542,566,546,553,548,580,548,520,549,501,555,563,556,490,558,511,562,596,562,575,563,540,570,528,573,583,574,562,582,594,584,522,587,566
@@ -1005,17 +553,12 @@ N	211965	Carrodin		25		1437:458,604,461,613,462,651,466,623,467,647,469,634,470,
 N	212252	Harvest Golem V000-A		60		1420:474,576,509,557,509,575,515,589,519,549,522,561,524,572,530,540,531,586,532,556,532,602,541,579,542,563,545,590,546,527,552,565,554,576,559,528,562,583,566,556,581,514,591,516,598,552,603,520,607,588,609,539,613,608,614,561,617,525,618,629;1429:204,745,205,799,225,783,233,783;1436:485,362,486,538,500,388,502,369,507,421,507,518,521,365,522,492,522,448,529,391,530,534,531,466,532,324,534,347,540,412,542,490,552,380,552,464,553,528,554,507,554,442,560,414,562,555,562,349,563,324,564,486,572,525,572,400,584,346,593,323
 N	212753	Tortured Soul		20		1421:582,698
 N	213795	Gharrik		40		1418:220,689,225,676,233,665,242,658
-N	214208	N'ora Anyheart		29		1457:514,405,522,304,526,354,537,445,546,328,547,375,549,416	A
 N	214456	Dro'zem the Blasphemous		23		1433:267,65,295,99,305,68,317,87,320,122,541,401,555,449,563,415,565,470,574,399,582,447,591,467,599,413,664,803,668,842,670,774,688,821,689,788,698,839,711,698,713,795,714,733,715,816,718,848,719,772,727,719,728,750,734,659,748,683,756,713
-N	214519	Incinerator Gar'im		23		1433:728,863
-N	214529	Brave Stonetorch		50		1424:675,148	AH
 N	214954	Rix Xizzix		45		1434:285,758		Lost and Found
-N	215643	Tokal		35		1434:270,773	AH
 N	215655	Illari Duskfeather		40		1417:938,714
 N	216289	Orokai		62		1450:415,436	AH
 N	216463	Ailgrha Splittusk		38		1441:347,426,349,344,354,424,357,356,357,434,359,416,360,373,364,351,364,423,364,382,364,412,364,439,366,364,367,401,367,391,370,420,370,409,371,387,372,397,372,372,374,445,383,379,385,447,391,384,404,395		Mother of Storms
 N	216474	Ravaging Tempest		40		1441:335,425,340,430,346,338,347,429,350,332,351,349,356,430,356,419,358,371,359,359,359,440,362,421,363,351,363,431,364,375,364,411,364,364,367,383,367,401,367,392,370,409,372,372,372,431,373,397,374,444,374,417,374,388,380,448,388,387,391,375
-N	217300	Skonk		40		1417:577,746	AH	Amateur Chef
 N	217305	Ancient Fire Elemental		34		1416:601,456
 N	217412	Amaryllis Webb		35		1435:252,540	AH
 N	217588	Arbor Tarantula		1		1434:431,205,431,182,432,168,432,225,433,211,435,174,437,197,440,208,441,197,441,216,441,179,442,188,442,227,445,231,450,242,451,222,452,195,452,182,452,204,452,234,454,215,461,201	AH
@@ -1027,15 +570,8 @@ N	217836	Needletooth		35		1417:644,674,649,705,653,688,656,640,660,706,661,629,6
 N	217957	Slain Scarlet Crusader		40		1426:114,757	AH
 N	218029	Witherbark Champion		34		1417:676,772,677,820,677,793,678,784,682,799,686,821,687,810,692,825,693,816,694,806
 N	218032	Witherbark Goliath		35		1417:696,816
-N	218160	Aeonas the Vindicated		40		1453:486,491		Former Paladin of the Silver Hand
-N	218237	Wirdal Wondergear		40		1444:843,438	AH	Gnomeregan Refugee
 N	218240	Tower Defense Automaton		57		1444:840,440	AH
-N	220984	Fizbuz Mithril		35		1446:517,278
 N	221269	Maseara Autumnmoon		31		1440:862,459	A
-N	221400	Kajind		50		1447:255,662,256,650	AH
-N	221575	Elrick		45		1445:665,454
-N	221587	Aeonas the Vindicated		40		1448:451,521		Former Paladin of the Silver Hand
-N	221636	Gregory		45		1448:447,520		Truthbearer
 N	221651	Ceruleos		50		1447:350,700,355,751,358,736,359,679,361,690,365,731,369,705,370,723,372,677,380,690,380,716,380,730,382,703,391,707,391,722,392,755,395,735,403,717,405,750,408,698,409,727,410,743,414,720,416,737,419,712,425,720,428,708,435,736,436,714,446,743
 N	221656	Stern-faced Bar Patron		45		1445:661,452,662,466
 N	221740	Calefactus the Unleashed		50		1419:436,362,439,331,440,304,441,389,448,280,448,551,453,351,455,424,456,475,460,454,462,373,465,509,467,329,470,400,476,540,482,484,483,415,496,361,499,509,502,535,504,398,512,336,521,375,521,492,526,402,527,306,539,344,546,394,549,362,625,199;1435:454,549
@@ -1044,7 +580,6 @@ N	221832	Silver Hand Charger		50		1448:511,818
 N	221928	Hippogryph Avatar		50		1447:346,490
 N	221933	Moonkin Avatar		50		1425:662,531
 N	221935	Treant Avatar		50		1444:580,517,586,522
-N	221985	Tyrisius		40		1444:572,689	AH
 N	222232	Corrupt Moderate Manifestation of Air		46		1425:525,473
 N	222233	Ohk'zi		43		1444:745,270,746,265,748,248,748,257,749,282,750,252
 N	222243	Zopilote		43		1446:418,330,419,316,431,329,435,345,444,310,450,329,460,310,462,288,464,324,467,336,472,315,480,336,481,306,488,369,490,345,491,320,492,290,494,305,500,335,507,356,507,371,513,336,520,362,520,394,522,374,532,409,534,352,534,379,551,392,570,422	AH
@@ -1058,7 +593,6 @@ N	222705	Blightbark		50		1444:583,518,586,522,590,531	AH	Guardian of Feralas
 N	222799	Simmering Elemental		41		1444:790,498,790,489
 N	222856	Odd Totem		1		1446:430,413	AH
 N	222857	Odd Totem		1		1446:457,377	AH
-N	227853	Pix Xizzix		60		1434:285,759		Undermine Trader
 N	227996	Sebastian Jurgens		61		1420:536,572	AH	Mad Doctor
 N	228142	Techbot		62		1446:553,955,600,836	AH	D.E.L.T.A
 N	228173	Sam Otridge		60		1437:522,785,527,799	A
@@ -1066,7 +600,6 @@ N	228216	Nami		60		1452:613,369
 N	228287	Sebastian Jurgens		61		1436:535,400	AH	Mad Doctor
 N	228609	Sulfuron Smuggler		57		1427:574,870,586,867,640,804,641,821,643,785,648,757,650,741,654,778,656,817,657,803,662,762,667,801;1428:438,368,442,313,451,286,456,195,459,245,464,376,466,350,467,220,476,287,480,265,495,336,495,372,506,403,506,250,510,299,518,332,525,356,532,239,536,265,545,390,547,332,553,228,571,251,576,349,578,320,588,284,601,308,612,335,619,299,645,277		The Undermarket
 N	228610	Blackrock Bootlegger		57		1427:587,865,641,807,642,823,644,786,650,755,653,738,654,776,656,800,662,814,668,799,676,775,681,791;1428:442,361,451,281,454,314,458,403,459,236,465,192,470,268,479,363,481,233,486,296,492,268,498,391,500,336,509,411,511,251,516,296,524,374,531,263,537,341,540,390,546,235,554,313,562,350,568,271,574,238,586,292,607,285,613,324,630,295,637,254		The Undermarket
-N	228619	Orthas		60		1423:534,585	AH	Dwarven Spirit
 N	228620	Slack-Jawed Ghoul		56		1423:229,721,231,685,239,737,242,670,244,646,247,700,263,729,264,690,268,662,269,639,283,700,289,667,292,684,300,725,311,670,316,740,325,695,332,675,336,726,347,665,352,695,358,679,362,649,367,710,381,670,382,632,382,693,387,649,404,659,406,680		Dwarf-Sized Ghoul
 N	228622	Orthas		60		1423:230,736	AH	Dwarven Spirit
 N	228771	Electromantic Resonance Transducer		60		1436:535,400
@@ -1076,8 +609,6 @@ N	228944	Electromantic Resonance Transducer		60		1420:530,571,535,582
 N	228945					1420:531,566
 N	228956	Sebastian Jurgens		61		1452:613,369	AH	Mad Doctor
 N	229016	Orthas		56		1423:228,727,231,733	AH
-N	229018	Rotting Dwarf Corpse		56		1423:230,735	AH
-N	230319	Deliana		60		1426:581,295	A
 N	230834					1416:93,603
 N	235843	Balnazzar		62		1423:767,731
 N	235844	Grand Crusader Dathrohan		62		1423:767,731,773,737
@@ -1140,7 +671,6 @@ N	247013	Ranger Lydrea		53		1447:687,293,688,286,689,272,690,312,691,300,692,287
 N	247015	Vek'zol		55		1419:387,316,391,328,392,344,395,359,395,315,400,342,402,371,409,386
 N	247033	Bloodshrike		53		1447:685,284,688,274,688,295,690,264,690,305,692,287,693,271,694,298,696,310,700,280,701,310,703,295,703,303,705,275,710,302,711,311,715,294,723,294,728,317
 N	247223	Nancy Songflower		60		1429:524,439		Junior Herbalism Trainer
-N	247226	Kelsey Fargo		60		1429:472,322	A	Junior Mining Trainer
 N	247227	Riley Peltskinner		60		1429:470,399	A	Junior Skinning Trainer
 N	247237	Blackmaw Berserker		55		1447:349,242,349,236,353,245,359,265
 N	247449	Sin'dorei Tome of Summoning		1		1447:595,313	AH
@@ -1151,22 +681,12 @@ N	247984	Leyline Rift		1		1447:381,815,386,782,390,780,390,821,392,773,393,808,3
 N	248041	Hyjal Stag		56		2482:337,539,391,524,420,471,429,520,440,293,442,364,457,550,487,434,514,874,546,859,565,892,594,843,611,617,617,801,674,818,689,623,712,723,722,757,723,795,725,330,726,476,727,388,757,299,762,426,763,765,787,358,790,709,818,313,836,367,857,718
 N	248042	Tainted Hyjal Stag		55		2482:591,779,592,806,603,734,610,759,612,775,625,797,627,736,629,772,635,722,642,758,642,706,652,742,655,728,675,776,677,757,678,798,681,711,690,739,691,786,692,768,697,725,705,750,708,737,716,761,718,797,725,733,730,778,734,800,735,755,742,768	AH
 N	248202	Jim'bek		60		1413:496,295	H	Tailor
-N	248242	Hamish Bergwort		35		1429:651,698
-N	248248	Blixie Fitzwink		35		1429:632,726	A
-N	248265	Ormin Pelford		35		1429:765,719	A
-N	248266	Hagar Lowe		35		1429:825,638	A
 N	248277	Merell Ross		35		1429:848,793		Watch Captain
-N	248278	Croaky		11		1429:736,844,739,857,744,827,744,848,749,860,749,839,751,811,752,872,754,831,755,849,758,862,761,872,763,834,764,848,766,861,767,824,767,810,771,842,773,859,776,869,778,823,779,837,782,853,782,868,786,828,786,844;1431:703,154,711,141,716,153,724,142,726,157,734,145,746,146
-N	248299	Elmpaw		12		1429:689,396,702,437,709,394,721,377,733,411,733,435,741,452,744,396,749,369,760,431,765,402,768,377,786,854,790,376,793,421,797,809,802,828,804,864,821,830,825,877,835,846,836,807,850,822,853,880,854,768,870,797,873,850,876,821,888,776,891,804
-N	248362	Shinyfinder Narf		3		1429:492,280
 N	248366	Fraxinus		60		2482:533,843	AH
 N	248367	Hyacinth		60		2482:540,844	AH
 N	248395	Tainted Shrubbery		55		2482:551,827,569,722,569,802,577,754,581,785,591,772,592,714,593,688,596,739,601,666,601,639,611,684,612,705,623,665,640,690,647,651,655,717,655,677,656,741,660,695,672,712,679,678,687,700,691,722,712,701,714,738,721,720,722,760,731,774,737,744
-N	248415	Tordrin Sternblade		5		1429:512,408	A	Hunter Trainer
 N	248419	Mirt		1		2482:159,527	AH
 N	248463	Rumbler		6		1429:390,822,390,807,391,835,398,813,398,842,398,787,403,781,408,805,409,777,412,789,415,801,600,491,605,470,606,508,611,492,612,513,612,554,614,527,614,502,615,483,615,472,618,542,619,565,621,480,623,554,629,548
-N	248464	Nimsy		6		1429:416,799		Apprentice Geosculptor
-N	248474	Geosculptor Yip		7		1429:614,489
 N	248709	Sunderbark		56		2482:576,792,591,769,593,804,601,791,601,731,605,832,609,714,613,774,616,753,617,818,620,764,621,740,622,791,623,807,628,778,629,679,629,759,630,699,634,724,634,768,635,741,640,785,641,702,644,758,647,799,652,741,654,787,654,710,657,727,664,765		Ancient of Corruption
 N	248755	Lumina Windsinger		20		1421:656,233	H
 N	248779	Garreth Stills		30		1421:598,656,603,664	H
@@ -1196,7 +716,6 @@ N	249236	Doomguard		58		2482:493,327,494,360,509,431,512,305,515,343,517,372,518
 N	249237	Eternal Sentry		57		2482:229,460
 N	249238	Legion Hulk		60		2482:534,398,554,300,557,371,564,413,564,354,572,431,573,291,581,390,586,358,589,282,592,310,598,423,601,334,609,403,609,279,610,478,610,309,611,376,613,260,621,450,624,325,625,353,630,271,632,415,635,299,642,332,642,378,667,417,676,400,699,475
 N	249247	Forgotten Soldier		57		2482:236,529
-N	249363	Yala Windwatcher		5		2521:472,220	AH
 N	249399	Brave Bentzel		50		1412:365,789,374,768,378,801,382,749,391,813,396,743,405,821,406,704,414,732,417,608,419,654,422,636,423,679,425,831,429,813,429,697,433,594,433,722,437,571,439,709,440,635,442,688,443,797,444,772,448,558,453,599,455,572,464,558,465,592,470,576	H
 N	249474	Rustleaf Fox		56		1452:505,833;2482:198,700,256,777,285,443,302,800,310,574,334,531,340,423,346,825,355,478,389,551,405,326,435,499,444,384,452,548,461,313,487,439,595,633,641,628,697,622,725,304,725,502,727,386,760,443,775,726,780,292,784,353,819,311,834,369,844,747,855,694
 N	249476	Skunk		1		2482:146,553,348,814,357,763,368,711,438,880,487,427,494,315,523,884,545,366,547,833,560,293,577,408,578,783,591,465,603,689,608,868,640,420,646,805,693,703,706,484,717,360,722,256,723,743,726,794,733,434,774,745,778,320,812,691,827,384,846,730	AH
@@ -1207,7 +726,6 @@ N	249518	Morqhan Arkanev		60		1452:506,833;2482:861,739	AH
 N	249549	Fenwick Togglespring		57		2482:253,759	A	Aspiring Rocketglider
 N	249550	Wennzut Togglespring		57		1452:277,440	A	Rocket Scientist
 N	249551	Blackthorne Cultist		60		2482:723,404		Blackthorne Pact
-N	249713	Odd Child		1		1436:428,728	AH
 N	249746	Skunk		1		2482:417,363,425,353,426,335,428,372,432,362,432,350,436,371,438,383	AH
 N	249779	Barkskin Cub		57		2482:232,637,244,626,250,615,264,614,276,617,277,592,286,590,287,614,287,601,288,623,290,582,301,577,312,570,315,581	AH
 N	249853	Lorekeeper Nok		50		1447:413,201
@@ -1222,23 +740,16 @@ N	250384	Goma Barkskin		61		2482:202,782,207,790,213,790
 N	250448	Evin Schmidtt		20		1420:215,450,217,442,221,448,225,451	H	Keeper of Bandarion Keep
 N	250539	Paladin Trainee		10		1420:207,468,214,474,216,465,219,483,219,499,220,491,220,472	H
 N	250541	Paladin Trainee		10		1420:210,462,216,476,218,488,220,472,220,481,225,466
-N	250686	Tabitha Heartweaver		25		1421:445,430	H
 N	250868	Vuldren		6		2521:361,471,386,424,392,447,400,502,411,545,414,357,414,612,429,498,430,518,431,463,431,409,434,381,434,674,439,700,445,602,452,571,458,532,460,363,464,401,468,690,470,581,477,658,481,625,482,526,498,382,512,627,522,661,543,584,548,602,564,623
 N	250873	Juvenile Vuldren		1		2521:413,284,420,266,422,280,430,263,432,220,432,249,433,276,436,213,440,287,440,224,440,233,441,261,442,252,442,273,449,206,450,219,450,289,451,227,452,239,452,269,453,249,460,234,460,220,462,252,462,293,463,276,470,244,471,219,471,264,473,254
 N	250874	Vuldren Alpha		10		2521:454,811,472,825,473,845,494,817,496,832,512,861,512,803,512,778,513,839,521,792,523,814,526,703,532,783,533,804,534,741,534,719,543,694,548,761,550,738,568,672,568,696,581,743,582,728,592,643,594,604,594,668,597,727,601,623,605,688,623,699
 N	250921	Forest Sprite		7		2521:534,401,545,386,547,402,547,372,550,395,551,408,551,415,560,398,560,385,564,404,569,375,570,406,573,399,573,389,575,413,577,376,581,392,582,406,583,382,591,413,592,405,592,390,600,377,601,393,611,369,611,376,612,392,614,384,625,379,625,393
-N	250926	Scrawny Ursera		3		2521:363,306,365,239,370,246,370,317,372,296,372,259,374,267,374,305,380,310,381,262,382,292,383,274,391,282,391,316,391,303,392,269,394,295,400,284,402,269,404,304,410,256,410,275,410,289,410,247,414,267,421,245,422,258,423,266,427,281,427,237
 N	250927	Shadowgale Ursera		10		2521:509,417,512,429,521,435,523,417,530,404,533,426,533,450,544,434,546,385,551,422,552,449,553,366,561,328,564,370,570,419,572,432,573,308,577,441,583,335,583,429,590,452,596,316,600,339,604,383,605,367,607,354,620,382,621,360,631,380,632,367
 N	250928	Highlands Ursera		7		2521:429,690,440,688,444,665,451,696,456,604,458,592,465,576,470,588,472,633,479,595,482,615,490,580,492,339,493,353,502,593,505,575,507,647,515,625,538,576,542,586,544,564,553,572,554,625,558,641,562,614,562,564,579,570,585,584,589,558,590,572	AH
-N	250929	Malfunctioning Cyclone Construct		25		2521:489,782	AH
 N	250936	Den'dralass		12		2521:512,427,519,416,521,406,526,426,530,436,539,453,540,438,546,374,547,428,549,362,552,450,552,383,560,378,561,318,565,359,567,330,568,426,582,336,583,439,584,429,589,448,598,324,598,346,602,372,608,354,609,386,614,364,620,379,624,391,637,374		The Great Mother
-N	250937	Ursera Scavenger		4		2521:352,250,353,264,356,237,356,243,356,227,360,256,361,263,361,227,362,236,363,247,371,243,371,263,373,257,374,238,380,270,380,263,381,289,391,283,392,273
 N	251096	Bitter Spirit		33		1417:144,677,152,696,154,677,155,651,156,666,160,706,161,684,168,665,169,718,170,654,171,638,172,704,186,714,192,817,198,786,201,801,202,813,202,713,206,752,207,822,211,707,212,802,212,728,212,738,214,838,217,760,218,784,221,719,226,823,233,809
-N	251115	Urs'anah		5		2521:356,261		The Den Mother
 N	251143	Roiling Winds		2		2521:445,216,450,204,452,196,461,218,462,186,462,178,463,199,465,221,466,206,470,208,470,223,470,230,471,196,471,216,471,183,481,211,482,194,484,204,491,210
 N	251145	Al'Aketh Brute		4		2521:351,334,354,324,354,343,359,318,360,330,360,311,361,323,362,350,362,341,370,342,370,308,370,336,373,315,373,328,375,353,381,322,381,335,382,310,382,342,385,304
-N	251160	Al'Aketh Convert		2		2521:452,197,456,187,461,189,461,194,464,216,464,175,468,204,471,186,471,217,472,191,472,200,472,179,480,189,481,204,482,195,483,215,491,200
-N	251166	Minor Manifestation of Earth		15		2521:497,238	AH
 N	251169	Pesky Cirrusfly		1		2521:430,284,432,277,435,267,440,260,441,272,441,287,446,257,449,249,451,289,451,254,452,261,452,240,454,278,454,290,456,239,461,261,461,285,462,291,462,272,463,256,465,249,470,264,470,252,471,288,473,277,475,293
 N	251199	Head Scratcher		60		2482:261,775,310,782,322,772,328,700,334,712,338,726,338,673,338,682,340,768,341,735,342,751,347,706,349,689,351,677,351,747,353,712,356,691,358,766,359,731,360,718,360,709,361,755,363,684,365,746,368,721,368,731,371,683,378,669,379,703,385,690
 N	251245	Prideclaw		5		2521:357,472,373,432,382,582,392,538,396,402,400,644,400,450,401,488,403,353,420,426,424,622,430,516,432,397,434,358,435,475,439,651,445,445,455,612,460,716,461,366,464,665,466,540,471,495,472,404,504,622,511,526,511,655,534,598,547,636,562,612
@@ -1250,27 +761,15 @@ N	251314	Skyhopper		7		2521:575,742,578,728,582,735,582,754,582,764,585,773,590,
 N	251320	Peasant		54		2482:154,518	A
 N	251321	Peon		54		2482:127,521,127,510,131,546,134,503,134,532,134,518,141,509,144,552,145,517,152,554	H
 N	251343	Shen'dralar Citizen		60		2652:418,619,425,596,427,563,427,703,432,617,439,720,444,737,457,723,465,601,472,721,483,721,497,730,502,744,507,718,511,735,515,753,515,774,521,726,529,760
-N	251361	Rorian the Dayseeker		20		2521:420,235	AH
-N	251362	Ailee Farheart		1		2521:428,234	AH	Rangers of Thendal Grove
-N	251363	Dalia the Collector		1		2521:434,240	AH
-N	251364	Destin Thriceforged		5		2521:434,235	AH	Weapon Merchant
-N	251365	Jolee Brightmeadows		5		2521:435,236		Cloth & Leather Armor
-N	251366	Aetheen of the Gales		10		2521:428,237	AH	Elder of Zephras Isle
-N	251368	Elatrell Featherlight		20		2521:434,248	AH	Rangers of Thendal Grove
-N	251371	Falorne Fallwind		5		2521:433,249	A	High Order
 N	251373	Xyton Silverwind		5		2521:417,233	AH	Druid Trainer
-N	251374	Windshaper Boro		5		2521:428,236	H	Shaman Trainer
 N	251376	Tai'ree Farsight		5		2521:425,238	AH	Hunter Trainer
 N	251379	Dorii Brightwhisper		5		2521:416,237	A	Mage Trainer
 N	251389	Akeri Duskblade		5		2521:437,244	AH	Rogue Trainer
-N	251402	Cirrusfly Soldier		2		2521:460,284,463,276,463,294,465,268,471,286,471,270,473,292,476,268,480,286,480,273,482,266,484,291
-N	251404	Cirrusfly Queen		3		2521:484,285
 N	251428	Hoarder		1		2521:444,469,469,819,486,810,662,764	AH
 N	251437	Fireflies		1		2521:386,276,386,340,391,283,424,235,424,248,434,269,436,277,467,275,472,291	AH
 N	251448	Al'Aketh Neophyte		4		2521:350,332,352,323,356,343,357,315,360,336,361,323,362,317,362,346,368,301,370,322,370,309,370,336,372,342,373,315,381,322,381,306,382,336,382,313,382,343
 N	251451	Al'Aketh Ambusher		5		2521:383,330,385,341,388,327,390,340,400,347,404,365,405,350,409,376,410,351,411,361,412,343,412,370,413,385,416,391,420,350,420,376,420,360,424,383
 N	251461	Altairus				2521:572,286,573,236,578,294,579,307,579,269,580,247,582,289,583,272,583,308,583,255,583,263,585,294,585,318,588,325,590,236,592,248		Caller of the North Wind
-N	251487	Ventaari Brightwish		5		2521:426,244	H	Windshapers
 N	251488	Ghansurok		61		2482:544,643,572,646,578,798,592,641,597,619,597,635,603,621,604,708,605,613,607,686,609,630,612,618,617,632,622,617,629,620,642,628,651,636		Blight of the Hills
 N	251493	Captain McManus		55		1424:464,502	AH
 N	251507	Josephine Carson		25		1429:412,662	A	Hunter Trainer
@@ -1281,8 +780,6 @@ N	251622	Flutterfly		8		2521:454,709,458,731,465,782,470,805,470,727,472,761,481
 N	251661	Galestrider		5		2521:356,579,366,482,374,449,390,410,393,557,401,485,402,594,406,379,406,516,408,628,420,458,421,571,422,416,430,353,430,650,433,498,445,696,451,586,452,532,454,616,462,392,465,432,466,643,472,355,480,526,492,499,505,650,516,535,527,626,561,619
 N	251662	Living Lightning		7		2521:489,540	AH
 N	251676	Wind Hollow		10		2521:566,333,567,325,567,294,567,353,567,314,569,347,570,320,570,330,571,295,572,312,572,303,574,344,574,352,580,322,580,311,580,333,581,294,581,346,581,301,583,288,583,352,590,319,591,343,592,308,593,336,598,323
-N	251684	Strange Hermit		10		2521:540,389	AH
-N	251707	Ornery Galestrider		8		2521:453,811,479,745,479,836,487,784,489,816,500,840,501,800,503,727,511,753,511,818,522,785,523,705,530,729,534,750,544,714,553,684,553,745,554,768,561,705,575,613,581,672,582,742,591,698,591,638,597,727,612,710,614,677,634,705,648,656,651,680
 N	251727	Skyhopper		7		2521:574,742,577,728,578,759,582,736,584,746,585,774,590,761,590,725,592,741,597,751,604,743,606,728,609,760,620,758,620,737,620,746,623,767,627,777,631,798,631,758,633,769,634,739,639,800,640,783,640,762,650,756,653,803,654,789,663,796,663,766	AH
 N	251782	Brock		5		1416:213,732
 N	251783	Korben		5		1416:212,715,217,729,218,738,220,750,226,740
@@ -1290,20 +787,12 @@ N	251784	Dallas		5		1416:217,744
 N	251785	Josie		5		1416:214,718,220,728,223,740
 N	251787	Lilly		1		1416:218,744
 N	251890	Tyrus Blackhorn		60		2482:272,596	AH
-N	251902	Illaya Amberwind		20		2521:435,448		Elder Windshaper
-N	251903	Rathiril Sunlance		20		2521:450,464		Elder of the High Order
-N	251904	Sania Silverstream		7		2521:449,455	AH	Al'Aketh Missionary
-N	251905	Zerril Softbreeze		20		2521:438,438	AH	Cook
-N	251906	Teeri Wellwind		20		2521:445,450	AH
 N	251913	Aedi Thriceforged		20		2521:449,444	AH	Blacksmith
-N	251918	Highlands Bandit		7		2521:464,366,467,372,467,357,469,395,471,377,472,356,472,390,474,382,475,361,480,379,481,357,481,362,481,394,484,388,490,402,491,381,492,398,492,373,493,359,495,363,496,343,499,337,501,397,501,358,505,334,506,345
 N	251953	Talia Softglen		26		1416:198,702	A	Stable Master
 N	251955	Lucian Trias		28		1416:204,676	A	Bread & Cheese Vendor
 N	251956	Lizi Silverstone		28		1416:192,660,200,664
 N	251964	Blademaster Ren		5		2521:436,241	AH	Warrior Trainer
-N	251965	Fevrath Skyhammer		5		2521:434,234	AH	Armorer & Shieldcrafter
 N	251966	Commander Cyclas		8		2521:504,570	AH
-N	251968	Ayessa Dawnsinger				2521:592,798	H	Grand Skyseer of The Windshapers
 N	251972	Charles Worth		28		1416:177,603		Expert Tailor
 N	251973	Dominique Stefano		26		1416:176,602	A	Tailoring Supplies
 N	251974	Linna Bruder		28		1416:174,596
@@ -1314,9 +803,7 @@ N	251978	Vanessa Sellers		28		1416:168,623		Enchanting Trainer
 N	251979	Jepetto Joybuzz		28		1416:164,638,165,650		Toymaker
 N	251980	Rueben Lauren		26		1416:159,652	A	Cloth Armor Merchant
 N	251981	Sheddle Glossgleam		26		1416:165,655	A	Cobbler
-N	251991	Taleen Shimmerthread		20		2521:449,442		Tailor
 N	251992	Fenn Fairweather		5		2521:450,484	AH	Fisherman
-N	251993	Indari Sunseam		5		2521:447,445		Leatherworker
 N	251997	Norvin Alderman		26		1416:160,656	A	Cloaks
 N	251999	Debbi Moore		26		1416:154,683	A	Trinkets & Charms
 N	252000	Brammold Deepmine		26		1416:159,687	A	Antiques
@@ -1340,7 +827,6 @@ N	252088	Ice Claw Bear		7		1416:196,727,197,703
 N	252089	Diemetradon		46		1416:189,698,197,702
 N	252090	White Lion		16		1416:188,700,198,701
 N	252092	Frostwolf		50		1416:188,701,197,701
-N	252095	Hanaa Nightwind		10		2521:383,302	AH	Rangers of Thendal Grove
 N	252096	Deadwood Fel-Tender		56		2482:332,685
 N	252111	Fuzz		5		1416:195,705
 N	252113	Dart Frog		1		1416:195,705
@@ -1351,21 +837,14 @@ N	252168	Frankie		5		1416:165,650
 N	252355	Lily		5		1416:95,624,102,635
 N	252356	Roger		5		1416:218,749
 N	252357	Chicken		5		1416:195,702
-N	252359	Lotheluum Starbreeze		10		2521:640,751	AH	Druid Trainer
 N	252360	Alley		5		1416:226,723
 N	252362	Toby		5		1416:135,635,143,636,151,637
 N	252363	Merry		5		1416:181,671
 N	252364	Pancakes		5		1416:205,651,222,652,231,655
-N	252373	Anathamaas Aetherwind		10		2521:659,806	AH	Mage Trainer
 N	252376	Emerii Tallgust		20		2521:637,807	AH	Leatherworker
-N	252377	Seena Skybreaker		10		2521:599,729	AH	Warrior Trainer
-N	252378	Yorana Windyreed		10		2521:696,671	AH	Peacekeeper
 N	252379	Eltheen Nightbreeze		10		2521:599,725	AH	Rogue Trainer
 N	252380	Othesia Evengale		10		2521:644,812	AH	Tailor
-N	252382	Sessaria Skystride		10		2521:583,785	H	Shaman Trainer
-N	252383	Valennia Stormfist		20		2521:661,767	AH	Peacekeeper Captain
 N	252388	Halavuul Cragwind		10		2521:654,805		Mining Trainer
-N	252389	Quel'ana Quickgale		10		2521:596,726	AH	Hunter Trainer
 N	252390	Antelariaa Cloudgaze		10		2521:630,778	AH	General Goods
 N	252392	Orsaan Dalewind		10		2521:593,759	AH	Crafter's Hall Administrator
 N	252424	Tara		5		1416:138,645
@@ -1378,15 +857,12 @@ N	252437	Momo		5		1416:176,602
 N	252438	Mister Tibbs		5		1416:180,654
 N	252439	Beepo		5		1416:200,664
 N	252440	Niko		5		1416:200,664
-N	252448	Alvarion Windfield		10		2521:621,733	AH
 N	252449	Iallion Featherfall		10		2521:590,756	AH	Trade Supplies
 N	252457	Mazzogore		60		2482:491,354,494,390,500,327,501,393,506,366,506,384,519,381
 N	252464	Aleister		5		1416:191,781,195,741,196,770,200,759,202,783,212,774	AH
 N	252467	Miss Mojo		5		1416:130,667
 N	252468	Potato		5		1416:201,636
 N	252469	Twiggy		5		1416:172,608
-N	252475	Elaadrin Evengale				2521:666,799	A	Supreme Magister of The High Order
-N	252476	Talaanis Shadowsong		13		2521:662,765	AH	High Elder of Zephras Isle
 N	252477	Peacekeeper Elite		12		2521:655,762	AH
 N	252478	Xy'aaria Streamrunner		10		2521:632,774	AH	Imports
 N	252479	Daeann Steelwind		10		2521:655,803	AH	Blacksmith
@@ -1408,7 +884,6 @@ N	252536	Lulu		5		1416:211,650,223,652,231,655
 N	252537	Misifus		5		1416:226,647
 N	252664	Al'Aketh Stormchaser		10		2521:607,361,610,366,612,384,612,376,614,354,616,390,620,375,620,387,621,358,621,368,624,392,630,378,631,363,631,387,634,393,638,358,642,367,642,388,643,377,644,394,650,386,651,368,652,374,653,391,656,357
 N	252665	Al'Aketh Footsoldier		10		2521:614,392,614,384,616,375,620,368,621,375,622,359,623,386,624,393,630,359,630,373,631,365,631,392,632,381,640,376,642,365,645,384,651,355,651,385,652,365,653,376
-N	252666	Commander Belguilos		10		2521:656,656	AH	The Breaker
 N	252691	Adarien		60		2652:424,697	AH	Innkeeper
 N	252695	Pylon Protector		61		2652:462,777,463,757,464,802,472,702,472,789,472,718,472,766,472,741,479,805,483,774,486,789
 N	252696	Shard Guard		60		2652:455,794,461,770,463,807,464,785,471,710,472,726,474,754,474,774,476,809,478,790,486,806,488,782	AH
@@ -1418,40 +893,30 @@ N	252763	Al'Aketh Spiritcaller		10		2521:587,497,587,508,589,516,590,528,590,538
 N	252764	Al'Aketh Skypriest		10		2521:617,511,618,503,630,523,632,504,643,505,646,522,647,485,647,512,647,495,653,504,653,522,657,533,658,476,660,492,661,538,661,524,662,469,662,514,662,500,663,482,670,507,671,521,674,491,674,515,684,506,686,499,691,508,696,514,701,491,705,509
 N	252765	Al'Aketh Blademaster		10		2521:588,509,590,524,590,537,593,501,593,492,602,515,603,496,607,526,608,488,612,501,615,481,620,518,620,539,620,528,622,465,622,475,624,502,630,488,631,518,632,540,632,528,633,478,640,456,641,521,642,551,647,537,649,475,651,562,653,503,668,499
 N	252767	Al'Aketh Honor Guard		10		2521:617,509,631,504,642,503,646,485,647,523,647,511,647,497,650,517,652,491,652,504,653,522,654,486,658,533,658,477,660,516,660,492,661,523,662,470,662,538,662,501,663,481,671,487,672,520,675,503,684,506,690,496,691,508,696,514,701,491,711,504
-N	252800	Aamelia Windfield		10		2521:467,820	AH
-N	252802	Hungry Bandit		8		2521:455,772,456,807,459,793,461,782,463,798,465,823,466,835,469,764,471,779,471,812,472,823,472,795,472,803,474,842,475,786,480,773,480,782,480,793,481,818,481,841,482,803,484,826,485,854,490,833,490,814,492,807,492,844,495,822,500,843,501,851
-N	252820	Bandit Highwayman		8		2521:433,752,440,744,448,719,450,733,450,766,451,790,452,704,460,717,460,774,461,796,463,728,471,739,472,770,474,753,482,742,491,760,494,770,499,788,502,738,504,774,505,723,506,709,510,755,513,784,514,691,520,771,522,714,522,732,526,755,534,734
 N	252863	Ferauu the Bludgeon		8		2521:478,778		Bandit Chief
 N	252869	Remi		1		2521:466,823,468,818	AH
 N	252875	Bandit Henchman		8		2521:471,785,474,762,474,755,474,792,475,776,480,756,481,787,482,762,484,772,486,793,491,763,492,792,493,781
 N	252957	High Priestess Lorthuna				2521:743,535,751,525,752,533	AH
 N	253002	Fillion Flamebreeze		10		2521:506,654
-N	253004	Iaadaria Bitterwind		10		2521:663,795	A	Alchemist
 N	253066	Umarak		45		1443:435,789	AH	Kolkar Clan
 N	253096	Halea		37		1443:698,780
 N	253097	Mirda		37		1443:705,704
 N	253136	Orgrul		45		1443:654,842;2652:357,127
-N	253140	Molkar		40		1443:357,922		Gelkis Clan Quartermaster
 N	253163	Grolkar		37		1443:698,779
 N	253166	Talra		37		1443:345,869
 N	253177	Nerlokh		45		2652:209,227
 N	253195	Al'Aketh Preacher		8		2521:598,668,606,658,610,642,610,685,611,676,611,700,613,619,614,662,620,649,620,626,620,609,621,635,621,599,623,680,631,649,631,663,632,632,633,605,639,580,642,626,643,645,645,591,650,662,650,621,651,584,652,630,659,570,660,621,660,645,661,634
-N	253204	Dondallion Whisperwind		10		2521:663,798	A
 N	253272	Magram Necromancer		42		1443:629,796,634,779,635,791,635,801,639,784,640,775,640,804,641,795,647,786,651,800,661,843;2652:286,276,321,124,328,54,331,256,338,312,353,182,365,119,377,275,383,312,413,548,425,308,464,392,465,441,473,300,495,343,504,243,506,472,544,218,551,560,555,519,556,734,590,275,592,527,593,468,593,662,597,723,598,232,609,348,615,575,640,233
 N	253274	Magram Necrokhan		45		2652:303,274,318,303,331,288,331,260,339,219,339,307,344,239,356,274,363,296,370,336,371,262,389,285,390,316,411,289,423,326,444,317,445,354,461,333,464,393,465,442,466,423,467,294,467,372,476,313,483,284,495,359,496,379,508,397,509,456,514,429
 N	253275	Outcast Necrokhan		45		2652:267,833,270,808,285,779,287,725,287,694,296,815,297,861,303,760,310,666,311,698,313,627,317,877,327,791,329,746,338,623,343,697,350,892,356,860,357,652,363,769,379,822,380,747,383,890,400,800,412,845,432,804,451,837,455,878,495,852,504,812
 N	253280	Jasper Fel		30		1436:386,826,387,836,389,847	AH	Shady Dealer
 N	253281	Fillion Flamebreeze		10		2521:499,657,499,664,503,656,505,663,511,673,513,664,513,682,515,691,520,694,522,667,522,656,531,653
 N	253282	Shriekling Fledgling		8		2521:496,661,499,657,502,665,504,656,510,667,510,674,514,680,515,694,516,656,520,695,521,657,521,666,531,656
-N	253283	Shriekling Matriarch		9		2521:515,662,519,656,522,651,524,665,527,649,531,655
-N	253284	Fillion Flamebreeze		10		2521:521,694
-N	253285	Fillion Flamebreeze		10		2521:662,799
 N	253286					2521:486,697
 N	253306	Index Esoteria				2521:480,690
 N	253310	Windshaper Shaman				2521:476,695,480,690,483,700
 N	253357					2521:674,684,664,682,689,681,677,679,689,675,695,672,654,671,690,669,654,661,656,656,660,655
 N	253360	Nascent Undead Ravager		40		1443:671,821,678,844,678,814,681,837,684,845
-N	253372	Dead Cultist		10		2521:563,592	AH
 N	253394	Corpsefeeder		45		2652:373,294,429,312,451,367,464,412,466,328,483,305,487,245,489,345,523,234,554,237,570,193,573,258,583,158,585,224,592,345,595,413,596,453,599,276,609,313,622,183,635,392,635,231,667,368,678,276,683,315,689,233,702,256,708,363,716,322,732,231
 N	253431	Gelkis Captive		39		2652:430,314,457,308,459,325,463,293,463,363,467,342,477,265,479,324,482,303,485,237,485,220,491,285,497,256,500,298,504,234,504,328,505,271,506,351,514,249,515,220,543,236,548,218,559,254,570,231,581,212,587,286,589,258,600,234,613,276,627,245
 N	253446	Haggard Bones		39		2652:363,298,363,282,374,304,382,286,386,300,404,302,425,303,442,315,454,325,456,342,458,381,458,358,460,305,468,317,471,336,473,371,478,282,480,298,482,322,485,234,489,274,493,258,493,288,495,338,497,301,507,231,527,238,544,221,575,221,584,276
@@ -1464,7 +929,6 @@ N	253526	Bristleback Skullcrusher		42		2652:564,226,570,189,571,158,576,127,582,
 N	253527	Kog'thug the Brave		43		2652:727,312		Nomadic Bristleback Chief
 N	253529	Bristleback Snortsnout		42		2652:530,234,554,232,580,239,580,154,590,196,610,246,612,270,624,406,630,192,638,231,652,397,661,211,664,367,671,265,676,231,678,330,680,300,685,405,691,276,695,367,696,345,700,321,700,255,704,221,713,289,722,319,726,260,726,355,734,235,740,211
 N	253533	Frightened Bristleback Child		42		2652:677,232,686,254,692,270,693,234,702,256,706,239,709,216,712,266,718,233,720,254,733,240
-N	253576	Hyusaa Quickbreeze		13		2521:638,505	AH	Peacekeeper
 N	253590	Valennia Stormfist		13		2521:652,504	AH	Peacekeeper Captain
 N	253622	Commander Haalien		10		2521:655,363	AH
 N	253713	Mulara		42		1443:389,956		Voice of Theradras
@@ -1485,13 +949,11 @@ N	254086	Shenaan Spellwind		10		2521:451,459	AH	Mage Trainer
 N	254108					1420:536,572
 N	254131	Skylord Omnuron		60		2482:543,640		Druid of the Talon
 N	254149	Sirocca "Swimmers" Starfeather		10		2521:622,728
-N	254151	Vayn Moongaze		10		2521:638,360	AH
 N	254283	Outcast Scout		41		2652:298,846,306,671,313,708,318,606,325,860,335,640,349,500,349,528,352,750,353,561,358,874,363,811,364,472,364,442,365,607,382,699,385,521,386,659,391,876,394,789,396,493,398,752,400,831,414,645,419,462,421,521,430,862,441,632,464,590,468,655
 N	254284	Outcast Marauder		42		2652:289,749,298,789,310,688,317,754,335,789,349,705,350,738,350,465,359,584,376,682,380,641,381,562,382,721,388,836,388,482,390,774,394,863,395,531,399,588,415,797,416,632,419,461,427,856,429,661,434,818,442,576,447,523,466,602,470,651,471,681
 N	254287	Peacekeeper Elite		12		2521:604,724,608,719,608,707,611,712,611,727,617,738,622,722,631,504,640,504,650,504	AH
 N	254294	High Order Mage		12		2521:594,712,605,501,606,717,608,702,610,503,610,711,613,512,615,724,616,531,618,496,619,521,621,511,622,494,623,526,623,533,624,486,625,479,625,504,630,504,631,525,632,540,650,504,662,492,662,514,663,500	A
 N	254296	Windshaper Shaman		12		2521:605,722,609,505,611,710,611,722,611,733,612,512,614,530,615,740,615,508,619,499,620,511,621,720,622,486,622,494,623,526,625,504,626,533,636,543,640,545,651,504,657,510,662,514,662,492,669,501	H
-N	254344	Endaria Mistgaze		10		2521:581,783	H
 N	254345	Syriel Nightrain		10		2521:579,755	AH	Herbalist
 N	254357	Khan Jehn		42		1443:738,739	AH
 N	254358	Veena Vericloud		10		2521:447,455	AH	General Goods
@@ -1503,9 +965,7 @@ N	254560	Twilight Shadowmancer		39		2548:434,465,437,485,439,513,441,498,450,542
 N	254566	Rowdy Rose		41		2652:580,705,585,799,585,728,601,743,606,768,614,799,630,814,632,717,635,757,637,697,639,735,643,791,650,772,650,810,664,753,664,672,665,648,666,692,667,713,684,786,685,813,688,741,691,768,692,721,696,702,706,798,717,730,725,818,727,767,741,790
 N	254567	Terrible Tulip		41		2652:585,803,592,768,598,792,611,765,612,735,615,799,625,754,632,811,633,714,634,738,643,773,650,706,661,741,662,787,665,674,681,712,682,690,684,789,685,740,687,770,694,812,700,796,703,777,704,729,705,691,718,751,721,790,725,713,730,666,739,791
 N	254572	Malevolent Marigold		41		2652:630,700,632,675,637,574,639,615,641,653,641,692,648,676,649,723,650,634,651,604,655,589,655,749,657,707,657,687,658,621,664,671,666,645,668,609,674,733,676,678,679,591,679,662,680,617,680,633,680,693,681,718,684,742,687,705,691,676,694,720
-N	254588	Windsong Crawler		8		2521:423,668,443,501,450,633,462,473,465,608,477,496,490,635,491,464,492,588,501,672,506,517,516,730,517,550,520,702,524,421,525,605,532,753,539,801,541,573,549,449,563,496,575,711,584,453,594,735,619,608,620,566,629,633,644,593,665,621,690,599
 N	254589	Vulgara the Insatiable		8		2521:427,528
-N	254596	Al'Aketh Healer		9		2521:635,691,639,688,640,699,641,678,644,685,644,662,646,656,646,648,650,652,651,674,652,645,652,680,653,667,655,693,656,701,660,645,661,676,661,660,661,682,662,652,670,672,672,681,683,677,694,673
 N	254626	Al'Aketh Assassin		9		2521:540,618,540,601,542,595,543,588,548,631,549,624,550,602,551,617,554,595,555,586,556,622,560,608,560,588,562,620,563,614,563,593,574,609,579,611
 N	254644	Personal Survival Pack		57		2482:255,746	AH
 N	254717	Vindael		60		2652:420,790		Blacksmith
@@ -1541,7 +1001,6 @@ N	255426	Outland Hound		53		1419:510,353,519,336,520,369
 N	255428	Draenei Refugee		50		1419:515,350	AH
 N	255429	Outland Infernal		54		1419:518,355,555,350
 N	255486	Historian Biraxas		60		2652:460,782	AH
-N	255534	"Badwind" Bennic		7		2521:506,343		Bandit Leader
 N	255560	Magram Guardian		39		1443:654,770,656,780,659,794,661,757,662,785,666,814,667,760,668,794,671,822,671,767,672,810,673,799,674,775,676,787,678,808,680,781,680,799,681,773,683,815,684,766,686,804,690,789,690,751,691,808,693,763,698,790,698,774,700,762,704,806,710,798
 N	255561	Gelkis Guardian		39		1443:347,858,347,868,348,848,348,835,351,864,351,842,352,876,352,854,354,884,355,830,357,823,360,837,364,857
 N	255587	Bothered Bone Worm		37		2652:358,296,387,308,392,290,420,299,432,322,438,301,448,318,450,369,455,340,460,424,461,382,461,308,463,325,474,370,474,272,475,293,479,257,482,310,485,331,488,278,489,377,493,263,494,236,499,302,508,225,540,236,562,255,569,222,584,279,592,255
@@ -1573,13 +1032,11 @@ N	255833	Rohash		60		2521:746,528,748,533,750,526,752,532	AH	Lord of the East Wi
 N	255849	Bolder'ok Magus		40		2548:641,179,642,211,645,189,646,242,646,152,648,160,650,176,650,218,653,189,653,229,654,168,655,204,660,185,660,175,661,226,661,235,664,213,665,195,666,153,670,173,671,201,671,147,671,184,672,138,673,155,674,126,680,153,681,137,682,146,688,125	H
 N	255850	Bolder'ok Brute		42		2548:617,179,631,198,642,212,648,162,649,394,652,336,653,190,656,247,657,410,657,225,660,371,662,386,662,176,663,136,663,352,665,156,666,427,666,269,668,308,670,210,674,291,674,185,678,233,680,152,681,266,687,125,689,327,709,301,713,321,740,324
 N	255851	Mature Paletusk		38		2548:381,429,415,408,452,413,492,401,525,388,639,257,660,325,672,255,676,706,682,284,690,335,692,671,695,595,698,644,713,301,716,487,722,336,724,266,725,510,749,490,752,613,753,518,775,208,775,594,779,296,790,559,800,329,807,204,809,266,812,232	AH
-N	255853	Urs'endris		10		2521:698,617	AH	The Great Windborne Bear Spirit
 N	255864	Seer Onku		40		1435:240,318,246,295,258,316	AH
 N	255877	Hunter Moore		31		1424:541,803	A	Fisherman
 N	255887	Slydris		6		2521:492,518,495,520,496,495,497,506,497,531,500,501,501,528,501,493,503,518,506,539,511,524,511,493,511,507,512,515,514,531,520,507,522,516
 N	255890	Powderfuse Bruiser		57		2548:754,518,759,535,760,519,766,531,767,523,769,540,771,528,772,550,774,516,777,542,779,531,780,570,781,553,781,562,782,546,782,526,783,535,787,497,787,506,788,514,790,558,792,534,792,508,794,522,795,541,798,515,802,543,806,539
 N	255892	Bonegnaw		42		2548:654,197		Terror of the Hills
-N	255895	Grizzek		42		2548:767,532	AH	General Goods
 N	255898	Murloc Oracle		38		2548:654,742,668,727,674,709,674,774,690,719,691,769,695,696,699,671,701,644,709,624,710,603,711,725,713,699,720,677,728,642,730,616,733,770,734,665,734,688,737,744,746,607,750,658,752,717,752,778,752,756,756,641,760,675,764,615,775,711,777,741
 N	255899	Murloc Tideskimmer		37		2548:657,727,663,743,668,706,674,722,686,686,688,734,692,775,696,667,697,706,701,644,712,716,713,618,715,696,720,651,724,678,728,600,732,717,735,631,736,691,736,736,744,654,745,706,750,723,755,604,760,676,760,630,761,695,764,738,771,613,782,593
 N	255901	Sand Crawler		36		2548:572,853,584,812,585,873,605,760,611,783,612,739,632,776,636,882,637,710,644,756,662,867,663,724,680,845,682,771,690,711,692,810,707,644,710,681,727,768,728,600,732,740,732,679,736,632,741,700,741,654,752,769,764,644,768,607,774,735,779,578
@@ -1591,7 +1048,6 @@ N	255993	Grakna		55		2548:596,451	H	Wind Rider Master
 N	255996	Rog'mar Grunt		55		2548:549,470,551,462,552,447,557,475,561,456,563,448,566,469,570,421,575,458,575,430,577,416,582,430,583,485,584,468,584,414,587,424,587,495,590,440,591,468,591,416,592,478,593,456,593,426,594,495,595,484,596,436,600,499,601,471,601,482,613,467	H
 N	256028	The Lost One		6		2521:484,452,486,440,487,473,492,444,492,478,500,454,500,463,501,444,502,476,510,438,510,451,510,487,512,473,513,444,514,496,521,461,521,470,522,499,524,488,525,454,528,511,530,479,531,466,533,485,534,498,541,463,542,484,543,494,544,474,551,482	AH
 N	256076	Damaged Construct		10		2521:591,731	AH
-N	256083	Riaani Nightwind		12		2521:591,730		Windshaper Artisan
 N	256092	Shadowgale Shriekling		10		2521:533,439,539,464,540,390,544,420,547,403,548,359,551,451,559,430,561,380,562,412,571,396,572,363,578,434,582,411,583,353,590,447,590,384,592,370,599,333,601,406,602,393,603,361,603,429,611,378,621,360,623,393,633,383,636,364,639,404,642,419
 N	256108	Shadowgale Shrieker		10		2521:528,403,559,412,561,394,562,401,564,387,568,415,570,406,570,398,570,422,573,412,573,386,577,375,580,396,581,412,582,372,583,401,586,385,591,391,591,403,593,376,597,382,600,336,601,385,602,343,602,372,602,399,606,351,612,378
 N	256222	Ketharas		60		2482:733,819
@@ -1624,7 +1080,6 @@ N	256418	Krom'rosh		42		2548:594,456	H
 N	256433	Woodworker		32		2548:366,625,375,606,377,651,377,662,379,674,381,632,381,618,382,587,388,670,390,614,390,571,391,651,391,634,393,594,400,575,401,660,401,612,402,638,403,598,406,624,409,670,412,637,412,650,415,616,420,670,420,594,423,606,424,650,430,612,433,625
 N	256434	Turner's Mill Lumberjack		37		2548:362,622,370,643,370,661,371,612,376,577,381,599,382,676,384,626,387,568,392,585,393,649,400,610,401,565,402,624,404,669,409,702,411,655,411,637,411,585,411,688,414,604,420,617,421,667,430,702,431,569,432,632,433,598,433,655,433,688,434,618	A
 N	256492	Fernfeather		10		2521:473,837,476,844,481,853,481,847,485,835,486,860,492,844,495,850,495,836,502,827,505,832,508,804,510,818,511,828,512,838,513,808,514,844,520,808,523,823,525,798,525,788,526,778,530,774,532,795,532,803,532,782,536,810,540,793,540,782,545,769
-N	256507	Belann Windwood		30		2521:629,774		Staff Merchant
 N	256514	Contemplative Bandit		10		2521:486,860	AH
 N	256518	Raylann		5		2521:596,726,597,737	AH	Quel'ana Quickgale's Companion
 N	256573	Crate of Enchanting Supplies		60		1413:497,297	H
@@ -1650,11 +1105,6 @@ N	256675	Innkeeper Toka		38		2548:580,451	H	Innkeeper
 N	256710	Tran'gul		39		2548:595,440	H
 N	256714	Burrow Beetle		56		2482:203,784,206,797,207,774,211,801,211,789,213,779,216,798,222,784,230,784,230,774	AH
 N	256728	Na'zok		40		2548:707,281	H
-N	256729	Nina Surefire		60		1433:108,725	A	Alchemist
-N	256730	Stondry Darkhammer		60		1433:104,747	A	Blacksmith
-N	256731	Kalsey Sanden		60		1433:108,727	A	Chef
-N	256732	Alynsia		60		1433:112,716	A	Enchanter
-N	256734	Daniel Stitchsong		60		1433:100,726	A	Leatherworker
 N	256736	Huey Sunnydale		30		1433:85,721	A	Mule Handler
 N	256738	Basket of Alchemy Goods		60		1433:108,724	A
 N	256739	Crate of Blacksmithing Goods		60		1433:103,749	A
@@ -1678,7 +1128,6 @@ N	256892	Kargra the Blind		46		2548:263,485,267,477,276,477		Mistress of the Old
 N	256899	Chogg'Zac		41		2548:448,512
 N	256904	Farholde Scout		38		2548:254,423,257,413,260,420,266,418,267,404,268,479,271,396,273,424,273,410,274,388,276,400,280,455,280,427,281,394,281,445,283,404,285,419,286,437,290,418,291,454,294,405,295,397,295,448,300,416	A
 N	256930	Captured Bandit		10		2521:431,464	AH
-N	256935	Malduko Cloudcrush		5		2521:360,335	AH
 N	256952	Twilight Raider		39		2548:412,445,420,474,432,454,441,498,452,470,454,559,456,521,456,542,465,446,470,499,472,482,482,461,483,437,490,513,492,577,492,488,501,545,503,562,504,440,511,424,511,462,511,488,512,596,520,505,522,566,524,584,526,428,527,473,540,444,542,464
 N	256966	Skypriest Aanders		8		2521:410,641	AH
 N	256978	Brerufa		60		2482:206,717	AH
@@ -1688,13 +1137,11 @@ N	257001	Old Rot-Chum		42		2548:772,728
 N	257003	Ishlee Breezewhisper		10		2521:596,761		Skinner
 N	257004	Eaysaa Brightgust		10		2521:592,764	AH	Enchanter
 N	257005	Valiena Swiftgale		10		2521:592,763	AH	Alchemist
-N	257006	Nyalah Brightfire		10		2521:606,727	AH	Cook
 N	257007	Melasa Fairmend		10		2521:632,726	AH	Medic
 N	257008	Baelann Swiftcurrent		10		2521:633,757	AH	Fisher
 N	257017	Twilight Worg		37		2548:270,398,275,409,416,446,425,465,439,476,445,507,448,495,454,485,456,542,460,470,462,514,471,490,472,461,474,443,482,495,482,482,482,507,488,465,490,447,493,521,496,485,500,498,501,545,503,452,503,476,513,547,515,434,520,469,524,443,541,465
 N	257018	Naleeia Tattermend		10		2521:431,463	AH	Medic
 N	257019	Nyassa Swiftdraught		10		2521:437,434	AH	Alchemist
-N	257020	Nasalanna Windsinger		10		2521:432,432	AH	Enchanter
 N	257021	Halassa Fernbreeze		10		2521:430,435	AH	Herbalist
 N	257022	Messana Crestwind		10		2521:448,446	AH	Miner
 N	257034	Mad Marrius		41		2548:441,550,444,562,450,535,452,558,454,580,458,548,464,566,465,551,467,576,472,559
@@ -1704,7 +1151,6 @@ N	257055	Clobrok		42		2548:642,221	H
 N	257056	Buzzbeak		41		2548:654,197
 N	257059	Chub'chob		45		2548:656,215		Bloodmaster of Bolder'ok
 N	257062	Jezap Jinglesprocket		41		2548:656,213	AH	Fight Promoter
-N	257065	Missionary Jasaan		7		2521:469,562	AH
 N	257079	Cavalry Scout Alturin		45		2548:522,551,525,592,533,562,541,577,542,545,546,607,548,558,551,701,552,593,552,570,556,725,557,641,560,714,561,577,561,684,562,622,565,668,568,753,570,652,570,764,572,612,573,638,573,734,580,781,585,659,585,630,587,766,598,751,605,791,611,811	A
 N	257080	Cavalry Guard		42		2548:526,565,530,588,536,573,536,548,541,603,544,587,546,690,549,559,551,637,554,578,555,731,555,613,556,710,562,596,562,626,564,693,567,672,567,751,568,648,570,763,572,618,577,736,583,660,584,779,586,765,587,635,592,754,598,782,611,800,621,813	A
 N	257196	Zaal Stormshield		10		2521:566,504	AH
@@ -1718,18 +1164,13 @@ N	257315	Ash'alari		60		1440:602,727	AH
 N	257316	Cowardly Peon		19		1440:785,689	AH	Self-Proclaimed Brave Peon
 N	257317	Grembly		22		1440:821,510	AH
 N	257322	Murache		22		1440:648,802	AH
-N	257421	Tephri Thriceforged		7		2521:448,442		Weapon Merchant
-N	257422	Railee Thriceforged		10		2521:590,755	AH	Weapon Merchant
 N	257425	Ziv'al		61		1447:525,220	AH
 N	257429	Furious Shadowforge Digger		36		1418:443,114	AH
 N	257437	Garyanne Fleezlebop		42		1418:677,517	AH
-N	257446	Teo Hammerstorm		5		1426:288,662	A	Shaman Trainer
 N	257450	Rog'mar Scout		38		2548:257,413,258,465,261,472,266,469,270,457,271,397,271,468,273,413,274,437,275,429,276,444,279,408,282,390,284,416,284,426,285,400,291,425,293,398,295,405,295,434,298,410,300,415	H
 N	257480	Traveler's Sign		1		1418:35,481;1420:607,586;1423:270,106;1428:327,254;1434:261,732;1444:606,307;1454:532,676;1455:276,700	AH
 N	257521	High Order Apprentice		5		2521:445,385,447,397,448,408,450,416,451,392,451,402,453,384,455,377,460,400,461,394,461,386,463,374,470,399,471,380,476,376,478,368
 N	257532	Windshaper Novice Seer		5		2521:366,467,367,484,368,457,369,474,371,481,372,460,375,451,375,476,378,493,380,479,382,464,382,457,383,488,387,492,390,487,391,465,394,449,394,472,394,455,400,473,402,487,403,454,403,461,412,460
-N	257551	Valreaa Valewind		10		2521:424,252	AH	Rangers of Thendal Grove
-N	257554	Halaan Hawk-Eye		10		2521:438,241	AH	Rangers of Thendal Grove
 N	257597	Bruegs Kindleborn		15		1426:879,448	A
 N	257655	Deathguard Billmuth		10		1420:219,445	H
 N	257663	Deathguard Falgan		10		1420:867,477	H
@@ -1748,7 +1189,6 @@ N	257910	Eastsea Musketeer		42		2548:820,424,828,442,830,473,833,415,837,398,841
 N	257915	Eastsea Raider		44		2548:762,311,764,345,765,360,770,324,772,382,772,292,775,307,782,339,783,358,784,389,785,293,786,312,790,325,793,401,793,344,800,385,800,370,802,292,803,312,808,335,875,262,876,274,885,256,890,396,896,295,899,279,903,386,903,406,906,304,910,395
 N	257916	Eastsea Bombardier		43		2548:762,310,762,344,768,361,771,393,772,292,775,320,780,360,781,339,782,372,783,385,790,324,790,312,792,397,792,357,793,284,794,343,800,371,801,320,801,302,808,335,876,273,885,256,887,280,890,397,896,294,899,279,902,386,903,406,906,304,910,395
 N	257926	Farholde Scout		38		2548:427,648,428,632,429,619,429,660,432,670,440,649,440,634,441,618,442,660,445,682,451,646,460,667,462,651,470,678,470,661,480,648,482,672,484,700,490,687,492,657,496,720,497,673,502,705,505,685,511,720,514,677,514,700,522,715,531,678,659,796
-N	257944	Elegael Thornpaw		10		2521:618,391	AH	Nightclaw Druid
 N	258031	Neza Bloodsnout		39		2548:605,479
 N	258032	Twilight Forgemaster		46		2548:273,465,275,473,276,459,278,445,280,454,282,461,282,472,283,436,284,445,288,429,290,444,291,471,291,456,294,463,295,485,295,437,301,499,302,465,303,475,303,448,304,457,310,459
 N	258048	Jom-jom		41		2548:734,247
@@ -1775,10 +1215,8 @@ N	258288	Mithraless Sterngale		10		2521:658,330	AH	Nightclaw Druid
 N	258289	Baeo Sharpstrike		10		2521:659,335	AH	Nightclaw Druid
 N	258294	Eelitha Fernstep		10		2521:639,322,646,319,652,308,652,314	AH	Nightclaw Druid
 N	258295	Arnorea Shadowfoot		10		2521:645,319,648,332,652,307,652,315	AH	Nightclaw Druid
-N	258306	Granny Finespindle		24		1455:392,336	A	Leatherworking Recipes
 N	258331	Young Paletusk		36		2548:240,657,260,621,279,588,317,374,324,661,345,686,346,715,361,738,389,802,408,781,418,758,440,772,527,750,532,786,554,732,570,757,588,783,596,757,612,736,647,734,662,380,663,356,666,718,693,371,714,410,721,333,730,371,761,418,767,389,790,386	AH
 N	258380	Caitir Flinthew		56		2482:156,505	A	Innkeeper
-N	258443	Ur'endra		10		2521:531,649,535,656,540,646,543,658,544,639		Mate of Urs'endris
 N	258458	Slain Fledgling		10		2521:531,648,534,650,543,658		Child of Ur'endra
 N	258463	Darah		35		1454:636,505	H	Recipe Vendor
 N	258466	Boramu		30		1456:441,449	H	Tailoring Recipes
@@ -1796,7 +1234,6 @@ N	258626	Mog'thar		43		2548:654,197
 N	258652	Twilight Thrall		44		2548:266,478
 N	258686	Farholde Lookout		46		2548:279,535,279,522,280,498,281,512,282,489,283,475,284,504,291,519,291,498,291,486,292,474,295,502,300,498,301,470,301,510,302,486,304,455,304,464,311,497,312,451,314,471,315,461	A
 N	258697	Farmer Elbrim		35		2548:528,424	A
-N	258785	High Priestess Mims		60		1426:550,224	A	Priest Trainer
 N	258878	Auctioneer Quickcoin		32		1433:95,720
 N	258879	Steamwheedle Courier		32		1413:500,294;1433:95,720
 N	258880	Uninspected Shipment		60		1413:500,294	AH
@@ -1807,8 +1244,6 @@ N	258934	Reason		5		1429:400,668,407,670,413,665,413,679,421,673,426,658,431,672
 N	259005	Gustjumper		1		2521:506,718,512,715,514,705,514,691,517,732,520,745,521,735,522,715,522,705,525,728,526,775,527,758,528,769,528,788,530,776,531,782,532,765,534,797,538,755,541,786,541,774,544,798	AH
 N	259006	Musical Gustjumper		1		2521:511,724,518,716,518,708,526,725	AH
 N	259011	Ban'aethal Refugee		10		2521:660,745
-N	259012	Ealaane Nimbuswalker		10		2521:660,743	AH	Ban'aethal Refugee
-N	259013	Resaan Nimbuswalker		10		2521:570,294	AH	Ban'aethal Citizen
 N	259023	Veyric Thunderhame		37		1417:598,276	A
 N	259046	Freshwater Crocolisk		38		2548:413,637,420,477,420,669,431,530,437,591,441,559,451,658,460,709,470,681,475,562,498,712,503,666,507,789,514,528,515,747,530,711,534,830,538,671,550,500,557,694,560,799,561,434,575,334,582,371,586,409,591,446,600,307,625,376,627,420,650,341
 N	259049	Robbie Holmsby		5		2548:433,827	A
@@ -1820,7 +1255,6 @@ N	259055	Wildplains Huntress		38		2548:556,529,560,520,562,547,566,512,568,502,5
 N	259056	Komuk		45		2548:642,415,643,384,647,344,653,397,654,440,655,374,659,318,660,449,662,387,662,363,662,425,662,407,664,349,665,333,674,280,674,302,676,332,680,363,682,315,692,353,694,326,701,294,705,317,712,357,712,334,713,305,724,316,742,323,752,336,753,312	H
 N	259058	Windshaper Shaman		10		1412:318,318,319,308,321,329,322,296,325,288,328,343,330,279,335,353,339,246,339,361,340,265,340,230,341,215,349,379,354,249,355,388,359,398,368,241,370,418,375,427,385,238,387,448,392,460,399,471,400,236,403,480,412,496,449,240,461,244,513,277;2521:542,782,545,794,563,810,574,808,579,810,581,801,583,813,583,792,583,786,585,772,590,794,592,787,592,824,595,812,596,830,609,767,618,874,624,833,630,850,635,916,674,975,678,989	H
 N	259060	High Order Mage		10		2521:636,798,641,794,641,786,642,806,650,795,650,779,650,814,651,802,653,787,660,803,662,795,664,789	A
-N	259084	Denaaris Stargale		10		1416:123,563	AH	High Order
 N	259096	Cenarion Warden		62		1450:682,569,692,549,709,515,718,482,731,516,738,478,740,525	AH
 N	259158	Fuzzle		38		2548:473,514
 N	259175	Docile Galestrider		1		2521:614,761,617,770,621,755,622,768,622,775,630,746,630,752,634,763,637,739,640,743,642,733,652,734,654,728	AH
@@ -1842,7 +1276,6 @@ N	259385	Tel'daeor the Stormspeaker		13		2521:591,510,592,503,601,342,644,507,64
 N	259388	Mystmane		13		2521:557,370,562,382,562,361,574,380,575,372,578,334,580,348,581,373,582,366,582,386,583,393,583,353,586,335,591,365,591,338,591,377,593,309,594,389,594,358,597,345,598,319,598,328,600,340,602,384,603,353,603,368,603,377,612,361,614,370,614,355
 N	259390	Farholde Laborer		35		2548:629,812,633,807,636,814,642,794,644,801,645,810,650,800,651,791,651,811	A
 N	259394	Snapbeak the Quick		9		2521:340,587,341,599,342,566,343,578,344,546,349,606,350,570,350,580,352,540,353,565,359,554,360,572,360,547,361,582,362,562,365,595,369,550,370,578,370,568
-N	259398	Galemender Delanea		11		2521:617,618,620,608,620,613,620,626,621,644,621,634,626,548,627,597,630,604,632,611,632,633,632,622,633,592,634,551,640,614,641,628,642,642,651,622,651,632,656,549	AH
 N	259431	Rudolph Gelhardt		12		1420:115,642		Tarnished Paladin
 N	259433	Tarnished Zealot		10		1420:103,602,103,626,106,634,107,595,112,610,113,588,113,647,117,596,117,657,122,609,122,587,123,634,124,617,124,625,130,666,131,597,131,643,131,657,135,632,136,682,138,609,144,637,145,672,150,681,151,651,152,666,152,625,154,640,164,626,171,646	AH
 N	259434	Tarnished Drudge		10		1420:103,623,105,612,107,596,111,588,113,622,116,656,117,597,119,665,121,610,123,634,124,625,130,677,130,590,131,642,131,657,133,667,135,632,138,608,140,641,140,619,143,681,144,672,150,629,151,616,151,653,152,666,156,638,161,631,164,648,166,623	AH
@@ -1855,7 +1288,6 @@ N	259801	Mosh'gra		41		2548:606,369,609,351,614,369,614,352,615,344,622,376,623,
 N	259818	Ivory Galestrider		1		2521:577,737,581,710,581,742,581,732,583,724,592,743,592,736	AH
 N	259842	Unknown		1		1411:508,138,647,154;1413:517,303;1421:448,678;1437:46,574;1439:308,409;1454:534,488;2521:662,974	AH
 N	259843	Musical Gustjumper		1		2521:515,722	AH
-N	259861	Paige Armstrong		40		2548:643,820	A	Weaponsmith & Armorcrafter
 N	259874	Deadwood Warden		58		2482:278,589,286,587,293,584,301,578,303,602,306,563,307,585,310,598,314,564,316,580
 N	259875	Chieftain Deeproar		58		2482:248,619,260,598,266,610,268,601,274,591,275,613,282,591,285,615,289,586,292,621,298,584,309,576
 N	259876	Deadwood Death Mystic		58		2482:247,620,261,598,262,611,268,603,274,592,276,613,280,592,283,613,286,588,289,578,290,602,290,617,294,584,301,603,302,576,304,611,305,590,310,572,313,563,313,591,314,606,315,581,317,618
@@ -1991,7 +1423,6 @@ N	262560	Hana Lighthoof		55		1412:334,221	H	Druid Trainer
 N	262727					1423:415,185
 N	262838	Magram Marauder		41		2652:438,448,439,412,442,326,458,387,463,556,465,494,466,352,478,454,493,419,515,474,519,384,521,446,522,576,538,735,542,536,551,670,558,506,567,718,574,580,579,648,579,692,582,535,587,489,594,730,602,432,608,559,613,696,626,755,627,532,639,598
 N	263071	Blademaster Kaijo		42		2548:566,383,567,397,568,367,570,407,571,386,571,358,572,375,573,397,574,366,578,415,580,363,583,384,583,409,584,395,584,371,585,417,590,422,590,370,590,413,592,403,592,396,595,365,595,387,602,391,602,410,605,403,605,383,611,399
-N	263113	Myriaal Mistwake		10		2521:437,241	AH	Rangers of Thendal Grove
 N	263141	Scaldaron		43		2548:315,732
 N	263190	Tan'jani		42		2548:581,453
 N	263230	Dorb		41		2548:638,170	H	Rare Goods
@@ -2003,7 +1434,6 @@ N	263349	James Battlewing		61		1453:812,387		Darkspear Islands Battlemaster
 N	263380	Ghostmaw		42		2548:417,656,431,684,433,603,455,674,460,597,461,705,466,550,471,574,489,528,496,689,503,766,509,723,515,518,518,745,520,541,526,662,539,717,543,685,546,514,550,465,564,484,565,444,568,417,590,450,603,378,604,414,624,365,632,391,632,430,643,348
 N	263394	Bethra'zel the Feeble		60		2482:577,361,581,325,583,335,584,352,587,319
 N	263398					1411:519,473;1420:573,554;1426:468,540;1429:449,634;2521:416,449
-N	263399	Sam Sarsaparilla		20		1429:449,634	A	Adventurer
 N	263406	Elaena Moonwhisper		57		2482:438,322
 N	263440	Hamur		42		2548:672,218	H
 N	263445	Mayena Earthseeker		60		1412:350,221	H	Earthen Ring
@@ -2016,7 +1446,6 @@ N	263644	Pherry Leftee		61		1457:585,343		Darkspear Islands Battlemaster
 N	263645	Gruga Bloodblade		61		1454:799,307		Darkspear Islands Battlemaster
 N	263646	Rugbul Boomfirst		61		1458:603,866		Darkspear Islands Battlemaster
 N	263647	Borook Gallfist		61		1456:570,765		Darkspear Islands Battlemaster
-N	263664	Raan Wildwind		12		2521:417,448	AH	Adventurer
 N	263681	Bear		41		2652:427,640,448,584,455,550,464,508,465,447,470,626,471,675,484,599,496,567,498,494,503,627,525,600,527,529,533,757,542,654,543,501,544,556,554,684,565,610,575,858,575,795,576,759,585,726,592,541,592,826,594,644,596,685,617,726,625,772,649,730
 N	263718	Bristleback Bodyguard		42		2652:666,356,680,334,690,373,705,366,714,310,720,337,723,319,731,359
 N	263749	Gronok the Butcher		44		2548:652,181,662,218,664,159,665,170,666,201,667,190,669,160,670,195,672,187,672,152,675,204,679,210,682,199	H
@@ -2049,7 +1478,6 @@ N	264663	Dead Orc		55		1445:704,191	H	Kor'kron Elite
 N	264712					2521:663,766
 N	264713					2521:662,765
 N	264795	Marn Euhorn		60		2482:683,467	AH	Cenarion Circle
-N	264797	Aisarra Nightmeadow		63		2482:710,512	AH	Keeper of Knowledge
 N	264850	Unknown		20		1420:848,305;1424:302,566,549,316;1431:152,379,161,336,164,464;1437:479,564,488,562;1440:564,634;1453:722,353
 N	264867	Ghansurok		61		2482:685,230,685,251,689,242,691,209,691,293,692,229,693,218,700,225,701,279,702,257,714,258,725,234,727,257		Blight of the Hills
 N	264937	Farsen's Totem		10		1426:643,585,647,595,651,591,653,583,655,573
@@ -2059,7 +1487,6 @@ N	265347	Bhalir Firebrew		50		1437:527,802	AH	Chef
 N	265348	Agriel Firebrew		50		1437:530,801	AH
 N	265375	Veteran of the Third War		61		2482:275,509	AH
 N	265472	Riding Striped Dawnsaber		40		1457:389,157
-N	265575	Gezzy Gunkgear		36		1434:283,748	AH	Booty Bay Quartermaster
 N	265577	Zippie Fizzbolt		58		1452:614,386	AH	Everlook Quartermaster
 N	265586	Thylaen		60		2482:548,846	AH
 N	265654	Faladriaal Featherfall		10		2521:611,767	AH	Guild Master
@@ -2068,14 +1495,11 @@ N	265696	Knight Jaston Valarias		61		2482:341,456,341,474,343,443,351,450,353,43
 N	265697	Sergeant Tobin Wheeldon		61		2482:340,457,343,443,350,450,352,428,355,440,361,434,363,460,366,475,373,467	AH
 N	265727	Seasoned Adventurer		28		1416:145,647,155,660
 N	265730	Ajay Green		26		1416:144,647	A	Bartender
-N	265756	Genn Fairweather		20		2521:538,813		Stablemaster and Riding Trainer
 N	265760	Swift Umber Galestrider		60		2521:541,805	AH
 N	265761	Swift Stormy Galestrider		60		2521:540,807
 N	265762	Swift Empyrean Galestrider		60		2521:541,806	AH
 N	265788	Kal'tinzan		60		2482:138,531	H
 N	265796	Wild Chicken		5		2482:130,517,130,529,136,485,151,483,162,467	AH
-N	265810	Kaga Wildhoof		12		1412:461,674	H	Adventurer
-N	265811	Lyreena Duskblade		12		1438:576,566	A	Adventurer
 N	265862	Enho Runehoof		60		2482:129,537	H
 N	265866	Trigg Ironhand		56		2482:158,507	A	Repairs
 N	265883	Chagrak Hammerstrike		56		2482:137,526	H	Repairs
@@ -2106,7 +1530,6 @@ N	266878	Valiant Watcher		63		1452:510,416,512,403,520,409,521,425,524,398,524,4
 N	266880	Warden		63		1452:509,414,512,417,515,423,517,404,520,408,520,415,523,428	AH
 N	266881	Pa'zula		25		1411:567,737	H	Journeyman Enchanter
 N	266892	Ofalo Stonesnow		60		1452:516,72	A
-N	266901	Pexmit		60		2482:482,338	AH	Someone's Minion
 N	266999	Liam		5		1416:212,713,214,742,217,730,227,739
 N	267000	Paige		28		1416:208,747	A	Chef
 N	267001	Cody		26		1416:217,743	A	Baker
@@ -2120,7 +1543,6 @@ N	267072	Ravenous Shark		63		1421:363,822;1424:107,766,116,814
 N	267097	Maerion Thaelemaches		60		2482:634,261
 N	267109	Galvinquam Leafsyre		58		2482:329,544	AH	Cenarion Circle
 N	267113	Marrosis		60		2482:271,500	AH	Wild God
-N	267118	Gilbert Gray		10		1453:261,471	A
 N	267121	Yashiro		60		2482:493,326	AH
 N	267125	Fleshflayer Ravener		57		2482:270,537,270,502,273,518,281,501,295,487
 N	267158	Jereman		60		2482:412,452	AH	Wild God
@@ -2178,12 +1600,8 @@ N	268313	Black Stallion		1		1437:81,541
 N	268314	Brown Horse		1		1437:80,541
 N	268316	Chestnut Mare		1		1437:80,542
 N	268318	Pinto		1		1437:82,544
-N	268511	Manifest Clerk Philmor		50		1453:305,288
 N	268530	Bloodtalon Matriarch		9		1411:688,718
 N	268557	Olana Brighthoof		55		1412:326,242	H	Sun Priest of An'she
-N	268558	Chakuyak		5		1412:395,662
-N	268568	Roy Lewells		40		1453:388,624
-N	268592	Olariaan Swiftburn		12		2521:512,862	H	Windshapers
 N	268602	Skypriest Faladiel		10		2521:644,637	AH
 N	268605	Kuramaa		10		2521:424,688		Spirit of Mischief
 N	268606	Thera Duskwhisper		63		1452:529,404	AH
@@ -2211,7 +1629,6 @@ N	268831	Plains Prowler		39		2548:660,376,670,362,684,365,690,378,696,351,702,33
 N	268840	Spectral Bear Cub		30		1416:264,561;1420:579,631;1453:622,726;1456:433,570;1458:675,85	AH
 N	268907	Bock		61		1452:513,77,513,91	AH
 N	269057	Mirrorscale		48		1444:464,457,466,464,466,446,467,476,470,461,470,481,472,473,473,453,481,462,483,450,490,469,492,457,492,475,494,482,500,471,501,494,504,460
-N	269075	Snow Leopard Prowler		6		1426:274,629
 N	269138	White Riding Kodo		1		1442:461,598
 N	269139	Grey Riding Kodo		1		1442:462,598
 N	269140	Brown Riding Kodo		1		1442:463,598
@@ -2223,7 +1640,6 @@ N	269213	Hailspite		60		1452:563,362,598,381,603,390,609,400,611,382,623,408,628
 N	269254	Famished Blackworg		45		1427:445,628,455,718,469,674,472,562,480,364,486,410,492,716,492,612,495,760,508,645,510,343,513,555,515,684,539,363,542,405,543,598,556,686,556,735,558,803,559,304,562,839,577,648,585,357,587,862,594,247,598,788,600,704,601,279,602,832,607,315
 N	269275	Kuroma		59		1452:585,128,590,103,592,117,592,98,594,121,600,122,600,117,600,106,607,140
 N	269276	Kamuro		59		1452:586,119,586,125,590,106,590,123,591,112,593,98,600,107,600,116,604,121
-N	269452	Excitable Slime		1		1458:572,647
 N	269453	Theramore Elite		55		1413:627,583,629,593,630,588,632,594,640,585,641,579;1445:525,105,531,107,534,118,540,117,540,107,545,120,546,96,551,99,554,117,554,106,559,80	A
 N	269454	Darkspear Elite		55		1411:381,708,386,724;1413:639,356,641,351,642,341,645,336,650,349,651,352,653,362	H
 N	269577	Dorgaron		37		1418:546,129		Explorers' League
@@ -2253,7 +1669,6 @@ N	270112	Saera Wirraway		58		1453:786,481		Magister
 N	270191	Fallen Skyborne		54		1422:701,442;1423:80,555	AH
 N	270192	Drowned Skyborne		54		1422:701,442;1423:80,555	AH
 N	270196	Jai'vhanel		12		1439:433,581,435,594,437,573,437,604,440,598,440,576,442,610,442,583,443,604,448,560,451,585,451,564,452,572,452,593,452,557
-N	270201	Al'Aketh Brawler		8		2521:625,705,629,697,633,691,637,667,638,686,639,644,640,679,643,658,644,683,644,690,645,646,647,661,650,648,650,687,651,664,651,672,651,656,652,692,656,711,656,703,660,674,661,681,663,642,664,658,670,670,674,680,681,681,684,675,684,669,690,675
 N	270214	Peacekeeper		8		2521:676,681,678,673,680,680,682,671,683,662,690,666,691,674,691,687	AH
 N	270269	Arbal		55		1439:438,765		Ancient of War
 N	270280	Torin Treehame		45		1425:146,430	A	Hunter Trainer
@@ -2266,7 +1681,6 @@ N	270419	Credit		60		1457:410,436
 N	270420	Credit		60		1457:665,154
 N	270421	Credit		60		1457:891,348
 N	270451	Executor Asharell		62		1428:723,697,727,688,732,678,738,659
-N	270459	Alfina Nightgaze		28		1416:118,566		Druid Trainer
 N	270513	Spellweaver Thaldris		55		1416:178,606		Transmogrifier
 N	270542	Brown Horse		1		1445:652,514
 N	270543	Chestnut Mare		1		1445:651,518
@@ -2280,17 +1694,14 @@ N	270575					1424:742,734
 N	270581	Fyrenz Vishonar		55		1453:480,846		Transmogrifier
 N	270582	Mon'ye		55		1454:461,540		Transmogrifier
 N	270589	Nightveiled Rotheap		31		1437:154,235,182,437,184,282,185,503,203,465,233,312,244,427,264,335,278,187,289,406,291,229,309,311,329,388,332,262,341,324,360,376,375,346,385,282,412,374,426,321,455,388,470,354,490,305,496,406,519,366,531,441,551,413,576,466,616,575,642,627
-N	270637	Howin Kindfeather		32		1437:494,421	A
 N	270664	Venomweb Spitter		37		2548:363,620,370,636,371,647,372,659,372,688,375,602,378,704,379,584,380,646,381,616,382,634,382,680,384,663,386,722,386,742,387,732,389,572,390,583,391,639,391,610,391,623,392,601,394,648,395,709,400,569,400,634,403,593,405,584,405,612,411,637
 N	270667	Farholde Priest		38		2548:434,650,440,632,441,667,443,659,451,672,453,650,454,638,460,660,461,674,470,656,470,677,472,663,479,648,482,673,483,656,485,665,486,681,490,688,492,669,493,648,498,705,501,695,503,715,506,684,508,723,511,701,514,693,517,678,520,710,524,704	A
-N	270693	Daggerfang		15		1432:558,389,579,362,581,380,585,399,592,334,595,350,599,364,603,427,606,397,609,482,611,440,612,412,613,384,614,564,619,500,620,548,620,455,628,515,631,422,632,540,635,558,639,436,640,454,644,479,648,513,652,495,654,446,664,518,665,468,675,505
 N	270723	Drazzit Dripvalve		40		1445:410,757	AH
 N	270727	Gizzix Grimegurgle		40		1445:410,757
 N	270728	Miss Melly		40		1445:392,738,400,748,401,732,406,752,408,726,410,757,410,736,413,762,414,748,415,779,420,732,420,758,421,776,421,718,427,762,432,764	AH	Drazzit's Pack Kodo
 N	270772	Witch Doctor Ti'ik		49		1425:246,655,253,660,254,670,260,633,261,663,261,653,263,644
 N	270780	Qujo		48		1425:780,778	H
 N	270807	Hexed Larva		45		1425:246,655,254,677,256,660,258,649,262,679,262,657,264,636,264,647,264,666,272,659
-N	270844	Sylessa Duskwhisper		25		1437:79,558
 N	270846	Twilight Shadowmancer		39		2548:453,557
 N	270847	Twilight Neophyte		37		2548:453,557
 N	270892	Goaz Warder		32		1437:327,509,330,494,334,515,336,483,337,501,341,490,341,521,342,477,344,500,345,468,348,489,350,513,351,474,353,525,353,500,356,482,358,493,362,512,363,526,377,516
@@ -2319,15 +1730,9 @@ N	271446	Red Drake		60		1437:697,693,704,697,706,706,708,714,712,725,712,709,714
 N	271458	Neru		32		1437:583,241,588,234,593,253,595,262,596,240,596,228,600,259,600,220,602,236,603,247,606,212,606,266,612,211,615,240
 N	271460	Modr		32		1437:483,167,491,170,495,181,501,182,501,135,503,192,503,155,504,172,505,201,506,212,507,141,507,230,508,165,511,206,511,220,512,182,513,159,514,172
 N	271462	Golm		32		1437:646,723,647,709,649,696,649,742,650,730,651,715,654,702,656,742,656,688,657,726,660,714,660,666,661,696,662,732,663,676,664,705,664,743,666,722,667,684,670,712,671,696,672,688,674,727,675,707,678,738,681,749
-N	271465	Falfaan Halfwind		5		2521:594,757		Artisan Weapon Crafter
-N	271478	Elaria Anvilwind		5		2521:595,761	AH	Artisan Armorsmith
-N	271480	Taliaa Brightsky		5		2521:593,762	AH	Artisan Clothier
 N	271481	Captive Fire Elemental		28		1437:457,167
-N	271483	Ergaan Eastwind		5		2521:597,760	AH	Artisan Leather Goods
 N	271486	Wendigo Shaman		6		1426:389,480,391,474,392,495,393,464,396,482,401,483,403,475,404,461,407,454,411,503,412,454,412,493,414,511,416,484,420,460,420,515,421,477,422,486,424,508,424,494,430,496,432,488,434,503
 N	271530	Elder Wendigo		7		1426:385,484,387,474,390,480,391,472,393,495,393,463,400,483,402,473,405,457,405,464,410,489,411,496,412,506,413,452,415,512,420,484,420,463,421,455,422,473,422,518,423,491,426,504,432,489,433,496,433,502
-N	271587	Frosthowl		9		1426:393,488
-N	271613	Unfinished Abomination		35		1458:459,617
 N	271636	Unknown		1		1411:639,101;1431:360,809,690,256;1435:413,318
 N	271698	Restless Spirit		23		1450:696,602,698,629,703,614,714,617,725,618,726,662,727,632,734,646,737,681,738,667,743,654,753,671,755,643		Druid of the Claw
 N	271707	Juvenile Cloudrunner		8		2521:455,807,460,794,467,812,469,828,470,799,471,837,480,848,481,813,482,805,482,839,486,854,486,785,492,772,493,841,500,778,501,843,503,853,504,790,505,828,510,778,510,834,511,802,511,818,512,861,513,786,523,794,524,786,525,812,534,802,537,789
@@ -2351,7 +1756,6 @@ N	271972	Unknown				1434:217,873;1437:478,563
 N	272012	Unknown				1416:93,602;1454:495,688;2548:653,801,855,724
 N	272034	Hatescreech		10		1438:350,393
 N	272044	Windmistress Gaedress		10		1438:332,361
-N	272045	Brother Zendraas		10		2521:578,520	AH
 N	272046	Witchmother Arysa		12		1438:342,279
 N	272049	Saeyleenan		60		2521:485,323	AH	Great Windborne Cat Spirit
 N	272054	Avatar of Saeyleenan		60		1450:439,734	AH	Great Windborne Cat Spirit
@@ -2388,7 +1792,6 @@ N	272391	Moonstrider		56		1450:328,521,330,542,340,593,341,425,354,631,357,654,3
 N	272392	Giant Moonstrider		60		1450:310,526,312,545,320,591,323,619,329,571,333,327,341,551,351,326,360,351,366,326,368,369,372,310,372,392,375,351,389,328,407,320,410,354,415,336,566,444,580,451,594,432,606,392,613,462,617,434,623,406,637,438,640,459,650,472,652,510,657,489	AH
 N	272401	Vale Screamer		60		1444:327,642,344,659,347,685,420,372,430,388,444,373,451,422,460,396,468,568,471,619,473,375,474,498,474,590,475,479,478,416,489,510,492,477,493,494,509,464,510,482,522,493,528,456,532,508,540,482,550,513,555,470,563,501,572,476,584,520,591,501
 N	272420	Gal'nok		43		2548:609,177,614,175,623,172,624,184,629,167,630,190,631,180,636,176	H
-N	272435	Goren Grayfellow		40		2548:378,760	A	Armorer
 N	272527	Ironforge Guard		55		1437:485,691,488,782,492,684,495,796,500,692,501,701,501,756,502,714,502,784,502,769,503,792,517,705,527,704,528,800,544,699	A
 N	272610	Hungry Patron				1437:532,802
 N	272612	Performer		52		1437:515,776,530,808,530,797
@@ -2404,7 +1807,6 @@ N	272958	Rickard Hardee		45		1420:817,712,820,728,829,716,832,724,837,710	H
 N	273002	Traveling Adventurer		52		1437:529,797,530,808
 N	273003	Worg Pup		1		1454:373,287,390,285,405,302,425,302
 N	273004	Cat		1		1454:359,288,378,287,396,294,413,308
-N	273017	Fendaal Windstone		10		2521:568,611	AH	Peacekeeper
 N	273065	Ribbly Spinwhistle		34		1453:618,330,620,308,630,334
 N	273084	Chadsworth		35		1458:459,245,462,203,478,270,489,318,492,180,499,279
 N	273127	Finaida Earthbore		34		1455:546,885,559,829,577,868,594,795,603,842,616,755,634,803,651,761,669,836,673,887,695,851
@@ -2563,7 +1965,6 @@ N	275430	Investigator Kath'leen		50		1416:204,717
 N	275432	Investigator Silva		50		1416:204,717,208,707
 N	275437	Dark Enforcer		10		1420:667,624;1458:662,58		Cult of the Damned
 N	275487	Unknown				1411:647,154;1420:588,204;1434:214,279,217,881;1446:387,199;1453:504,661;1454:534,485;1455:274,479;1458:730,116
-N	275491	Randal Emerson		40		1453:790,450		Royal Advisor
 N	275596	Rafael Langrom		26		1416:127,710		Leather Armor Merchant
 N	275598	Valerie Langrom		26		1416:126,712	A	Leather Armor Merchant
 N	275603	Bragund Brightlink		26		1416:125,711	A	Mail Armor Merchant
@@ -2578,11 +1979,8 @@ N	275683	Sentinel Eralya Leafshadow		8		1438:375,368	A
 N	275703	Lasher Sproutling		6		1438:488,726,503,734,510,706,516,729,521,695,528,714,529,677,531,728,531,747,534,664,540,649,543,699,551,662,551,679,560,717,570,658,570,630,573,682,580,731,580,717,582,638,583,702,593,627,597,664,600,649,602,724,606,695,613,676,620,693,624,652
 N	275708	Blooming Lasher		9		1438:399,412,401,398,405,377,406,345,411,406,416,423,416,331,416,438,418,283,420,347,420,378,422,254,422,395,425,364,429,313,429,269,432,428,433,349,434,334,436,415,437,447,440,403,443,291,443,357,443,389,443,304,444,431,451,265,455,411,457,430
 N	275744	Sentinel Lynessa Duskblossom		10		1438:447,589
-N	275767	Herak the Pillager		11		1412:597,607,597,615,600,611,601,620,601,583,603,605,605,599,610,613
-N	275789	Malah Longwind		8		1412:576,632	H
 N	275980	Farholde Miner		35		2548:614,684,618,691,622,689,626,692,630,704,631,697	A
 N	276003	Minor Ice Elemental		7		1426:517,433,521,440,527,431,528,413,528,456,529,422,529,468,532,441,534,463,534,450,536,428,542,433,543,451,545,468,550,476,552,440,553,452,555,433,560,423,560,438,561,470,561,482,562,462,564,445,571,454,571,472,572,438,574,482,581,452,582,420
-N	276009	Avala		8		1426:583,421		The Lost Rime
 N	276020	Riptear		13		1420:794,467,802,472,805,456,806,435,812,449,814,405,815,427,819,457,820,396,822,411,824,439,825,476,830,420,830,466,831,409,832,485,834,444,839,398,840,468,840,457,843,427,843,489,843,478,852,438,853,455,854,418,854,477,855,466,862,483,863,447
 N	276061	Decrepit Harvester		8		1420:517,559,519,588,519,570,522,550,523,579,526,596,527,564,528,589,530,579,531,539,532,553,533,561,533,589,537,607,537,599,540,568,542,588,544,577,545,555,550,595,551,562,552,575
 N	276078	Twilight Laborer		47		1427:205,744,211,775,212,793,213,762,220,750,221,772,222,793,229,732,229,749,233,769,251,762,265,740,269,706,295,623,300,686,312,521,316,674,320,496,322,599,357,284,386,280,409,501
@@ -2596,13 +1994,8 @@ N	276105	Stormherald Ukta		12		1412:586,575,587,590,588,583,591,597,592,574,592,
 N	276108	Thornstarter Igleg		12		1412:577,331,580,308,583,331,584,316,587,322,588,297,591,301,591,319,593,325,593,331
 N	276109	Snarlsnout		10		1412:318,636,322,657,323,632,323,643,329,662,331,658,331,649,333,636,345,642
 N	276110	Knight of Mourning		55		1420:176,676	AH
-N	276111	Ghostfang		10		1426:738,631,741,621,747,630,748,613,756,613,791,437,792,477,794,487,797,463,797,423,800,467,802,474,802,455,802,436,804,442,806,429,809,550,811,427,812,469,812,450,813,556,815,533,816,542,818,566,822,548,824,558
 N	276138	Subjugated Assistant		56		2482:444,701,445,686,450,694,452,677,456,708,457,686,463,702,464,713,466,680,472,670,473,697,478,718,481,688,484,732,487,711,489,754,491,701,491,691,494,742,497,724,501,770,501,756,502,716,503,737,507,725,507,748,508,762,510,708,511,733,515,742
-N	276170	Belanaa Windveil		10		1416:116,578		High Order Cloth Quartermaster
-N	276180	Elder Finseer		11		1429:768,584,773,536,775,547,778,510,780,576,781,564,782,436,782,591,784,495,785,455,786,517,786,548,787,528,792,538,793,487,794,509,795,594,795,580,795,470,796,566,800,444,802,535,803,520,803,479,805,494,807,553,807,590,807,606,811,467,812,570
-N	276189	Matriarch Bristlefur		10		1429:500,818,504,799,509,774,513,807,516,785,518,828,522,764,525,806,534,820,535,775,537,789,578,788,578,805,590,815,593,791,596,776,604,792,609,816,610,803,624,782,627,770,633,740,637,751,638,785,639,767,649,748,652,788,654,775,664,759,669,782
 N	276194	Dustwind Eggtender		12		1411:511,189,512,236,513,207,514,199,516,213,521,205,522,218,522,240,532,247,533,219
-N	276198	Shal'ma		9		1411:597,894,598,910,601,892,602,904,606,881,607,914,612,889,612,896,614,917,615,908,624,965,625,956,631,956,635,944,635,961,636,938,640,948,640,954,640,962,681,719,683,703,685,729,690,704,692,711,693,736,694,728,705,719
 N	276215	Kirin Tor Enforcer		55		1416:121,532,123,510,124,570,137,525,149,643,153,855,178,678,186,841,190,722,197,738,200,885,200,755,201,779,201,824,202,800,204,855,219,811,221,843,224,861,230,888,233,827,239,766,241,802,247,749,249,864,249,841,254,821,255,881,272,806,273,758;1424:290,272,292,285,300,270,302,281,313,285,315,236,323,217
 N	276246	Mistmantle Prowler		60		1431:749,485,749,463,802,273,804,297,804,262,807,211,808,321,808,283,810,251,818,279,819,342,821,238,822,216,823,260,824,300,825,317,826,332,828,197,830,346,831,248,832,233,840,190,841,249,848,262,849,186,860,178,863,275,873,253,877,290,879,275
 N	276318	Idrieth Mossgrove		12		1453:260,543	A
@@ -2727,9 +2120,7 @@ O	2693		1416:385,949
 O	2700		1442:996,727
 O	3658		2521:466,818,436,751,694,681,695,673,516,664,655,659,519,653,410,639,495,546,487,543,659,498,607,487,594,482,498,361,502,356
 O	19586		1456:229,211
-O	19861	Henrig Lonebrow's Journal	1441:313,281
 O	63674		2521:499,240
-O	103574		1458:537,752,533,744,540,741,536,731,539,724,535,716,534,709
 O	103813		1422:18,341
 O	105168		1422:13,346
 O	164690	Krom'zar's Banner	1413:445,282
@@ -2774,22 +2165,15 @@ O	179706		1453:747,678
 O	179707		1454:378,664
 O	180211		1426:273,629
 O	180728		1426:527,378
-O	386691	Library Book	1455:760,104
-O	386759	Library Book	1429:654,701
 O	403041	Blasting Supplies	1412:574,488,584,478,592,469,595,490,602,500
 O	403105	Windfury Cone	1412:309,308,313,328,318,352,328,322,372,237,373,225,381,216,381,233,394,203,507,178,512,207,515,211,520,216,527,267,531,227
 O	405149	Mural of Ta'zo	1454:387,784
 O	405879	Apothecary Society Primer	1420:594,523
-O	406918	Messenger Bag	1417:225,241
 O	407566	Goblin Tome	1413:627,363
-O	408014	Gnomish Tome	1432:356,489;1436:527,538
 O	409289	Strange Orb	1439:562,264
 O	409311	Spear of Mannoroth	1440:895,770
-O	409315	Shattered Orb	1440:894,770
 O	409496	Scrolls	1439:596,222
 O	409501	Dalaran Digest	1421:635,632
-O	409562	Spellbook	1436:454,704
-O	409692	Scrolls	1413:493,330
 O	409700	Manual	1413:563,88
 O	409711	Scrolls	1442:744,857
 O	409717	Scrolls	1437:336,479
@@ -2797,14 +2181,9 @@ O	409731	Scrolls	1432:774,140
 O	409735	Spellbook	1431:167,284
 O	410158	Altar of Reverence	1428:395,278
 O	410299	Arcane Secrets	1421:434,412
-O	410369	Dead Drop	1421:471,710
 O	412147	Supply Locker	1420:812,321
 O	414155		1416:884,719
 O	414156		1416:885,719
-O	415106	Burned-Out Remains	1413:464,739
-O	415107	Burned-Out Remains	1436:374,507
-O	417072	Nailed Plank	1413:464,738
-O	417353	Extinguished Campfire	1443:475,546
 O	417359		1458:231,360,329,326
 O	417364		1416:387,948
 O	418855	Illari's Loot Cache	1417:942,693
@@ -2815,7 +2194,6 @@ O	421526	Research Notes	1434:415,508
 O	422911	Sealed Barrel	1417:214,840
 O	422919	Tapped Shadowforge Keg	1418:414,280
 O	423569	Dropped Pouch	1417:924,710,925,692,932,692,934,706,937,713
-O	423703	Broken Warhammer	1443:527,848
 O	423895	Scrolls	1441:344,401
 O	423896	Manual	1416:484,576
 O	423897	Scrolls	1417:736,652
@@ -2824,11 +2202,8 @@ O	423899	Scrolls	1418:567,399
 O	423900	Waterlogged Book	1445:572,208
 O	423901		1435:615,225
 O	424002	Kurzen Supply Crate	1434:496,78
-O	424005	Pocket Litter	1442:408,526
 O	424006	Hastily Rolled-Up Satchel	1417:225,242
-O	424007	Carved Figurine	1432:494,129
 O	424010	Nailed Plank	1436:374,508
-O	424012	Mound of Dirt	1442:396,498
 O	424022		1416:386,948
 O	424038		1453:670,824
 O	424073	Wondergear Worldporter	1444:842,439
@@ -2869,7 +2244,6 @@ O	460005	Jansen Stead Water Well	1436:566,187
 O	460006	Molsen Farm Water Well	1436:461,381
 O	460007	Othmar's Head	1458:460,619
 O	461639	Orthas's Hammer	1423:535,586
-O	462236	Mysterious Chest	1423:231,735
 O	463206	Book	1428:264,244
 O	463207	Book	1423:719,483
 O	463208	Book	1423:473,422
@@ -3182,7 +2556,6 @@ O	562105	Waterlogged Axe	1429:767,825
 O	562106	Waterlogged Toolbox	1429:773,868
 O	562111	Poor Copper Vein	1411:392,631,398,676,404,707,411,614,412,587,416,662,422,537,430,716,433,582,434,518,435,616,440,552,446,695,452,717,455,673,455,738,460,582,472,697,473,616,476,645;1412:412,837,414,816,415,883,421,792,432,913,461,904,481,865,504,907,531,904,536,803,539,768,548,920,552,896,554,837,565,793,568,866,571,758,581,817,592,777,620,788;1420:231,597,240,580,262,604,277,577,288,608,290,688,290,648,294,717,304,673,310,722,322,559,325,689,328,717,354,705,358,556,373,621,379,707,380,572,384,678,384,649;1426:198,754,198,734,203,775,207,712,214,785,216,692,229,687,236,804,240,719,249,621,264,678,267,660,271,803,272,622,275,643,284,822,294,789,296,756,298,806,304,818;1429:440,384,443,344,443,430,451,363,475,320,483,293,488,478,490,497,491,333,494,258,496,280,502,315,527,528,541,334,541,370,551,353,556,384,570,448,572,398,580,500;2521:349,333,364,304,366,227,370,246,372,266,377,353,384,290,394,316,404,279,439,207,441,257,445,291,446,237,459,303,465,176,466,320,487,204,488,261,489,280,501,237
 O	562114	Mining Tools	1429:606,509,608,527,611,514,614,501,616,533
-O	562131	Applejack Still	1429:246,580
 O	562377	Untainted Soil	2482:516,885,530,859,533,887,543,895,554,889,558,853,563,822,568,887,568,867,572,904,588,824,592,885,600,842,602,795,605,827,609,868,613,845,617,818,620,793,633,794,640,808,642,832,660,818,661,784,662,841,679,829,690,800,691,825,707,800,721,820
 O	563442	Kobold Tracks	1429:477,459,479,521,484,535,420,623,427,618,434,610,441,606,448,596,452,581,458,564,465,547,460,526,454,510
 O	563508		1429:496,408
@@ -3250,7 +2623,6 @@ O	581739	Valley Bones	2652:261,264,266,274,281,270,295,284,300,259,301,294,306,3
 O	581777	Suspicious Crate	1436:416,670,419,710,420,675,423,696,424,688,435,670,437,681,444,681,446,708,454,703
 O	581792		1436:387,836
 O	581820	Dusty Bedroll	2521:521,694
-O	581822	Bloodstained Satchel	2521:533,721
 O	581918	WANTED!	1444:311,438
 O	582187	Petrified Tree	2652:417,286,422,289,439,287,446,287,451,377,454,384,467,278,481,394,482,226,484,389,502,482,505,275,505,325,518,252,522,245,530,374
 O	584729	Mana Sieve	2652:460,781
@@ -3268,7 +2640,6 @@ O	602735		2521:463,178
 O	602739		2521:457,809,639,741,538,663,525,660,484,585,338,555,388,477,354,338,588,335,506,334,463,178
 O	607122	Pylon Shard	1443:681,789
 O	607123	Pylon Shard	1443:362,856
-O	610954	Bounty Available: Vulgara the Insatiable!	2521:434,458
 O	611086	Connery's Trunk	1436:434,679
 O	612073	Cookie's Feast	1411:457,136,509,138;1413:438,902,452,891,458,698,520,305,626,381;1417:461,466,685,306,742,365;1418:37,482,42,480,44,449,456,121,490,132,591,669;1419:507,207,510,139,516,343;1420:592,620,597,637,607,529,609,608,620,639,620,646;1421:459,683,678,462,685,452;1424:373,766,500,566,593,223,622,202;1425:328,720,658,603,662,617,774,781;1428:632,347,847,684;1429:329,513,388,535;1431:720,693,738,464,744,469,750,468,760,468;1433:217,470,293,462;1434:217,251,263,178,300,893,307,723,360,142,380,35;1437:51,631,128,498,188,222,483,566,506,174,538,654;1441:422,494,456,503,779,770;1443:303,620,378,800,410,322,548,202,669,118,719,517;1446:377,406,382,267,388,203,404,235,521,280,676,260;1449:440,79,443,102,451,79,798,498;2548:375,383,605,791,614,805,644,834
 O	612082	Trapper's Workbench	1411:439,136,462,158,507,127;1418:38,486;1420:620,642;1422:437,829,700,741;1425:611,703,634,698,772,779,782,617;1426:515,396;1427:341,831,345,781,378,285,400,507;1429:326,505,348,534;1434:307,288;1435:453,535,696,560,700,541;1438:556,583,563,917;1440:734,622;1444:750,431;1445:709,193;1446:520,282;1447:222,497,479,196;1449:436,153,445,98,483,63,498,90;1452:407,367,604,370,604,386,612,383;2482:211,728,503,780
@@ -3308,9 +2679,6 @@ O	617435	Thorn Bush	2482:718,386,720,372,722,423,723,438,726,445,727,410,731,445
 O	617479		2521:749,531
 O	617481		2521:749,530
 O	617599		2521:431,465
-O	617674	Arvensus Shadowsong	2521:410,641
-O	617675	Raani Windgazer	2521:411,641
-O	617704	Bloody Note	2521:424,621
 O	617753		2521:405,649
 O	617839	Hippogryph Down	2521:366,591,332,544,340,553,351,541,358,553,360,543,368,533,368,525,365,509,372,512
 O	617854		2521:655,801,448,445
@@ -3337,8 +2705,6 @@ O	625582	Fuzzle's Treasure	2548:416,477
 O	625779	Track	2548:545,781
 O	626594	Fresh Manure	2548:445,788,447,796,452,818,452,801,455,797,455,822,461,798,465,803,466,812
 O	626685	Scarlet Dart Tuber	2482:570,749,582,784,592,826,593,700,598,733,640,703,646,792,646,681,660,685,671,710,674,823,676,778,693,693,699,722,708,731,712,711,716,738,716,816,725,727,735,755,736,794,745,764,745,785
-O	626718	Dented Chest	2521:355,225,358,337,359,247,362,254,364,330,372,262,377,346,377,246,469,175,473,345,485,206
-O	626752	Dented Chest	2521:351,541,374,537,419,669,428,571,436,749,438,755,450,645,490,535,495,562,496,645,499,572,500,351,502,360,504,331,505,442,507,345,518,728,552,776,560,587,660,653
 O	628761		1416:591,891
 O	628762		1416:591,889
 O	628948	WANTED!	2548:785,539
@@ -3499,7 +2865,6 @@ O	645449	Foreman's Crate	2548:511,572
 O	645516	Bundle of Wood	2548:372,633,375,658,375,613,377,600,378,584,383,635,386,656,387,625,388,600,396,622,400,591,403,606,404,578,412,648,415,611,415,622
 O	648590	Cubic Draconia	2548:301,733
 O	648994	Wildflower	2548:526,771,534,748,554,568,562,599,567,779,570,534,576,731,577,675,583,562,596,609,617,579,622,646,626,449,626,528,628,786,635,626,642,561,648,696,654,537,655,602,655,444,670,501,675,586,679,473,683,616,692,545,703,505,705,579,730,506,752,523
-O	649051	Wanted: Incinerator Gar'im	1433:243,462
 O	649094	Rock Pile	2548:652,250,664,255,671,290,684,292,748,396
 O	649125	Grave Marker	2482:224,504,278,607
 O	649232	Marsh Gas Vent	2548:595,592,602,609,602,586,607,595,609,577,610,611,618,608,623,552,623,590,624,571,632,575,634,589,636,549,642,566
@@ -3575,8 +2940,6 @@ O	654508	Document Chest	1441:393,415
 O	654509	Especially Delicious Berry Bush	2482:135,443
 O	654618	Rog'mar Supply Crate	2548:573,370,574,364,596,379,597,389,602,407,602,321,604,349,606,333,608,397,611,359,618,348,624,348
 O	654624	Hyjal Silphium	2482:274,438,295,438,298,427,314,452,326,410,336,500,342,442,348,501,373,460,387,483
-O	654846	Lost Journal	1438:591,395
-O	654925	Lost Journal	1411:428,691
 O	654926		1411:428,692
 O	655669	Mailbox	2482:709,498
 O	656100	Blade of House Perenolde	1416:385,579
@@ -4088,7 +3451,6 @@ O	660941		1454:368,292
 O	660943		1454:367,292
 O	660945		1454:366,290
 O	660947		1454:367,290
-O	660964	Misplaced Packages	1455:723,486
 O	660984	Fel-Tainted Journal	2482:427,718
 O	660991	Research from the Master of Vessels	2482:496,697
 O	660996	Note from the Master of Vessels	2482:497,690
@@ -4109,7 +3471,6 @@ O	664128		1426:271,633,269,630
 O	665153	Drum of Crude Oil	1434:424,185
 O	665270	Purple Berry Bush	1442:437,582
 O	665282	Excavation Tools	1432:662,666,669,675,670,667,678,583,685,625,686,595,694,676,696,627,702,633,706,649,712,683,724,617
-O	665289	Discarded Fishing Toolbox	1432:457,433
 O	665373	Incense Burner	1456:530,878
 O	665411		1429:415,660,413,655
 O	666694	Gnomish Garbage	1446:276,662,329,390,344,326,354,471,388,204,388,611,391,273,412,513,422,400,456,298,468,679,489,392,497,592,513,212,525,284,525,465,540,936,543,356,581,489,584,207,597,266,602,647,611,376,613,544,631,443,674,200,676,272,679,350,695,422,762,452
@@ -4125,7 +3486,6 @@ O	667733		1411:375,726
 O	668183	Argent Wayfinder	1422:701,441;1423:40,330
 O	668295	Tremayne Family Blacksmithing Techniques	2548:469,499
 O	668482	Gnarlpine Totem	1438:542,392,545,441,551,397,558,442,559,460,563,394
-O	668493	Gnarlpine Totem	1438:540,382,543,394,545,437,548,443,555,375,556,453
 O	668515	Diplomatic Satchel	1425:135,426
 O	669105	Vilebranch Totem	1425:144,459,462,653,467,663,468,642,471,679,476,654,481,684,485,659,489,674
 O	669115	Lost Gryphon Egg	1425:122,513,124,530,142,516,145,495,150,505,152,490,152,547,160,497,166,554,166,544,170,513,172,564,172,524,183,472,184,491,191,472,210,476,214,537,219,517,223,471,223,482
@@ -4142,11 +3502,9 @@ O	671148	Shed Dark Dragonscale	1445:402,717,418,754,420,707,421,736,424,792,424,
 O	671154	Dry Branch	1420:537,523,538,517,544,512,545,535,550,557,552,536,553,510,559,507,559,520,559,578,561,535,565,506,572,525,574,583,577,512,580,581,581,592,588,522,600,515,603,550,617,528,619,538
 O	671478	The Sky-Touched Mystery	2521:595,344
 O	671479	On The Windlord	2521:560,587,657,341
-O	671518	Tattered Spellbook	1437:535,546
 O	671644	Wyrmtail	1445:415,722,423,729,427,716,430,740,436,755,442,718,448,781,450,731,453,711,458,832,459,770,460,815,461,786,462,730,462,800,466,705,469,842,472,818,472,745,476,765,477,712,479,732,482,789,483,821,490,715,495,831,496,692,500,702,513,708,519,719
 O	671892	Razormaw Eggs	1437:343,120,350,184,355,199,375,231,391,249,646,318,660,339,667,378,690,315,700,292,718,374,734,447
 O	671931	Razormaw Egg	1437:344,121,349,182,354,224,355,201,361,159,376,229,378,200,383,210,390,248,649,315,658,316,659,332,665,321,673,371,678,309,679,328,681,274,683,352,692,350,693,402,695,366,696,326,699,293,709,407,722,417,726,385,729,422,734,403,740,434,741,443
-O	672330	Dragonmaw Armaments	1437:589,452
 O	672334	Dragonmaw Armaments	1437:608,451,621,441,631,448,674,470,689,470,702,480,715,474,718,463,728,472,759,461
 O	672336	Dragonmaw Armaments	1437:592,450,611,449,623,447,648,461,660,468,684,479,711,486,742,477
 O	672337	Dragonmaw Armaments	1437:593,447,602,448,630,448,651,461,694,472,698,481,701,467,708,474,731,479,748,469,752,478,763,467

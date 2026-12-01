@@ -985,12 +985,21 @@ they cover, as the curated database's do; players' discoveries still win.
 **Precedence.** On each map the highest source with a position wins: QuestieDB fixes,
 QuestieDB traces, ForeverDB.net sightings, ForeverCore captures. ForeverCore captures are
 a few sessions, not every spawn, so they are used only on maps where the classic database
-has nothing for that entry. Spots are reduced to Learn.AddSpot's 1% cells and, beyond 30
+has nothing for that entry. Entries the curated database (`Curated.lua`, reviewed) already
+places are left to it (936): verified routes rest on some of its points (quest 557's
+Elemental Slave), and a zone edge can put one spot on two maps (Croaky). Identities a
+reviewed audit left out (`tools/nonroutable_v2/package/remaining_exceptions.tsv`: O668493)
+stay out; QuestieDB's traces now name it, a lead for that ledger. Reference-only targets
+(`tools/reference_ids.tsv`) take positions only from QuestieDB; the 74 it places were
+retired from that list (`tools/fixtures/world/retired_reference_ids.tsv`, checked by
+`tests/check_reference_data.lua`) and `ReferenceData.lua` regenerated. A city NPC listed
+on the zone map around its city a few yards from its city-map spot (any layer) keeps only
+the city copy, as the loader does for classic twins (2). Spots are reduced to Learn.AddSpot's 1% cells and, beyond 30
 per map, to 30 that cover the area (farthest-point sampling); an entry keeps at most 20
 maps and 120 spots, so no line is long for the loader's per-frame share. Where the shared
 discoveries (`Forever.lua`) place a friendly NPC that the layer has at one or two spots on
-a map, the layer leaves that map to the sightings (no second pin a few yards off): 658
-times where they agree, 9 where they disagree by over 100 yards (listed in
+a map, the layer leaves that map to the sightings (no second pin a few yards off): 350
+times where they agree, 8 where they disagree by over 100 yards (listed in
 `tools/fixtures/world/build-report.json`).
 
 **Result** (same sightings, before they were merged into `Forever.lua`):
@@ -998,15 +1007,19 @@ times where they agree, 9 where they disagree by over 100 yards (listed in
 | | within 40 yd | 40–100 yd | over 100 yd | missing |
 |---|---|---|---|---|
 | friendly NPCs, 1.5.1 | 374 | 20 | 99 | 226 |
-| friendly NPCs, with World.lua | 591 | 31 | 86 | 11 |
+| friendly NPCs, with World.lua | 585 | 33 | 89 | 12 |
 | all NPCs and objects, 1.5.1 | 393 | 98 | 234 | 360 |
-| all, with World.lua | 672 | 143 | 226 | 44 |
+| all, with World.lua | 664 | 145 | 231 | 45 |
 
 Most remaining "over 100 yards" cases are NPCs that walk a route (couriers, patrols,
 travelling merchants), guards with dozens of posts, and classic positions no Forever
 source covers yet. The sightings themselves were then merged into `Forever.lua`
 (`tools/merge_discoveries.py`: 997 NPCs, 36 objects, 592 quests and 4,334 positions added),
-so those NPCs are right for everyone. Forever-new quests with a positioned giver: 394 → 1,208
+so those NPCs are right for everyone. Two consequences: High Priestess Mims (258785) now
+has an observed position, so her trainer-roster fallback (ATT, the same spot) was cleared
+from `tools/fixtures/trainers/trainers.tsv` and `Trainers.lua` regenerated; and a sighting
+of Auctioneer Beardo a yard from the shipped spot fell in the next 1% cell, so the exact
+auctioneer inventory in `tests/check_services.py` counts one spot more per side. Forever-new quests with a positioned giver: 394 → 1,208
 of 1,768; of the remaining 560, 421 have never been seen by any player (ForeverDB.net)
 and 116 start from an item.
 
@@ -1014,14 +1027,15 @@ and 116 start from an item.
 byte-identically; no Wowhead-derived input is pinned; the ForeverDB.net credit is
 present; measured before it defers to them, the layer is within 100 yards of every
 sighting for at least 95% of the friendly NPC maps it shares with the shared discoveries
-(726 of 748, 97.1%), and the rest are known walkers or within a sighting's range (120
+(420 of 438, 95.9%), and the rest are known walkers or within a sighting's range (120
 yards) but for at most 1%; sightings overrule it for at most 3%; each zone Forever added
-has NPCs in the layer (after deferring to the sightings: Riverglades 220, Zephras Isle
-314, Mount Hyjal 171, Shen'dralas 50). `tests/run_world_layer.lua` loads the real database
+has NPCs in the layer (after deferring to the sightings and the curated database:
+Riverglades 217, Zephras Isle 229, Mount Hyjal 169, Shen'dralas 50; with them Riverglades
+has 284 positioned NPCs, from 16). `tests/run_world_layer.lua` loads the real database
 (all at once and sliced) and checks Forever quests' givers, hand-ins and objectives, item
 drop sources and the new zones' NPCs.
 
-**Cost.** The Find database's heap grows from 33.5 MB to about 47 MB and its load reads
+**Cost.** The Find database's heap grows from 33.5 MB to 46.9 MB and its load reads
 about 60% more rows; the load stays a slice a frame, and no frame of it is longer than
 before (`tests/run_perf_budget.lua`). Learn.Import now counts a line's length a little
 more (0.05 per character): a line with many spots costs more than its length said.
