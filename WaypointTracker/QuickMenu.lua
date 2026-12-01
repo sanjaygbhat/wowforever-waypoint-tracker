@@ -29,7 +29,7 @@ function QuickMenu.Build(root)
     end))
     if clear and clear.SetEnabled then clear:SetEnabled(WP.GetActive() ~= nil) end
     local stop = root:CreateButton(L.BINDING_STOP, ns.Safe(function()
-        if ns.StopNavigating then ns.StopNavigating() end
+        if ns.StopNavigating then ns.StopNavigating(true) end
     end))
     if stop and stop.SetEnabled then
         stop:SetEnabled(WP.GetActive() ~= nil or (ns.Routes and ns.Routes.Run and ns.Routes.Run() ~= nil) or false)

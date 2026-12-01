@@ -83,6 +83,58 @@ WaypointTracker_StopNavigating()
 M.superTracked = 101; M.FireEvent('SUPER_TRACKING_CHANGED'); M.Tick(.7)
 check(WP.GetActive() and WP.GetActive().source == 'quest', 'tracking the first quest again is followed again')
 
+-- 3b. Review findings (1.6.0): the stopped quest, clicked again, is followed again
+-- after its waypoint goes; Stop with nothing followed lets nothing go; a ghost's
+-- stopped corpse waypoint does not come back; a click stops a route without chat.
+Fresh()
+M.quests = { { id = 101, title = 'The Fargodeep Mine', onMap = { [37] = { .39, .82 } } },
+    { id = 102, title = 'Report to Gryan', complete = true, next = { 52, .56, .47 } } }
+ns.Set('followQuest', true)
+M.superTracked = 101; M.FireEvent('SUPER_TRACKING_CHANGED'); M.Tick(.7)
+WaypointTracker_StopNavigating()
+check(WP.GetActive() == nil, 'setup: stopped following quest 101')
+ns.Follow.TrackQuest(101)
+local clicked = WP.GetActive()
+check(clicked and clicked.source == 'quest', 'clicking the stopped quest follows it')
+WP.Remove(clicked, true, true)
+M.FireEvent('QUEST_LOG_UPDATE'); M.Tick(.7)
+check(WP.GetActive() and WP.GetActive().source == 'quest', 'and the tracked quest is followed again after its waypoint goes')
+check(rawget(_G, 'dismissed') == nil, 'no stray global')
+
+Fresh()
+ns.Set('followQuest', true)
+M.quests = { { id = 103, title = 'No position yet' } }
+M.superTracked = 103; M.FireEvent('SUPER_TRACKING_CHANGED'); M.Tick(.7)
+check(WP.GetActive() == nil, 'setup: a tracked quest with no position')
+WaypointTracker_StopNavigating()
+M.quests[1].onMap = { [37] = { .5, .5 } }
+M.FireEvent('QUEST_LOG_UPDATE'); M.Tick(.7)
+check(WP.GetActive() and WP.GetActive().source == 'quest', 'stopping with nothing followed does not block the quest once it has a position')
+
+Fresh()
+local chatBefore = #(M.chat or {})
+check(Routes.Start(ID) ~= false and Routes.Run() ~= nil, 'setup: route started again')
+local printed = {}
+local print0 = ns.Print
+ns.Print = function(msg, force) printed[#printed + 1] = tostring(msg) end
+ns.StopNavigating(true)
+ns.Print = print0
+check(Routes.Run() == nil and #printed == 0, 'a click stops the route without a chat line (' .. tostring(printed[1]) .. ')')
+check(Routes.Run() == nil and not (WaypointTrackerCharDB and WaypointTrackerCharDB.routeRun), 'and nothing of the run is kept')
+
+Fresh()
+ns.Set('corpseWaypoint', true)
+M.player.dead = true; M.FireEvent('PLAYER_DEAD')
+M.player.ghost = true; M.FireEvent('PLAYER_ALIVE'); M.Tick(1.5)
+local body = WP.GetActive()
+check(body and body.source == 'corpse', 'setup: as a ghost the arrow points to the body')
+WaypointTracker_StopNavigating()
+check(WP.GetActive() == nil, 'stop takes the body waypoint away')
+M.FireEvent('ZONE_CHANGED_NEW_AREA'); M.Tick(1.5)
+check(WP.GetActive() == nil, 'and a loading screen does not put it back')
+M.player.dead, M.player.ghost = false, false; M.FireEvent('PLAYER_UNGHOST'); M.Tick(.5)
+check(WP.GetActive() == nil, 'nor does coming back to life')
+
 -- 4. Clicking: Ctrl+left-click on the minimap button and on the compartment;
 -- without Ctrl they still open the window.
 Fresh()
