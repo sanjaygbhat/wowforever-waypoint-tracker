@@ -132,6 +132,7 @@ local function TrackQuest(id, explicit)
 end
 
 function Follow.TrackQuest(id)
+    dismissed = nil
     local wp = TrackQuest(id, true)
     if wp then
         WP.UserChose() -- (a click on the quest's icon; what follows it by itself is not)
@@ -139,6 +140,23 @@ function Follow.TrackQuest(id)
         ns.Fire("QUEST_TRACKING_CHANGED")
     end
     return wp
+end
+
+-- Stop navigating (ns.StopNavigating): the quest the arrow followed is let go,
+-- and the game's tracked quest isn't followed again until another is tracked.
+local dismissed
+function Follow.Dismiss()
+    local had = questWp ~= nil and WP.IsValid(questWp)
+    local id = questID or clickedQuest
+    if ns.Get("followQuest") and C_SuperTrack and C_SuperTrack.GetSuperTrackedQuestID then
+        local tracked = ns.Num(C_SuperTrack.GetSuperTrackedQuestID())
+        if tracked and tracked ~= 0 then id = tracked end
+    end
+    dismissed = id
+    beforeDeath = nil
+    ClearQuestWaypoint()
+    if had then ns.Fire("QUEST_TRACKING_CHANGED") end
+    return had
 end
 
 -- The quest you picked was deselected (its tracker icon clicked again).
@@ -172,6 +190,7 @@ local function UpdateTrackedQuest()
         Places.FollowQuest(nil)
         return
     end
+    if id == dismissed and not clickedQuest then return end
     TrackQuest(id)
 end
 
@@ -194,6 +213,7 @@ ns.RegisterEvent("SUPER_TRACKING_CHANGED", function()
         -- Untracked: the next quest tracked (even this one again) is looked up afresh.
         local id = C_SuperTrack and C_SuperTrack.GetSuperTrackedQuestID and ns.Num(C_SuperTrack.GetSuperTrackedQuestID())
         if not id or id == 0 then Places.FollowQuest(nil) end
+        if id ~= dismissed then dismissed = nil end
     end
     Schedule()
 end)
@@ -347,3 +367,32 @@ for _, event in ipairs({ "PLAYER_ENTERING_WORLD", "ZONE_CHANGED_NEW_AREA" }) do
     end)
 end
 ns.On("LOGIN", OnGhost)
+
+-- ---------------------------------------------------------------------------
+-- Stop navigating: end the route you're following, let go of the followed
+-- quest and take the arrow's waypoint away without moving on to another.
+-- Your other waypoints stay in the list. True when something was stopped.
+-- ---------------------------------------------------------------------------
+function ns.StopNavigating()
+    local stopped = false
+    local Routes = ns.Routes
+    if Routes and Routes.Run and Routes.Run() then
+        Routes.Stop(true)
+        stopped = true
+    end
+    local wp = WP.GetActive()
+    if wp then
+        WP.Remove(wp, true, true)
+        stopped = true
+    end
+    if Follow.Dismiss() then stopped = true end
+    return stopped
+end
+
+function WaypointTracker_StopNavigating()
+    if ns.StopNavigating() then
+        ns.Print(L.NAV_STOPPED)
+    else
+        ns.Print(L.NO_WAYPOINT_ACTIVE, true)
+    end
+end

@@ -60,7 +60,9 @@ local function Create()
         if mouse == "RightButton" then
             if ns.QuickMenu and ns.QuickMenu.Show then ns.QuickMenu.Show(self) end
         elseif mouse == "LeftButton" then
-            if IsShiftKeyDown and IsShiftKeyDown() then
+            if IsControlKeyDown and IsControlKeyDown() then
+                ns.StopNavigating()
+            elseif IsShiftKeyDown and IsShiftKeyDown() then
                 ns.WP.AddHere()
             elseif ns.Window and ns.Window.Toggle then
                 ns.Window.Toggle()
@@ -107,6 +109,8 @@ function WaypointTracker_OnAddonCompartmentClick(_, mouse, frame)
         if ns.QuickMenu and ns.QuickMenu.Show then
             ns.Call(ns.QuickMenu.Show, compartmentButton or UIParent)
         end
+    elseif IsControlKeyDown and IsControlKeyDown() and ns.StopNavigating then
+        ns.Call(ns.StopNavigating)
     elseif ns.Window and ns.Window.Toggle then
         ns.Call(ns.Window.Toggle)
     end
